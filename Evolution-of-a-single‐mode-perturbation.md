@@ -5,8 +5,7 @@ The main differences from the original source files in this sample code are desc
 
 ### How to compile and run
 1. Check if your computer meets the [required system environments](Required-system-environments).
-2. Download the source code and move to the "cosmos/s
-ource/adiabatic_spherical" directory.
+2. Download the source code and move to the "cosmos/source/sample_pert" directory.
 3. (If needed) Appropriately rewrite the "makefile". 
 4. Compile it by "make". 
 5. (If needed) Set the number of threads you use by "export OMP_NUM_THREADS=\#". 
