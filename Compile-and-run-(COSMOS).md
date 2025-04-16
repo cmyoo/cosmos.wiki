@@ -1,28 +1,28 @@
 ### Structure 
-* Main file: \
-  "cosmos.cpp"
+* Main file: 
+  * "cosmos.cpp"
 
-* Header file: \ 
-  "cosmos.h": main header file
-  "ahf2d.h": header file for the apparent horizon finder
+* Header file:  
+  * "cosmos.h": main header file
+  * "ahf2d.h": header file for the apparent horizon finder
 
-* Definitions: \
-  "cosmos_bssn.cpp": calculation of r.h.s of evolution equations and flux terms \
-  "cosmos_initial.cpp": initial conditions and settings \
-  "cosmos_output.cpp": output functions \
-  "cosmos_boundary.cpp": boundary conditions \
-  "cosmos_ahf.cpp": apparent horizon finder \
-  "cosmos_ipol.cpp": interpolation functions with Lagrange interpolation \
-  "cosmos_fluid.cpp": functions for fluid treatment \
-  "cosmos_fmr.cpp": higher layer treatment for the mesh refinement \
+* Definitions: 
+  * "cosmos_bssn.cpp": calculation of r.h.s of evolution equations and flux terms 
+  * "cosmos_initial.cpp": initial conditions and settings 
+  * "cosmos_output.cpp": output functions 
+  * "cosmos_boundary.cpp": boundary conditions 
+  * "cosmos_ahf.cpp": apparent horizon finder 
+  * "cosmos_ipol.cpp": interpolation functions with Lagrange interpolation 
+  * "cosmos_fluid.cpp": functions for fluid treatment 
+  * "cosmos_fmr.cpp": higher layer treatment for the mesh refinement 
 
-* Makefile:  \
-  "makefile"
+* Makefile:  
+  * "makefile"
 
-* Parameter files: \
-  "par_ini.d": main parameter setting \
-  "par_fmr.d": mesh-refinement parameter setting \
-  "par_ahf.d": apparent horizon finder parameter setting
+* Parameter files: 
+  * "par_ini.d": main parameter setting 
+  * "par_fmr.d": mesh-refinement parameter setting 
+  * "par_ahf.d": apparent horizon finder parameter setting
 
 ### Compile and run
 
