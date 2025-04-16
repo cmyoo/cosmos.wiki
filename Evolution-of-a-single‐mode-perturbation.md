@@ -13,4 +13,4 @@ ource/adiabatic_spherical" directory.
 6. Run it by "./cosmos". 
 
 ### How to check the result
-* Check the files expected to be generated.
+* Check [files expected to be generated](files-expected-to-be-generated).
