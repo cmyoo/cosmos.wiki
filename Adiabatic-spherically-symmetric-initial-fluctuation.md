@@ -5,7 +5,7 @@ The main differences from the original source files in this sample code are desc
 
 ### Additional initial data file
 * "ini_all.dat": the data file describing the system soon after the horizon formation. \
-  In the default setting, the time evolution starts from the data given by the data file "ini all.dat". 
+  In the default setting, the time evolution starts from the data given by the data file "ini_all.dat". 
 
 ### How to compile and run
 1. Check if your computer meets the [required system environments](Required-system-environments).
