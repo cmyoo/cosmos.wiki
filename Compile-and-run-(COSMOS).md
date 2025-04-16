@@ -43,3 +43,4 @@
 * "out_xyl.dat": Variables on $xy$-plane as functions of $x$ and $y$
 * "out_xkz.dat": Variables on $xz$-plane as functions of $x$ and $z$
 * "out_const.dat": Time evolution of constraint violations
+* "out_all.dat": Data file that can be used as an initial data file to continue the time evolution
