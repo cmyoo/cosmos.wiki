@@ -35,7 +35,7 @@
 * Execute:  ./cosmos
 
 ### Files expected to be generated
-* "our_AHfig.dat": Shape of the apparent horizon
+* "out_AHfig.dat": Shape of the apparent horizon
 * "out_AH.dat": Time evolution of geometrical variables of the apparent horizon
 * "out_jkz.dat": Variables on $z$-axis as functions of $z$
 * "out_jyl.dat": Variables on $y$-axis as functions of $y$
