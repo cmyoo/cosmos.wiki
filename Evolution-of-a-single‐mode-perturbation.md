@@ -13,13 +13,4 @@ ource/adiabatic_spherical" directory.
 6. Run it by "./cosmos". 
 
 ### How to check the result
-* Files expected to be generated: \
-"our_AHfig.dat": Shape of the apparent horizon\
-"out_AH.dat": Time evolution of geometrical variables of the apparent horizon\
-"out_jkz.dat": Variables on $z$-axis as functions of $z$\
-"out_jyl.dat": Variables on $y$-axis as functions of $y$\
-"out_xkl.dat": Variables on $x$-axis as functions of $x$\
-"out_xyl.dat": Variables on $xy$-plane as functions of $x$ and $y$\
-"out_xkz.dat": Variables on $xz$-plane as functions of $x$ and $z$\
-"out_const.dat": Time evolution of constraint violations
-
+* Check the files expected to be generated.
