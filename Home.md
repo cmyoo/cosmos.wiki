@@ -8,4 +8,4 @@ Please visit [https://sites.google.com/view/cosmoscode/](https://sites.google.co
 
 * [Evolution of a single-mode perturbation](Evolution-of-a-single-mode-perturbation)
 * [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation)
-* Spherically symmetric iso-curvature
+* [Spherically symmetric iso-curvature](https://github.com/cmyoo/cosmos/wiki/Spherically-symmetric-isocurvature)
