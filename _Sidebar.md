@@ -3,4 +3,6 @@
 ### [Required system environments](Required-system-environments)
 ### [Compile and run](Compile-and-run-(COSMOS))
 ### [Examples](Examples)
-* [Evolution of a single mode perturvation](Evolution-of-a-single-mode-perturbation)
+* [Evolution of a single mode perturbation](Evolution-of-a-single-mode-perturbation)
+* [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation)
+* [Spherically symmetric isocurvature](Spherically-symmetric-isocurvature)
