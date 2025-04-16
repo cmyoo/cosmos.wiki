@@ -33,11 +33,11 @@ ource/adiabatic_spherical" directory.
 `t7=1.00058431`\
 `kt7=0.620563702726348`\
 `g(x)=2.+cos(pi*x)`\
-`plot "out_xkl.dat" ind 0 usi 1:(-(2)/1.5*(t0)-1.) ti "initial:$t=0.25000000L$" with l ls 1,\`\
+`plot "out_xkl.dat" ind 0 usi 1:(-($22)/1.5*(t0)-1.) ti "initial:$t=0.25000000L$" with l ls 1,\`\
 `(kt0*Amp*g(x)) ti "" with l ls 2,\`\
-`"out_xkl.dat" ind 1 usi 1:(-(2)/1.5*(t3)-1.) ti "$t=0.50058431L$" with l ls 3,\`\
+`"out_xkl.dat" ind 1 usi 1:(-($22)/1.5*(t3)-1.) ti "$t=0.50058431L$" with l ls 3,\`\
 `(kt3*Amp*g(x)) ti "" with l ls 4,\`\
-`"out_xkl.dat" ind 2 usi 1:(-(2)/1.5*(t5)-1.) ti "$t=0.75058431L$" with l ls 5,\`\
+`"out_xkl.dat" ind 2 usi 1:(-($22)/1.5*(t5)-1.) ti "$t=0.75058431L$" with l ls 5,\`\
 `(kt5*Amp*g(x)) ti "" with l ls 6,\`\
-`"out_xkl.dat" ind 3 usi 1:(-(2)/1.5*(t7)-1.) ti "$t=1.00058431L$" with l ls 7,\`\
+`"out_xkl.dat" ind 3 usi 1:(-($22)/1.5*(t7)-1.) ti "$t=1.00058431L$" with l ls 7,\`\
 `(kt7*Amp*g(x)) ti "" with l ls 8`
