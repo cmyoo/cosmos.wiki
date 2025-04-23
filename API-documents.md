@@ -1,2 +1,2 @@
-API documents are provided in HTML style in [docs directory](https://github.com/cmyoo/cosmos/blob/master/docs/). 
-The main page is [index.html](https://github.com/cmyoo/cosmos/blob/master/docs/html/index.html)
+* API documents are provided in HTML style in [docs directory](https://github.com/cmyoo/cosmos/blob/master/docs/). 
+* The main page is [index.html](https://github.com/cmyoo/cosmos/blob/master/docs/html/index.html)
