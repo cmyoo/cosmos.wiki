@@ -18,6 +18,12 @@ The main differences from the original source files in this sample code are desc
 ### How to check the result
 * Check the [files expected to be generated](Compile-and-run-(COSMOS)#files-expected-to-be-generated).
 
+* Check the contents of the file "out_diff.dat". \
+  The values show the differences from the expected values listed in "exp_xkl.dat". \
+  The values are expected to be less than $\sim 10^{-10}$. \
+  (Most of the values are expected to be at a level of machine precision. \
+  But values of constraint violations, such as "ham", "hamn", "nM_z", and "M_z", may be slightly larger due to cancellation errors). 
+
 * Plot the apparent horizon profile by using "out_AHfig.dat". \
 The gnuplot command to get Fig. 3 in [scalar_iso.pdf](https://github.com/user-attachments/files/19770174/scalar_iso.pdf) is the following. \
 `set hidden3d nooffset` \
