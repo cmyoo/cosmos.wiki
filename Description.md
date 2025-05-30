@@ -1,10 +1,11 @@
-### COSMOS for 3+1 dim simulations 
-* https://github.com/cmyoo/cosmos 
-* Perfect fluid with linear equation of states & massless scalar field
-* Non-Cartesian scale-up coordinates
-* Fixed mesh refinement
-* OpenMP parallelization 
+### What can be calculated with the default settings of COSMOS
 
-### COSMOS-S for 1+1 spherical simulations
-* https://github.com/cmyoo/cosmos-s 
-* Derived from COSMOS with CARTOON method (all items listed above are inherited)
+### Time evolution of the curvature fluctuation
+
+* Initial curvature perturbation profile (https://arxiv.org/abs/2403.11147)
+
+![image](https://github.com/user-attachments/assets/9927d14b-0ddd-4f4f-8150-2d504ec519c3)
+![image](https://github.com/user-attachments/assets/90aa8599-b857-405b-9b19-8580b4b1ebd9)
+
+The corresponding parameters are found in the file `par_ini.d`
+
