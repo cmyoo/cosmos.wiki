@@ -163,7 +163,7 @@
 
 |index|0|1|2|3|4|
 |:-|:-|:-|:-|:-|:-|
-|variable|$\rho$|$\V^x$|$\V^y$|$\V^z$|$\epsilon$|
+|variable|$\rho$|$V^x$|$V^y$|$V^z$|$\epsilon$|
 
 ### temporary variable
 
