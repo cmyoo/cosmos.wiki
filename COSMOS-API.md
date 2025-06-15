@@ -67,6 +67,6 @@
 |[Fmv0](COSMOS-API-FMV0)|Evolution Tools for Physical variables defined in the three dimensional box|
 |[Fmv](COSMOS-API-FMV)|Controller for other Fixed Mesh Refinement levels|
 |[Fmv1](COSMOS-API-FMV1)|Evolution Tools for variables in the refinement grid|
-|Ahf2d|Tools to detect Apparent Horizon in the three dimensional box|
+|[Ahf2d](COSMOS-API-AHF2D)|Tools to detect Apparent Horizon in the three dimensional box|
 
 
