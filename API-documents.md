@@ -2,4 +2,4 @@
 * The documents are also available in [https://cmyoo.github.io/cosmos/](https://cmyoo.github.io/cosmos/)
 
 
-- [COSMOS API documentation](COSMOS-API.md)
+- [COSMOS API documentation](COSMOS-API)
