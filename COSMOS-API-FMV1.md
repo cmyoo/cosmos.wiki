@@ -32,7 +32,9 @@
 
 ### Functions for evolution
 
+|type|name|
+|:-|:-|
 | void |evolve() |
 | void |refine_llay() |
 | void |onestep(int btype) |
-| void |tstep_ipol(int l,int k,int j,int ll, int |kk, int |jj, int |i,double aa,double bb,double cc) |
+| void |tstep_ipol(int l,int k,int j,int ll,int kk,int jj,int i,double aa,double bb,double cc) |

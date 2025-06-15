@@ -102,6 +102,8 @@
 
 ### dynamical variables
 
+- Dynamical variables are basically defined as four dimensional arrays, which the last three indeces are used for the three dimensional grid whereas the first index is for various variables like metric components.  The corresponding number of the first index is as follows.
+
 |type|name|description|
 |:-|:-|:-|
 | double |****bv |  variables (GAUGE,BSSN,fluid,[scalar]) |
@@ -110,7 +112,6 @@
 | double |****bv1 |  variables (two steps before) |
 | double |****bvr |  variables (sum for Rungekutta) |
 
-- Dynamical variables are basically defined as four dimensional arrays, which the last three indeces are used for the three dimensional grid whereas the first index is for various variables like metric components.  The corresponding number of the first index is as follows.
 
  - Gauge
 
@@ -161,7 +162,7 @@
 - primitive variables of fluid
 
 |index|0|1|2|3|4|
-|-|-|-|-|-|
+|:-|:-|:-|:-|:-|:-|
 |variable|$\rho$|$\V^x$|$\V^y$|$\V^z$|$\epsilon$|
 
 ### temporary variable
@@ -195,7 +196,7 @@
 - constraints
 
 |index|description|
-|-|-|
+|:-|:-|
 |0|normalized Hamiltonian constraint|
 |1|Hamiltonian constraint|
 |2|$x$ component of normalized Momemtum constraint|

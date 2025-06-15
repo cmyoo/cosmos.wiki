@@ -1,6 +1,7 @@
 # COSMOS :: Class description for Fmv
 
-- This class is inherited from Fmv0.
+- This class is inherited from Fmv0.  Note that this class is used as a controller for other Fixed Mesh Refinement variables.
+
 
 ## Fmv :: Functions
 
