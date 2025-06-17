@@ -4,6 +4,11 @@ It is originally translated from SACRA code [Tetsuro Yamamoto, Masaru Shibata, K
 
 <!-- Please visit [https://sites.google.com/view/cosmoscode/](https://sites.google.com/view/cosmoscode/) for a list of publications using COSMOS. -->
 
+### How to make a new own project?
+- There are only three steps to start the simplest project written in [Getting Started](Getting-Started).
+- After checking out the simplest case, please see some actual [Examples](Examples).
+
+
 ### COSMOS for 3+1 dim simulations 
 * https://github.com/cmyoo/cosmos 
 * Perfect fluid with linear equation of states & massless scalar field
