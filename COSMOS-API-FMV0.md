@@ -37,15 +37,17 @@
 | int |kkmax |  maximum k for constraint check |
 | int |llmax |  maximum l for constraint check |
 | double |xu,xl, yu,yl, zu,zl |  maximum/minimum of coordinate length |
-| double |dx,dy,dz,dxi,dyi,dzi,dxi2,dyi2,dzi2,dvol |  grid intervals and inverse of those |
-| double |dxi4,dyi4,dzi4 |  dx/12,dx/24 for convenience |
-| double |dxi12,dyi12,dzi12,dxi24,dyi24,dzi24 |  dx/12,dx/24 for convenience |
+| double |dx,dy,dz,dvol |  grid intervals and volume element |
+| double |dxi,dyi,dzi | inverse of grid intervals |
+| double |dxi2,dyi2,dzi2 | dx/2 for convenience |
+| double |dxi4,dyi4,dzi4 |  dx/4 for convenience |
+| double |dxi12,dyi12,dzi12,dxi24,dyi24,dzi24 |  dx/12, dx/24 for convenience |
 | double |t,dt,dt0,dtp,dtpp |  time intervals dtp:previous dtpp:one before previous |
 | double |tmax,cfl,etaa,etab,etabb |  CFL condition and gauge parameters |
 | double |KOep |  Kreiss-Oliger dissipation dissipation term |
 | double |amp |  amplitude of inhomogeneous grid |
 | double |lambda |  cosmological constant |
-| double |pi2,pi4,pi8,pi16 |  4*pi,8*pi,16*pi |
+| double |pi2,pi4,pi8,pi16 |  4\*pi,8\*pi,16\*pi |
 
 
 ### constraints and curvature invariants
@@ -86,7 +88,7 @@
 
 |type|name|description|
 |:-|:-|:-|
-| int |*ju,*jl,*ku,*kl,*lu,*ll |  from innermost grid to outermost buffer grid |
+| int |\*ju,\*jl,\*ku,\*kl,\*lu,\*ll |  from innermost grid to outermost buffer grid |
 | double |*x |  coordinate x |
 | double |*y |  coordinate y |
 | double |*z |  coordinate z |
