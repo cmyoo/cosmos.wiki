@@ -6,60 +6,111 @@ Fluid quantities and dynamical eqs in 3+1 form {#sec:quantities}
 ==============================================
 
 We consider the perfect fluid whose energy-momentum tensor is given by
-$$T_{\mu\nu}=(\rho + P)u_\mu u_\nu +P g_{\mu\nu},$$ where $u^\mu$ is the
+
+$$T_{\mu\nu}=(\rho + P)u_\mu u_\nu +P g_{\mu\nu},$$ 
+
+where $u^\mu$ is the
 fluid four-velocity and the Lorentz factor $\Gamma$ is given by [^1]
 $$\Gamma=-u^\mu n_\mu$$ with $n_\mu$ being the normal one-form for the
 time slice. We also introduce the velocity relative to the Eulerian
-observer $U^\mu$ as [^2] $$u^\mu=\Gamma(n^\mu+U^\mu)$$ with
-$n^\mu U_\mu=0$ and $$\Gamma=\left(1-U^iU_i\right)^{-1/2}. 
-\label{eq:Gam}$$ The fluid energy density measured by the Eulerian
-observer is given by $$E=T^{\mu\nu}n_\mu n_\nu=\Gamma^2(\rho+P)-P. 
-\label{eq:EGam}$$ Let us write the proper rest mass energy density as
+observer $U^\mu$ as [^2] 
+
+$$u^\mu=\Gamma(n^\mu+U^\mu)$$
+with $n^\mu U_\mu=0$ and 
+$$\Gamma=\left(1-U^iU_i\right)^{-1/2}. 
+\label{eq:Gam}$$ 
+
+The fluid energy density measured by the Eulerian
+observer is given by 
+
+$$E=T^{\mu\nu}n_\mu n_\nu=\Gamma^2(\rho+P)-P. 
+\label{eq:EGam}$$ 
+
+Let us write the proper rest mass energy density as
 $\rho_0$. Then, the relativistic specific enthalpy is defined by [^3]
+
 $$h=\frac{\rho+P}{\rho_0}=\frac{\rho_0(1+\varepsilon)+P}{\rho_0},
 \label{eq:ent}
-%=\frac{\rho_0+\rho_{\rm int}+P}{\rho_0}.$$ where $\rho_0\varepsilon$ is
+%=\frac{\rho_0+\rho_{\rm int}+P}{\rho_0}.$$ 
+
+where $\rho_0\varepsilon$ is
 the internal energy. Let $D$ denote the baryon rest mass density
-measured by the Eulerian observer as [^4] $$D=\rho_0\Gamma. 
-\label{eq:DGam}$$ For later convenience, we also introduce the fluid
+measured by the Eulerian observer as [^4] 
+
+$$D=\rho_0\Gamma. 
+\label{eq:DGam}$$
+
+For later convenience, we also introduce the fluid
 momentum density measured by the Eulerian observer $p_\mu$ as
+
 $$p_\mu=(E+P)U_\mu. 
-\label{eq:pmu}$$ Then, the fluid equations are written
-as [@gourgoulhon20123+1] $$\begin{aligned}
+\label{eq:pmu}$$ 
+
+Then, the fluid equations are written
+as [@gourgoulhon20123+1] 
+
+$$\begin{aligned}
 \left(\partial_t-\mathcal L_\beta\right)D&+&D_i(\alpha D U^i)-\alpha K D=0,  \\
 \left(\partial_t-\mathcal L_\beta\right)E&+&\alpha\left[D_ip^i-(E+P)(K+K_{ij}U^iU^j)\right]
 +p^iD_i\alpha=0,  \\
 \left(\partial_t-\mathcal L_\beta\right)p_i&+&
 \alpha D_j(P\delta^j_i+p_iU^j)+\left[P\delta^j_i+p_iU^j\right]
 D_j\alpha
--\alpha K p_i+ED_i\alpha=0. \end{aligned}$$ These equations can be
-rewritten as $$\begin{aligned}
+-\alpha K p_i+ED_i\alpha=0. \end{aligned}$$
+
+These equations can be
+rewritten as 
+
+$$\begin{aligned}
 \partial_t(\sqrt{\gamma}D)&+&\partial_i\left[\alpha\sqrt{\gamma}D\left(U^i-\frac{\beta^i}{\alpha}\right)\right]=0,  \\
 \partial_t(\sqrt{\gamma}E)&+&\partial_i\left[\alpha\sqrt{\gamma}\left(p^i-\frac{\beta^i}{\alpha}E\right)\right]
 +\sqrt{\gamma}\left(p^i\partial_i\alpha-\alpha S_{ij}K^{ij}\right)=0,  \\
 \partial_t(\sqrt{\gamma}p_i)&+&\partial_j \left[\alpha\sqrt{\gamma}\left\{p_i\left(U^j-\frac{\beta^j}{\alpha}\right)+\delta^j_iP\right\}\right]\cr
 &&+\sqrt{\gamma}\left(E\partial_i\alpha-p_j\partial_i\beta^j+\frac{1}{2}\alpha S_{jk}\partial_i\gamma^{jk}\right)=0, \end{aligned}$$
-where $$S_{ij}=(E+P)U_iU_j+P\gamma_{ij}.$$ Let us define the following
-variables: $$\begin{aligned}
+
+where 
+
+$$S_{ij}=(E+P)U_iU_j+P\gamma_{ij}.$$
+
+Let us define the following
+variables: 
+
+$$\begin{aligned}
 \rho_*&=&\sqrt{\gamma}D,\\
 S_0&=&\sqrt{\gamma}E,\\
-S_i&=&\sqrt{\gamma}p_i. \end{aligned}$$ Then, the equations can be
-rewritten as $$\begin{aligned}
+S_i&=&\sqrt{\gamma}p_i. \end{aligned}$$
+
+Then, the equations can be
+rewritten as 
+
+$$\begin{aligned}
 \partial_t\rho_*&+&\partial_i\left[\rho_*V^i\right]=0,  
 \label{eq:continuity}\\
 \partial_tS_0&+&\partial_i\left[S_0V^i+P\sqrt{\gamma}(V^i+\beta^i)\right]
 +S^iD_i\alpha-\alpha \sqrt{\gamma}S_{ij}K^{ij}=0,  
 \label{eq:energycons}\\
 \partial_tS_i&+&\partial_j \left[S_iV^j+\alpha\sqrt{\gamma}\delta^j_iP\right]+S_0D_i\alpha-S_j\partial_i\beta^j+\frac{1}{2}\alpha \sqrt{\gamma}S_{jk}\partial_i\gamma^{jk}=0, 
-\label{eq:euler}\end{aligned}$$ where we have introduced $V^i$ as
-$$V^i=\alpha U^i-\beta^i,$$ and used the following relations
-$$\alpha p^i-E\beta^i=EV^i+P(V^i+\beta^i).$$ Note that $V^i=u^i/u^0$.
+\label{eq:euler}\end{aligned}$$
+
+where we have introduced $V^i$ as
+
+$$V^i=\alpha U^i-\beta^i,$$
+
+and used the following relations
+
+$$\alpha p^i-E\beta^i=EV^i+P(V^i+\beta^i).$$
+
+Note that $V^i=u^i/u^0$.
 [^5] We solve the above equations for the dynamical variables $\rho_*$,
 $S_0$ and $S_i$. The so-called primitive variables are $\rho$, $V^i$ and
-$\varepsilon$. The fluxes are given by $$\begin{aligned}
+$\varepsilon$. The fluxes are given by 
+
+$$\begin{aligned}
 f_{\rho_*}^i&=&\rho_*V^i, \\
 f_{S_0}^i&=&S_0V^i+\sqrt{\gamma}P(V^i+\beta^i), \\
-f_{S_j}^i&=&S_jV^i+\alpha\sqrt{\gamma}\delta^i_jP. \end{aligned}$$ We
+f_{S_j}^i&=&S_jV^i+\alpha\sqrt{\gamma}\delta^i_jP. \end{aligned}$$
+
+We
 note that the variable $\gamma$ in the fluxes can be evaluated by
 $\gamma={\rm e}^{12\psi}\tilde \gamma
 ={\rm e}^{12\psi}f$ with $f$ being the determinant of the reference flat
@@ -67,20 +118,27 @@ metric.
 
 From the Jacobi matrix of the fluxes, we obtain the following expression
 for the three characteristic speeds for three directions:
+
 $$\begin{aligned}
 \lambda_0^i&=&V^i,\\
 \lambda_\pm^i&=&
 \frac{\alpha}{1-U^2c_{\rm s}^2}\left\{U^i(1-c_{\rm s}^2)
 \pm c_{\rm s}\sqrt{(1-U^2)\left[\gamma^{ii}(1-U^2c_{\rm s}^2)-(1-c_{\rm s}^2)U^iU^i\right]}\right\}, \end{aligned}$$
+
 where $c_{\rm s}$ is the sound velocity defined by
-$$c_{\rm s}^2=\left(\frac{\partial P}{\partial\rho}\right)_s$$ with
+
+$$c_{\rm s}^2=\left(\frac{\partial P}{\partial\rho}\right)_s$$
+
+with
 fixed specific entropy $s$.
 
 Primitive variables from dynamical variables {#sec:vartrans}
 ============================================
 
 The equations between the primitive variables and the conserved
-variables are given by $$\begin{aligned}
+variables are given by 
+
+$$\begin{aligned}
 P&=&P(\rho,\varepsilon), 
 \label{eq:ptod1}\\
 \rho_*&=&\sqrt{\gamma}\Gamma\frac{\rho}{1+\varepsilon}, 
@@ -89,19 +147,31 @@ S_0&=&\sqrt{\gamma}\left[\Gamma^2(\rho+P)-P\right],
 \label{eq:ptod3}\\
 S_i&=&\sqrt{\gamma}\left(E+P\right)U_i
 =\frac{1}{\alpha}\left(S_0+\sqrt{\gamma}P\right)\gamma_{ij}\left(V^j+\beta^j\right). 
-\label{eq:ptod4}\end{aligned}$$ We need to invert these equations to
+\label{eq:ptod4}\end{aligned}$$
+
+We need to invert these equations to
 obtain the primitive variables from the dynamical variables.
 
 From Eqs. [\[eq:Gam\]](#eq:Gam){reference-type="eqref"
 reference="eq:Gam"} and [\[eq:pmu\]](#eq:pmu){reference-type="eqref"
-reference="eq:pmu"}, we obtain $$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), 
-\label{eq:Gam2p2}$$ where $p^2=p^\mu p_\mu$. From
+reference="eq:pmu"}, we obtain 
+
+$$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), 
+\label{eq:Gam2p2}$$
+
+where $p^2=p^\mu p_\mu$. From
 Eq. [\[eq:EGam\]](#eq:EGam){reference-type="eqref" reference="eq:EGam"},
-we find $$\Gamma^2=\frac{E+P}{\rho+P}. 
-\label{eq:Gam2}$$ Substituting
+we find 
+
+$$\Gamma^2=\frac{E+P}{\rho+P}. 
+\label{eq:Gam2}$$ 
+
+Substituting
 Eq. [\[eq:Gam2\]](#eq:Gam2){reference-type="eqref" reference="eq:Gam2"},
 into Eq. [\[eq:Gam2p2\]](#eq:Gam2p2){reference-type="eqref"
-reference="eq:Gam2p2"}, we obtain $$p^2-E^2-(P-\rho)E+\rho P=0. 
+reference="eq:Gam2p2"}, we obtain 
+
+$$p^2-E^2-(P-\rho)E+\rho P=0. 
 \label{eq:Prho}$$
 
 Barotropic EoM {#sec:baro}
@@ -120,22 +190,41 @@ the value of $\Gamma$ is given by
 Eq. [\[eq:Gam2\]](#eq:Gam2){reference-type="eqref" reference="eq:Gam2"}.
 From Eq. [\[eq:ptod4\]](#eq:ptod4){reference-type="eqref"
 reference="eq:ptod4"}, the value of $V^i$ is given by
+
 $$V^i=\alpha U^i-\beta^i=\alpha\frac{\gamma^{ij}S_j}{S_0+\sqrt{\gamma}P}-\beta^i.$$
+
 The value of $\varepsilon$ is given by
+
 $$\varepsilon=\frac{\rho-\rho_0}{\rho_0}=\frac{\sqrt{\gamma}\Gamma\rho-\rho_*}{\rho_*}. 
 \label{eq:varep}$$
 
 For the case $P=w\rho$, we obtain
+
 $$\rho=\frac{1}{2w}\left[-(1-w)E+\sqrt{E^2(1-w)^2+4w(E^2-p^2)}\right].$$
+
 From Eq. [\[eq:Gam2\]](#eq:Gam2){reference-type="eqref"
 reference="eq:Gam2"}, the value of $\Gamma$ is given by
-$$\Gamma^2=\frac{E+w\rho}{(1+w)\rho}.$$ From the conservation equation
+
+$$\Gamma^2=\frac{E+w\rho}{(1+w)\rho}.$$ 
+
+From the conservation equation
 $u^\mu\nabla_\nu T_\mu^\nu=0$ and the continuity equation
 $\nabla_\mu(\rho_0 u^\mu)=0$, we obtain
-$$\mathrm{d}\ln(1+\varepsilon)=w\mathrm{d}\ln\rho_0.$$ Then, the value
-of $\varepsilon$ is given by $$\varepsilon=C\rho_0^w-1,$$ or,
-equivalently, $$\varepsilon=\varepsilon_\rho:=C'\rho^{w/(1+w)}-1, 
-\label{eq:vareps}$$ where $C$ and $C'$ are integration constants fixed
+
+$$\mathrm{d}\ln(1+\varepsilon)=w\mathrm{d}\ln\rho_0.$$
+
+Then, the value
+of $\varepsilon$ is given by 
+
+$$\varepsilon=C\rho_0^w-1,$$
+
+or,
+equivalently, 
+
+$$\varepsilon=\varepsilon_\rho:=C'\rho^{w/(1+w)}-1, 
+\label{eq:vareps}$$ 
+
+where $C$ and $C'$ are integration constants fixed
 by the initial condition. If we solve
 Eq. [\[eq:continuity\]](#eq:continuity){reference-type="eqref"
 reference="eq:continuity"}, the value of $\varepsilon$ calculated by
@@ -152,32 +241,52 @@ Upstream-centered Scheme for Conserva-tion
 Laws) [@2000JCoPh.160..241K; @Shibata:2005jv].
 
 For simplicity, let us consider the following 1-dimensional equation in
-a conserved form: $$\partial_t u +\partial_x f(u)=0.$$ We evaluate the
+a conserved form: 
+
+$$\partial_t u +\partial_x f(u)=0.$$ 
+
+We evaluate the
 flux in a finite difference formula through the values at mid-points
 between two grid points as follows:
+
 $$\partial_t u=-\frac{1}{\Delta x}\left(f_{i+1/2}-f_{i-1/2}\right). 
 \label{eq:evo}$$
 
 In order to evaluate $f_{i\pm1/2}$, we first introduce the following
 variables for the value of $u$ at the point specified by $i+1/2$:
+
 $$\begin{aligned}
 (u_L)_{i+1/2}&=&u_i+\frac{1}{4}\left((1-\kappa)(\bar \Delta_-)_i+(1+\kappa)(\bar \Delta_+)_i\right),
 \label{eq:uL}\\
 (u_R)_{i+1/2}&=&u_{i+1}-\frac{1}{4}\left((1-\kappa)(\bar \Delta_+)_{i+1}+(1+\kappa)(\bar \Delta_-)_{i+1}\right), 
-\label{eq:uR}\end{aligned}$$ where $\kappa$ is a parameter to specify
+\label{eq:uR}\end{aligned}$$
+
+where $\kappa$ is a parameter to specify
 the way to the interpolation, and $(\bar \Delta_\pm)_i$ is defined by
+
 $$\begin{aligned}
 (\bar \Delta_+)_i&=&{\rm minmod}((\Delta_+)_i,b(\Delta_-)_i),\\
 (\bar \Delta_-)_i&=&{\rm minmod}((\Delta_-)_i,b(\Delta_+)_i)\end{aligned}$$
-with $$\begin{aligned}
+
+with 
+
+$$\begin{aligned}
 (\Delta_+)_i&=&u_{i+1}-u_i,\\
-(\Delta_-)_i&=&u_i-u_{i-1}.\end{aligned}$$ The function minmod($a$,$b$)
+(\Delta_-)_i&=&u_i-u_{i-1}.\end{aligned}$$
+
+The function minmod($a$,$b$)
 returns 0 if $a$ and $b$ have different signs, and if not, the value of
 one of the arguments which has a smaller absolute value. That is,
+
 $${\rm minmod}(a,b)={\rm sign}(a){\rm max}(0,{\rm min}(|a|,{\rm sign}(a) b)).$$
+
 Then, the flux is evaluated as
-$$f=\frac{1}{2}\left(f(u_L)+f(u_R)-a^*(u_R-u_L)\right),$$ where $a^*$ is
+
+$$f=\frac{1}{2}\left(f(u_L)+f(u_R)-a^*(u_R-u_L)\right),$$
+
+where $a^*$ is
 the value of the fastest characteristic speed given by
+
 $$a^*={\rm max}\{|\lambda_{0L}|,|\lambda_{+L}|,|\lambda_{-L}|,|\lambda_{0R}|,|\lambda_{+R}|,|\lambda_{-R}|\}.$$
 
 Consistency check 
