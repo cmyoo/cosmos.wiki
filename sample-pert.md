@@ -120,10 +120,10 @@ From the Jacobi matrix of the fluxes, we obtain the following expression
 for the three characteristic speeds for three directions:
 
 $$\begin{aligned}
-\lambda_0^i&=&V^i,\\
+\lambda_0^i&=&V^i,\\ 
 \lambda_\pm^i&=&
-\frac{\alpha}{1-U^2c_{\rm s}^2}\left\{U^i(1-c_{\rm s}^2)
-\pm c_{\rm s}\sqrt{(1-U^2)\left[\gamma^{ii}(1-U^2c_{\rm s}^2)-(1-c_{\rm s}^2)U^iU^i\right]}\right\}, \end{aligned}$$
+\frac{\alpha}{1-U^2c_{\rm s}^2}\left\\{U^i(1-c_{\rm s}^2)
+\pm c_{\rm s}\sqrt{(1-U^2)\left[\gamma^{ii}(1-U^2c_{\rm s}^2)-(1-c_{\rm s}^2)U^iU^i\right]}\right\\}, \end{aligned}$$
 
 where $c_{\rm s}$ is the sound velocity defined by
 
