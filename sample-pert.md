@@ -241,9 +241,9 @@ In order to evaluate $f_{i\pm1/2}$, we first introduce the following
 variables for the value of $u$ at the point specified by $i+1/2$:
 
 $$\begin{aligned}
-(u_L)_{i+1/2}&=&u_i+\frac{1}{4}\left((1-\kappa)(\bar \Delta\_-)_i+(1+\kappa)(\bar \Delta\_+)_i\right),
+(u_L)_{i+1/2}&=&u_i+\frac{1}{4}\left((1-\kappa)(\bar \Delta\_-)\_i+(1+\kappa)(\bar \Delta\_+)\_i\right),
 \label{eq:uL}\\
-(u_R)_{i+1/2}&=&u_{i+1}-\frac{1}{4}\left((1-\kappa)(\bar{\Delta}\_+)_{i+1}+(1+\kappa)(\bar{\Delta}\_-)_{i+1}\right), 
+(u_R)_{i+1/2}&=&u_{i+1}-\frac{1}{4}\left((1-\kappa)(\bar{\Delta}\_+)\_{i+1}+(1+\kappa)(\bar{\Delta}\_-)\_{i+1}\right), 
 \label{eq:uR}\end{aligned}$$
 
 where $\kappa$ is a parameter to specify
@@ -267,12 +267,12 @@ $${\rm minmod}(a,b)={\rm sign}(a){\rm max}(0,{\rm min}(|a|,{\rm sign}(a) b)).$$
 
 Then, the flux is evaluated as
 
-$$f=\frac{1}{2}\left(f(u_L)+f(u_R)-a^\*(u_R-u_L)\right),$$
+$$f=\frac{1}{2}\left(f(u\_L)+f(u\_R)-a^\*(u\_R-u\_L)\right),$$
 
 where $a^\*$ is
 the value of the fastest characteristic speed given by
 
-$$a^\*={\rm max}\{|\lambda_{0L}|,|\lambda_{+L}|,|\lambda_{-L}|,|\lambda_{0R}|,|\lambda_{+R}|,|\lambda_{-R}|\}.$$
+$$a^\*={\rm max}\{|\lambda\_{0L}|,|\lambda\_{+L}|,|\lambda\_{-L}|,|\lambda\_{0R}|,|\lambda\_{+R}|,|\lambda\_{-R}|\}.$$
 
 ### Consistency check 
 
@@ -288,10 +288,10 @@ perturbation solution. The linear perturbation equations and useful
 gauge invariant variables are summarized in Appendix. For simplicity, we
 consider the following single-mode perturbation:
 
-$$\Phi(t,\bm x)=\mathcal A f(t)g(\bm x)=\mathcal A f(t) \sum_{i=1}^3 \cos(k x_i), 
+$$\Phi(t,\mathbf{x})=\mathcal A f(t)g(\mathbf{x})=\mathcal A f(t) \sum\_{i=1}^3 \cos(k x\_i), 
 \label{eq:Phisol}$$
 
-where each component $x_i$ denotes the spatial
+where each component $x\_i$ denotes the spatial
 coordinates $x$, $y$ and $z$, and $f(t)$ gives the growing mode solution
 of the master equation
 [\[eq:forPhi\]](#eq:forPhi){reference-type="eqref"
@@ -308,8 +308,8 @@ constraint equations [\[eq:hamcon\]](#eq:hamcon){reference-type="eqref"
 reference="eq:hamcon"} and
 [\[eq:momcon\]](#eq:momcon){reference-type="eqref"
 reference="eq:momcon"} are satisfied. That is, we need not solve the
-constraint equations but calculate the value of $S_0=\sqrt{\gamma}E$ and
-$S_i=\sqrt{\gamma}p_i$ from the geometrical variables through constraint
+constraint equations but calculate the value of $S\_0=\sqrt{\gamma}E$ and
+$S\_i=\sqrt{\gamma}p\_i$ from the geometrical variables through constraint
 equations [\[eq:hamcon\]](#eq:hamcon){reference-type="eqref"
 reference="eq:hamcon"} and
 [\[eq:momcon\]](#eq:momcon){reference-type="eqref"
