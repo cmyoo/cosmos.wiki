@@ -129,7 +129,7 @@ variables are given by
 $$\begin{aligned}
 P&=&P(\rho,\varepsilon), 
 \label{eq:ptod1}\\
-\rho_*&=&\sqrt{\gamma}\Gamma\frac{\rho}{1+\varepsilon}, 
+\rho_\*&=&\sqrt{\gamma}\Gamma\frac{\rho}{1+\varepsilon}, 
 \label{eq:ptod2}\\
 S_0&=&\sqrt{\gamma}\left[\Gamma^2(\rho+P)-P\right], 
 \label{eq:ptod3}\\
@@ -182,7 +182,7 @@ $$V^i=\alpha U^i-\beta^i=\alpha\frac{\gamma^{ij}S_j}{S_0+\sqrt{\gamma}P}-\beta^i
 
 The value of $\varepsilon$ is given by
 
-$$\varepsilon=\frac{\rho-\rho_0}{\rho_0}=\frac{\sqrt{\gamma}\Gamma\rho-\rho_*}{\rho_*}. 
+$$\varepsilon=\frac{\rho-\rho_0}{\rho_0}=\frac{\sqrt{\gamma}\Gamma\rho-\rho_\*}{\rho_\*}. 
 \label{eq:varep}$$
 
 For the case $P=w\rho$, we obtain
@@ -243,7 +243,7 @@ variables for the value of $u$ at the point specified by $i+1/2$:
 $$\begin{aligned}
 (u_L)_{i+1/2}&=&u_i+\frac{1}{4}\left((1-\kappa)(\bar \Delta_-)_i+(1+\kappa)(\bar \Delta_+)_i\right),
 \label{eq:uL}\\
-(u_R)_{i+1/2}&=&u_{i+1}-\frac{1}{4}\left((1-\kappa)(\bar \Delta_+)_{i+1}+(1+\kappa)(\bar \Delta_-)_{i+1}\right), 
+(u_R)_{i+1/2}&=&u_{i+1}-\frac{1}{4}\left((1-\kappa)(\bar{\Delta}_+)_{i+1}+(1+\kappa)(\bar{\Delta}_-)_{i+1}\right), 
 \label{eq:uR}\end{aligned}$$
 
 where $\kappa$ is a parameter to specify
