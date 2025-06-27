@@ -241,23 +241,23 @@ In order to evaluate $f_{i\pm1/2}$, we first introduce the following
 variables for the value of $u$ at the point specified by $i+1/2$:
 
 $$\begin{aligned}
-(u_L)_{i+1/2}&=&u_i+\frac{1}{4}\left((1-\kappa)(\bar \Delta_-)_i+(1+\kappa)(\bar \Delta_+)_i\right),
+(u_L)_{i+1/2}&=&u_i+\frac{1}{4}\left((1-\kappa)(\bar \Delta\_-)_i+(1+\kappa)(\bar \Delta\_+)_i\right),
 \label{eq:uL}\\
-(u_R)_{i+1/2}&=&u_{i+1}-\frac{1}{4}\left((1-\kappa)(\bar{\Delta}_+)_{i+1}+(1+\kappa)(\bar{\Delta}_-)_{i+1}\right), 
+(u_R)_{i+1/2}&=&u_{i+1}-\frac{1}{4}\left((1-\kappa)(\bar{\Delta}\_+)_{i+1}+(1+\kappa)(\bar{\Delta}\_-)_{i+1}\right), 
 \label{eq:uR}\end{aligned}$$
 
 where $\kappa$ is a parameter to specify
 the way to the interpolation, and $(\bar \Delta_\pm)_i$ is defined by
 
 $$\begin{aligned}
-(\bar \Delta_+)_i&=&{\rm minmod}((\Delta_+)_i,b(\Delta_-)_i),\\
-(\bar \Delta_-)_i&=&{\rm minmod}((\Delta_-)_i,b(\Delta_+)_i)\end{aligned}$$
+(\bar \Delta\_+)_i&=&{\rm minmod}((\Delta\_+)\_i,b(\Delta\_-)\_i),\\
+(\bar \Delta\_-)_i&=&{\rm minmod}((\Delta\_-)\_i,b(\Delta\_+)\_i)\end{aligned}$$
 
 with 
 
 $$\begin{aligned}
-(\Delta_+)_i&=&u_{i+1}-u_i,\\
-(\Delta_-)_i&=&u_i-u_{i-1}.\end{aligned}$$
+(\Delta\_+)\_i&=&u\_{i+1}-u\_i,\\
+(\Delta\_-)\_i&=&u\_i-u\_{i-1}.\end{aligned}$$
 
 The function minmod($a$,$b$)
 returns 0 if $a$ and $b$ have different signs, and if not, the value of
@@ -267,12 +267,12 @@ $${\rm minmod}(a,b)={\rm sign}(a){\rm max}(0,{\rm min}(|a|,{\rm sign}(a) b)).$$
 
 Then, the flux is evaluated as
 
-$$f=\frac{1}{2}\left(f(u_L)+f(u_R)-a^*(u_R-u_L)\right),$$
+$$f=\frac{1}{2}\left(f(u_L)+f(u_R)-a^\*(u_R-u_L)\right),$$
 
-where $a^*$ is
+where $a^\*$ is
 the value of the fastest characteristic speed given by
 
-$$a^*={\rm max}\{|\lambda_{0L}|,|\lambda_{+L}|,|\lambda_{-L}|,|\lambda_{0R}|,|\lambda_{+R}|,|\lambda_{-R}|\}.$$
+$$a^\*={\rm max}\{|\lambda_{0L}|,|\lambda_{+L}|,|\lambda_{-L}|,|\lambda_{0R}|,|\lambda_{+R}|,|\lambda_{-R}|\}.$$
 
 ### Consistency check 
 
