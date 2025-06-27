@@ -529,9 +529,9 @@ Eqs. ([\[eq:Psi\]](#eq:Psi){reference-type="ref" reference="eq:Psi"},
 $\chi=\beta=0$ in the synchronous gauge, from
 Eq. [\[eq:Phichi\]](#eq:Phichi){reference-type="eqref"
 reference="eq:Phichi"}, we obtain
-$$\frac{h(t,\bm x)}{\mathcal A g(\bm x)}=-2\int\_0^t \mathrm{d}t'\frac{1}{a^2(t')}\int^{t'}\_0\mathrm{d}t''f(t'').$$
+$$\frac{h(t,\mathbf{x})}{\mathcal A g(\mathbf{x})}=-2\int\_0^t \mathrm{d}t'\frac{1}{a^2(t')}\int^{t'}\_0\mathrm{d}t''f(t'').$$
 This integration can be numerically performed. Then, by using the
-numerical solution of $h(t,\bm x)$, we obtain the perturbation variables
+numerical solution of $h(t,\mathbf{x})$, we obtain the perturbation variables
 $\xi$, $\kappa$, $A$, $\delta$ and $v$ through
 Eqs. ([\[eq:Psixi\]](#eq:Psixi){reference-type="ref"
 reference="eq:Psixi"}, [\[eq:Deldel\]](#eq:Deldel){reference-type="ref"
@@ -543,11 +543,11 @@ $t=t\_{\rm i}:=1/(2H\_{\rm i})$, we obtain the values of the geometrical
 variables as follows: 
 
 $$\begin{aligned}
-    \frac{h(t\_{\rm i},\bm x)}{\mathcal A g(\bm x)}&=&0.0370205697380725 L^2, \\
-    \frac{\kappa(t\_{\rm i},\bm x)}{\mathcal A g(\bm x)}&=&-0.178126451216426, \\
-    \frac{\xi(t\_{\rm i},\bm x)}{\mathcal A g(\bm x)}&=&0.181157064844222, \\
-    \frac{v(t\_{\rm i},\bm x)}{\mathcal A g(\bm x)}&=&-0.01470597764359731 L, \\
-    \frac{A(t\_{\rm i},\bm x)}{\mathcal A g(\bm x)}&=&-0.0725272477763359 L^2.  \end{aligned}$$
+    \frac{h(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})}&=&0.0370205697380725 L^2, \\
+    \frac{\kappa(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})}&=&-0.178126451216426, \\
+    \frac{\xi(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})}&=&0.181157064844222, \\
+    \frac{v(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})}&=&-0.01470597764359731 L, \\
+    \frac{A(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})}&=&-0.0725272477763359 L^2.  \end{aligned}$$
 
 ### Other useful gauge invariant variables
 
@@ -556,8 +556,8 @@ $\mathcal K$ and $\Xi$ by $\widetilde{\mathcal K}$ and $\widetilde\Xi$
 defined as 
 
 $$\begin{aligned}
-\widetilde{\mathcal K}&:=&\kappa-\left[\frac{1}{2}(1+w)\left(3H-\frac{\Lambda}{H}\right)-\frac{1}{3a^2H}\triangle\right]\left(\beta+v\right), \\
-\widetilde \Xi&:=&A-\frac{1}{a^2}\left(\beta+v\right). \end{aligned}$$
+\widetilde{\mathcal K}:=&\kappa-\left[\frac{1}{2}(1+w)\left(3H-\frac{\Lambda}{H}\right)-\frac{1}{3a^2H}\triangle\right]\left(\beta+v\right), \\
+\widetilde \Xi:=&A-\frac{1}{a^2}\left(\beta+v\right). \end{aligned}$$
 By definition, these varables are equivalent to the perturbation of the
 trace and the traceless part of the extrinsic curvature in the comoving
 gauge $v+\beta=0$ or equivalently $u^\mu=n^\mu$. Therefore, these two
