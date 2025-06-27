@@ -18,7 +18,9 @@ observer $U^\mu$ as [^2]
 $$u^\mu=\Gamma(n^\mu+U^\mu)$$
 
 with
-$n^\mu U_\mu=0$ and $\Gamma=\left(1-U^iU_i\right)^{-1/2}. \label{eq:Gam}$
+$n^\mu U_\mu=0$ and 
+
+$$\Gamma=\left(1-U^iU_i\right)^{-1/2}. \label{eq:Gam}$$
 
 The fluid energy density measured by the Eulerian
 observer is given by 
@@ -48,10 +50,10 @@ Then, the fluid equations are written
 as [@gourgoulhon20123+1] 
 
 $$\begin{aligned}
-\left(\partial_t-\mathcal L_\beta\right)D&+&D_i(\alpha D U^i)-\alpha K D=0,  \\
-\left(\partial_t-\mathcal L_\beta\right)E&+&\alpha\left[D_ip^i-(E+P)(K+K_{ij}U^iU^j)\right]
+\left(\partial_t-\mathcal L_\beta\right)D+&D_i(\alpha D U^i)-\alpha K D=0,  \\
+\left(\partial_t-\mathcal L_\beta\right)E+&\alpha\left[D_ip^i-(E+P)(K+K_{ij}U^iU^j)\right]
 +p^iD_i\alpha=0,  \\
-\left(\partial_t-\mathcal L_\beta\right)p_i&+&
+\left(\partial_t-\mathcal L_\beta\right)p_i+&
 \alpha D_j(P\delta^j_i+p_iU^j)+\left[P\delta^j_i+p_iU^j\right]
 D_j\alpha
 -\alpha K p_i+ED_i\alpha=0. \end{aligned}$$
@@ -60,11 +62,11 @@ These equations can be
 rewritten as 
 
 $$\begin{aligned}
-\partial_t(\sqrt{\gamma}D)&+&\partial_i\left[\alpha\sqrt{\gamma}D\left(U^i-\frac{\beta^i}{\alpha}\right)\right]=0,  \\
-\partial_t(\sqrt{\gamma}E)&+&\partial_i\left[\alpha\sqrt{\gamma}\left(p^i-\frac{\beta^i}{\alpha}E\right)\right]
+\partial_t(\sqrt{\gamma}D)+&\partial_i\left[\alpha\sqrt{\gamma}D\left(U^i-\frac{\beta^i}{\alpha}\right)\right]=0,  \\
+\partial_t(\sqrt{\gamma}E)+&\partial_i\left[\alpha\sqrt{\gamma}\left(p^i-\frac{\beta^i}{\alpha}E\right)\right]
 +\sqrt{\gamma}\left(p^i\partial_i\alpha-\alpha S_{ij}K^{ij}\right)=0,  \\
-\partial_t(\sqrt{\gamma}p_i)&+&\partial_j \left[\alpha\sqrt{\gamma}\left\\{p_i\left(U^j-\frac{\beta^j}{\alpha}\right)+\delta^j_iP\right\\}\right]\cr
-&&+\sqrt{\gamma}\left(E\partial_i\alpha-p_j\partial_i\beta^j+\frac{1}{2}\alpha S_{jk}\partial_i\gamma^{jk}\right)=0, \end{aligned}$$
+\partial_t(\sqrt{\gamma}p_i)+&\partial_j \left[\alpha\sqrt{\gamma}\left\\{p_i\left(U^j-\frac{\beta^j}{\alpha}\right)+\delta^j_iP\right\\}\right]\cr
+&+\sqrt{\gamma}\left(E\partial_i\alpha-p_j\partial_i\beta^j+\frac{1}{2}\alpha S_{jk}\partial_i\gamma^{jk}\right)=0, \end{aligned}$$
 where $$S_{ij}=(E+P)U_iU_j+P\gamma_{ij}.$$
 
 Let us define the following
@@ -79,12 +81,12 @@ Then, the equations can be
 rewritten as 
 
 $$\begin{aligned}
-\partial_t\rho_*&+&\partial_i\left[\rho_*V^i\right]=0,
+\partial_t\rho\_\*+&\partial_i\left[\rho\_\*V^i\right]=0,
 \label{eq:continuity}\\
-\partial_tS_0&+&\partial_i\left[S_0V^i+P\sqrt{\gamma}(V^i+\beta^i)\right]
-+S^iD_i\alpha-\alpha \sqrt{\gamma}S_{ij}K^{ij}=0,  
+\partial_tS\_0+&\partial\_i\left[S\_0V^i+P\sqrt{\gamma}(V^i+\beta^i)\right]
++S^iD\_i\alpha-\alpha \sqrt{\gamma}S\_{ij}K^{ij}=0,  
 \label{eq:energycons}\\
-\partial_tS_i&+&\partial_j \left[S_iV^j+\alpha\sqrt{\gamma}\delta^j_iP\right]+S_0D_i\alpha-S_j\partial_i\beta^j+\frac{1}{2}\alpha \sqrt{\gamma}S_{jk}\partial_i\gamma^{jk}=0, 
+\partial\_tS_i+&\partial_j \left[S\_iV^j+\alpha\sqrt{\gamma}\delta^j\_iP\right]+S\_0D\_i\alpha-S\_j\partial\_i\beta^j+\frac{1}{2}\alpha \sqrt{\gamma}S\_{jk}\partial\_i\gamma^{jk}=0, 
 \label{eq:euler}\end{aligned}$$
 
 where we have introduced $V^i$ as
@@ -94,7 +96,7 @@ $\alpha p^i-E\beta^i=EV^i+P(V^i+\beta^i).$
 
 Note that $V^i=u^i/u^0$.
 [^5] We solve the above equations for the dynamical variables $\rho_*$,
-$S_0$ and $S_i$. The so-called primitive variables are $\rho$, $V^i$ and
+$S\_0$ and $S\_i$. The so-called primitive variables are $\rho$, $V^i$ and
 $\varepsilon$. The fluxes are given by 
 
 $$\begin{aligned}
@@ -140,8 +142,7 @@ S_i =&\sqrt{\gamma}\left(E+P\right)U_i
 We need to invert these equations to
 obtain the primitive variables from the dynamical variables.
 
-From Eqs. [\[eq:Gam\]](#eq:Gam){reference-type="eqref"
-reference="eq:Gam"} and [\[eq:pmu\]](#eq:pmu){reference-type="eqref"
+From Eqs. {eq}`eq:Gam` and [\[eq:pmu\]](#eq:pmu){reference-type="eqref"
 reference="eq:pmu"}, we obtain 
 
 $$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), 
