@@ -5,29 +5,32 @@ The relation is written as much as possible.
 ### Fluid quantities and dynamical eqs in 3+1 form
 
 We consider the perfect fluid whose energy-momentum tensor is given by
+
 $$T_{\mu\nu}=(\rho + P)u_\mu u_\nu +P g_{\mu\nu},$$
 
 where $u^\mu$ is the
 fluid four-velocity and the Lorentz factor $\Gamma$ is given by [^1]
-$$\Gamma=-u^\mu n_\mu$$
-
+$\Gamma=-u^\mu n_\mu$
 with $n_\mu$ being the normal one-form for the
 time slice. We also introduce the velocity relative to the Eulerian
-observer $U^\mu$ as [^2] $$u^\mu=\Gamma(n^\mu+U^\mu)$$
+observer $U^\mu$ as [^2] 
+
+$$u^\mu=\Gamma(n^\mu+U^\mu)$$
 
 with
-$n^\mu U_\mu=0$ and $$\Gamma=\left(1-U^iU_i\right)^{-1/2}. 
-\label{eq:Gam}$$
+$n^\mu U_\mu=0$ and $\Gamma=\left(1-U^iU_i\right)^{-1/2}. \label{eq:Gam}$
 
 The fluid energy density measured by the Eulerian
-observer is given by $$E=T^{\mu\nu}n_\mu n_\nu=\Gamma^2(\rho+P)-P. 
+observer is given by 
+
+$$E=T^{\mu\nu}n_\mu n_\nu=\Gamma^2(\rho+P)-P. 
 \label{eq:EGam}$$
 
 Let us write the proper rest mass energy density as
 $\rho_0$. Then, the relativistic specific enthalpy is defined by [^3]
+
 $$h=\frac{\rho+P}{\rho_0}=\frac{\rho_0(1+\varepsilon)+P}{\rho_0},
 \label{eq:ent}
-%=\frac{\rho_0+\rho_{\rm int}+P}{\rho_0}
 .$$
 
 where $\rho_0\varepsilon$ is
@@ -37,11 +40,14 @@ measured by the Eulerian observer as [^4] $$D=\rho_0\Gamma.
 
 For later convenience, we also introduce the fluid
 momentum density measured by the Eulerian observer $p_\mu$ as
+
 $$p_\mu=(E+P)U_\mu. 
 \label{eq:pmu}$$
 
 Then, the fluid equations are written
-as [@gourgoulhon20123+1] $$\begin{aligned}
+as [@gourgoulhon20123+1] 
+
+$$\begin{aligned}
 \left(\partial_t-\mathcal L_\beta\right)D&+&D_i(\alpha D U^i)-\alpha K D=0,  \\
 \left(\partial_t-\mathcal L_\beta\right)E&+&\alpha\left[D_ip^i-(E+P)(K+K_{ij}U^iU^j)\right]
 +p^iD_i\alpha=0,  \\
@@ -51,23 +57,29 @@ D_j\alpha
 -\alpha K p_i+ED_i\alpha=0. \end{aligned}$$
 
 These equations can be
-rewritten as $$\begin{aligned}
+rewritten as 
+
+$$\begin{aligned}
 \partial_t(\sqrt{\gamma}D)&+&\partial_i\left[\alpha\sqrt{\gamma}D\left(U^i-\frac{\beta^i}{\alpha}\right)\right]=0,  \\
 \partial_t(\sqrt{\gamma}E)&+&\partial_i\left[\alpha\sqrt{\gamma}\left(p^i-\frac{\beta^i}{\alpha}E\right)\right]
 +\sqrt{\gamma}\left(p^i\partial_i\alpha-\alpha S_{ij}K^{ij}\right)=0,  \\
-\partial_t(\sqrt{\gamma}p_i)&+&\partial_j \left[\alpha\sqrt{\gamma}\left\{p_i\left(U^j-\frac{\beta^j}{\alpha}\right)+\delta^j_iP\right\}\right]\cr
+\partial_t(\sqrt{\gamma}p_i)&+&\partial_j \left[\alpha\sqrt{\gamma}\left\\{p_i\left(U^j-\frac{\beta^j}{\alpha}\right)+\delta^j_iP\right\\}\right]\cr
 &&+\sqrt{\gamma}\left(E\partial_i\alpha-p_j\partial_i\beta^j+\frac{1}{2}\alpha S_{jk}\partial_i\gamma^{jk}\right)=0, \end{aligned}$$
 where $$S_{ij}=(E+P)U_iU_j+P\gamma_{ij}.$$
 
 Let us define the following
-variables: $$\begin{aligned}
+variables: 
+
+$$\begin{aligned}
 \rho_*&=&\sqrt{\gamma}D,\\
 S_0&=&\sqrt{\gamma}E,\\
 S_i&=&\sqrt{\gamma}p_i. \end{aligned}$$
 
 Then, the equations can be
-rewritten as $$\begin{aligned}
-\partial_t\rho_*&+&\partial_i\left[\rho_*V^i\right]=0,  
+rewritten as 
+
+$$\begin{aligned}
+\partial_t\rho_*&+&\partial_i\left[\rho_*V^i\right]=0,
 \label{eq:continuity}\\
 \partial_tS_0&+&\partial_i\left[S_0V^i+P\sqrt{\gamma}(V^i+\beta^i)\right]
 +S^iD_i\alpha-\alpha \sqrt{\gamma}S_{ij}K^{ij}=0,  
@@ -76,43 +88,45 @@ rewritten as $$\begin{aligned}
 \label{eq:euler}\end{aligned}$$
 
 where we have introduced $V^i$ as
-$$V^i=\alpha U^i-\beta^i,$$
-
+$V^i=\alpha U^i-\beta^i,$
 and used the following relations
-$$\alpha p^i-E\beta^i=EV^i+P(V^i+\beta^i).$$
+$\alpha p^i-E\beta^i=EV^i+P(V^i+\beta^i).$
 
 Note that $V^i=u^i/u^0$.
 [^5] We solve the above equations for the dynamical variables $\rho_*$,
 $S_0$ and $S_i$. The so-called primitive variables are $\rho$, $V^i$ and
-$\varepsilon$. The fluxes are given by $$\begin{aligned}
+$\varepsilon$. The fluxes are given by 
+
+$$\begin{aligned}
 f_{\rho_*}^i&=&\rho_*V^i, \\
 f_{S_0}^i&=&S_0V^i+\sqrt{\gamma}P(V^i+\beta^i), \\
 f_{S_j}^i&=&S_jV^i+\alpha\sqrt{\gamma}\delta^i_jP. \end{aligned}$$
 
-We
-note that the variable $\gamma$ in the fluxes can be evaluated by
+We note that the variable $\gamma$ in the fluxes can be evaluated by
 $\gamma={\rm e}^{12\psi}\tilde \gamma
-={\rm e}^{12\psi}f$ with $f$ being the determinant of the reference flat
-metric.
+={\rm e}^{12\psi}f$ with $f$ being the determinant of the reference flat metric.
 
 From the Jacobi matrix of the fluxes, we obtain the following expression
 for the three characteristic speeds for three directions:
+
 $$\begin{aligned}
 \lambda_0^i&=&V^i,\\
 \lambda_\pm^i&=&
-\frac{\alpha}{1-U^2c_{\rm s}^2}\left\{U^i(1-c_{\rm s}^2)
-\pm c_{\rm s}\sqrt{(1-U^2)\left[\gamma^{ii}(1-U^2c_{\rm s}^2)-(1-c_{\rm s}^2)U^iU^i\right]}\right\}, \end{aligned}$$
+\frac{\alpha}{1-U^2c_{\rm s}^2}\left\\{U^i(1-c_{\rm s}^2)
+\pm c_{\rm s}\sqrt{(1-U^2)\left[\gamma^{ii}(1-U^2c_{\rm s}^2)-(1-c_{\rm s}^2)U^iU^i\right]}\right\\}, \end{aligned}$$
+
 where $c_{\rm s}$ is the sound velocity defined by
+
 $$c_{\rm s}^2=\left(\frac{\partial P}{\partial\rho}\right)_s$$
 
-with
-fixed specific entropy $s$.
+with fixed specific entropy $s$.
 
-Primitive variables from dynamical variables {#sec:vartrans}
-============================================
+### Primitive variables from dynamical variables
 
 The equations between the primitive variables and the conserved
-variables are given by $$\begin{aligned}
+variables are given by 
+
+$$\begin{aligned}
 P&=&P(\rho,\varepsilon), 
 \label{eq:ptod1}\\
 \rho_*&=&\sqrt{\gamma}\Gamma\frac{\rho}{1+\varepsilon}, 
@@ -128,22 +142,27 @@ obtain the primitive variables from the dynamical variables.
 
 From Eqs. [\[eq:Gam\]](#eq:Gam){reference-type="eqref"
 reference="eq:Gam"} and [\[eq:pmu\]](#eq:pmu){reference-type="eqref"
-reference="eq:pmu"}, we obtain $$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), 
+reference="eq:pmu"}, we obtain 
+
+$$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), 
 \label{eq:Gam2p2}$$
 
 where $p^2=p^\mu p_\mu$. From
 Eq. [\[eq:EGam\]](#eq:EGam){reference-type="eqref" reference="eq:EGam"},
-we find $$\Gamma^2=\frac{E+P}{\rho+P}. 
+we find 
+
+$$\Gamma^2=\frac{E+P}{\rho+P}. 
 \label{eq:Gam2}$$
 
 Substituting
 Eq. [\[eq:Gam2\]](#eq:Gam2){reference-type="eqref" reference="eq:Gam2"},
 into Eq. [\[eq:Gam2p2\]](#eq:Gam2p2){reference-type="eqref"
-reference="eq:Gam2p2"}, we obtain $$p^2-E^2-(P-\rho)E+\rho P=0. 
+reference="eq:Gam2p2"}, we obtain 
+
+$$p^2-E^2-(P-\rho)E+\rho P=0. 
 \label{eq:Prho}$$
 
-Barotropic EoM {#sec:baro}
---------------
+### Barotropic EoM
 
 Let us assume $P=P(\rho)$. In this case, we need not solve the
 continuity equation
@@ -158,27 +177,37 @@ the value of $\Gamma$ is given by
 Eq. [\[eq:Gam2\]](#eq:Gam2){reference-type="eqref" reference="eq:Gam2"}.
 From Eq. [\[eq:ptod4\]](#eq:ptod4){reference-type="eqref"
 reference="eq:ptod4"}, the value of $V^i$ is given by
+
 $$V^i=\alpha U^i-\beta^i=\alpha\frac{\gamma^{ij}S_j}{S_0+\sqrt{\gamma}P}-\beta^i.$$
+
 The value of $\varepsilon$ is given by
+
 $$\varepsilon=\frac{\rho-\rho_0}{\rho_0}=\frac{\sqrt{\gamma}\Gamma\rho-\rho_*}{\rho_*}. 
 \label{eq:varep}$$
 
 For the case $P=w\rho$, we obtain
+
 $$\rho=\frac{1}{2w}\left[-(1-w)E+\sqrt{E^2(1-w)^2+4w(E^2-p^2)}\right].$$
+
 From Eq. [\[eq:Gam2\]](#eq:Gam2){reference-type="eqref"
 reference="eq:Gam2"}, the value of $\Gamma$ is given by
+
 $$\Gamma^2=\frac{E+w\rho}{(1+w)\rho}.$$
 
 From the conservation equation
 $u^\mu\nabla_\nu T_\mu^\nu=0$ and the continuity equation
 $\nabla_\mu(\rho_0 u^\mu)=0$, we obtain
+
 $$\mathrm{d}\ln(1+\varepsilon)=w\mathrm{d}\ln\rho_0.$$
 
 Then, the value
-of $\varepsilon$ is given by $$\varepsilon=C\rho_0^w-1,$$
+of $\varepsilon$ is given by 
 
-or,
-equivalently, $$\varepsilon=\varepsilon_\rho:=C'\rho^{w/(1+w)}-1, 
+$$\varepsilon=C\rho_0^w-1,$$
+
+or, equivalently, 
+
+$$\varepsilon=\varepsilon_\rho:=C'\rho^{w/(1+w)}-1, 
 \label{eq:vareps}$$
 
 where $C$ and $C'$ are integration constants fixed
@@ -190,24 +219,27 @@ reference="eq:varep"} should be consistent with
 Eq. [\[eq:vareps\]](#eq:vareps){reference-type="eqref"
 reference="eq:vareps"}.
 
-Flux calculation scheme
-=======================
+### Flux calculation scheme
 
 For the flux calculation, we use a central scheme with MUSCL (Mono
 Upstream-centered Scheme for Conserva-tion
 Laws) [@2000JCoPh.160..241K; @Shibata:2005jv].
 
 For simplicity, let us consider the following 1-dimensional equation in
-a conserved form: $$\partial_t u +\partial_x f(u)=0.$$
+a conserved form: 
+
+$$\partial_t u +\partial_x f(u)=0.$$
 
 We evaluate the
 flux in a finite difference formula through the values at mid-points
 between two grid points as follows:
+
 $$\partial_t u=-\frac{1}{\Delta x}\left(f_{i+1/2}-f_{i-1/2}\right). 
 \label{eq:evo}$$
 
 In order to evaluate $f_{i\pm1/2}$, we first introduce the following
 variables for the value of $u$ at the point specified by $i+1/2$:
+
 $$\begin{aligned}
 (u_L)_{i+1/2}&=&u_i+\frac{1}{4}\left((1-\kappa)(\bar \Delta_-)_i+(1+\kappa)(\bar \Delta_+)_i\right),
 \label{eq:uL}\\
@@ -216,26 +248,33 @@ $$\begin{aligned}
 
 where $\kappa$ is a parameter to specify
 the way to the interpolation, and $(\bar \Delta_\pm)_i$ is defined by
+
 $$\begin{aligned}
 (\bar \Delta_+)_i&=&{\rm minmod}((\Delta_+)_i,b(\Delta_-)_i),\\
 (\bar \Delta_-)_i&=&{\rm minmod}((\Delta_-)_i,b(\Delta_+)_i)\end{aligned}$$
-with $$\begin{aligned}
+
+with 
+
+$$\begin{aligned}
 (\Delta_+)_i&=&u_{i+1}-u_i,\\
 (\Delta_-)_i&=&u_i-u_{i-1}.\end{aligned}$$
 
 The function minmod($a$,$b$)
 returns 0 if $a$ and $b$ have different signs, and if not, the value of
 one of the arguments which has a smaller absolute value. That is,
+
 $${\rm minmod}(a,b)={\rm sign}(a){\rm max}(0,{\rm min}(|a|,{\rm sign}(a) b)).$$
+
 Then, the flux is evaluated as
+
 $$f=\frac{1}{2}\left(f(u_L)+f(u_R)-a^*(u_R-u_L)\right),$$
 
 where $a^*$ is
 the value of the fastest characteristic speed given by
+
 $$a^*={\rm max}\{|\lambda_{0L}|,|\lambda_{+L}|,|\lambda_{-L}|,|\lambda_{0R}|,|\lambda_{+R}|,|\lambda_{-R}|\}.$$
 
-Consistency check 
-=================
+### Consistency check 
 
 We solve the hydro-dynamic
 equations [\[eq:continuity\]](#eq:continuity){reference-type="eqref"
@@ -248,6 +287,7 @@ first check, let us compare our non-linear calculation with a linear
 perturbation solution. The linear perturbation equations and useful
 gauge invariant variables are summarized in Appendix. For simplicity, we
 consider the following single-mode perturbation:
+
 $$\Phi(t,\bm x)=\mathcal A f(t)g(\bm x)=\mathcal A f(t) \sum_{i=1}^3 \cos(k x_i), 
 \label{eq:Phisol}$$
 
@@ -277,10 +317,11 @@ reference="eq:momcon"}.
 
 Let us compare our result with that given by the linearized equations.
 In Fig. [1](#fig:kap){reference-type="ref" reference="fig:kap"}, we show
-the value of $\kappa$ defined by $$\kappa=-\frac{K+3H}{3H}.$$
+the value of $\kappa$ defined by 
 
-The
-deviation between the numerical solution and the linearized solution can
+$$\kappa=-\frac{K+3H}{3H}.$$
+
+The deviation between the numerical solution and the linearized solution can
 be regarded as the effect of the non-linearity.
 
 ![The value of $\kappa$ on $x$ axis is depicted as a function of $x$ for
@@ -300,15 +341,16 @@ each block, one can obtain the same plot as
 Fig. [1](#fig:kap){reference-type="ref" reference="fig:kap"}, where
 $H(t)=1/(2t)$.
 
-Cosmological conformal 3+1 decomposition {#sec:ccdec}
-========================================
+### Cosmological conformal 3+1 decomposition
 
 We refer to [@Harada:2015yda] for this section. Following
 Ref.[@Shibata:1999zs], we decompose the spatial metric and the extrinsic
-curvature $K_{ij}$ as follows: $$\begin{aligned}
-    \gamma_{ij}&=&\psi^4a(t)^2\tilde\gamma_{ij}\\
-    K_{ij}&=&\psi^4a^2\tilde A_{ij}+\frac{\gamma_{ij}}{3}K,
-    \label{eq:decK}\end{aligned}$$
+curvature $K_{ij}$ as follows: 
+
+$$\begin{aligned}
+\gamma_{ij}&=&\psi^4a(t)^2\tilde\gamma_{ij}\\
+K_{ij}&=&\psi^4a^2\tilde A_{ij}+\frac{\gamma_{ij}}{3}K,
+\label{eq:decK}\end{aligned}$$
 
 where $a(t)$ is the scale factor of
 the background homogeneous and isotropic universe, $K$ is the trace of
@@ -324,14 +366,17 @@ derivatives associated with $\gamma_{ij}$, $\tilde\gamma_{ij}$ and
 $f_{ij}$, respectively.
 
 From the definition of the extrinsic curvature, we obtain
+
 $$\begin{aligned}
-        (\partial_t-\mathcal L_\beta)\psi&=&-\frac{\dot a}{2a}\psi+\frac{\psi}{6}\left(-\alpha K+\mathcal D_k\beta^k\right),
-    \label{eq:psievo}\\
-    (\partial_t-\mathcal L_\beta)\tilde \gamma_{ij}&=&-2\alpha \tilde A_{ij}-\frac{2}{3}\tilde \gamma_{ij} \mathcal D_k \beta^k. 
-    \label{eq:gammaevo}\end{aligned}$$
+(\partial_t-\mathcal L_\beta)\psi&=&-\frac{\dot a}{2a}\psi+\frac{\psi}{6}\left(-\alpha K+\mathcal D_k\beta^k\right),
+\label{eq:psievo}\\
+(\partial_t-\mathcal L_\beta)\tilde \gamma_{ij}&=&-2\alpha \tilde A_{ij}-\frac{2}{3}\tilde \gamma_{ij} \mathcal D_k \beta^k. 
+\label{eq:gammaevo}\end{aligned}$$
 
 The Hamiltonian and momentum
-constraints are given by $$\begin{aligned}
+constraints are given by 
+
+$$\begin{aligned}
     &&\tilde\triangle\psi=\frac{\tilde R^i_i}{8}\psi-2\pi\psi^5a^2E-\frac{\psi^5a^2}{8}\left(\tilde A_{ij}\tilde A^{ij}-\frac{2}{3}K^2+2\Lambda\right),
     \label{eq:hamcon}\\
     &&\tilde D^j(\psi^6 \tilde A_{ij})-\frac{2}{3}\psi^6\tilde D_i K=8\pi p_i \psi^6,  
@@ -339,7 +384,9 @@ constraints are given by $$\begin{aligned}
 
 where $\tilde R_{ij}$ is the Ricci
 curvature tensor with respect to the metric $\tilde \gamma_{ij}$. The
-evolution equations are written as $$\begin{aligned}
+evolution equations are written as 
+
+$$\begin{aligned}
     (\partial_t-\mathcal L_\beta)\tilde A_{ij}&=&\frac{1}{a^2\psi^4}\left[\alpha\left(R_{ij}-\frac{8\pi}{a^2\psi^4}S_{ij}\right)-D_iD_j\alpha\right]_{\rm TL}\cr
     &&+\alpha\left(K\tilde A_{ij}-2\tilde A_{ik}\tilde A^k_j\right)-\frac{2}{3}\tilde A_{ij}\mathcal D_k\beta^k, 
     \label{eq:Aevo}\\
@@ -351,10 +398,12 @@ tensor with respect to the metric $\gamma_{ij}$, TL denotes the
 trace-less part of the object, and $\mathcal L_\beta$ is the Lie
 derivative along $\beta^i$.
 
-The hydrodynamical equations are written in the form $$\begin{aligned}
-&&\left[\psi^{6}a^{3}\left\{(\rho+P)\Gamma^{2}-P\right\}\right]_{,t}
+The hydrodynamical equations are written in the form 
+
+$$\begin{aligned}
+&&\left[\psi^{6}a^{3}\left\\{(\rho+P)\Gamma^{2}-P\right\\}\right]_{,t}
 +\frac{1}{\sqrt{f}}\left[\sqrt{f}
-\psi^{6}a^{3}\left\{(\rho+P)\Gamma^{2}-P\right\}V^{l}\right]_{,l}
+\psi^{6}a^{3}\left\\{(\rho+P)\Gamma^{2}-P\right\\}V^{l}\right]_{,l}
 \nonumber \\
 &=&-\frac{1}{\sqrt{f}}\left[\sqrt{f}\psi^{6}a^{3}P(V^{l}+\beta^{l})\right]_{,l}
 +\alpha\psi^{6}a^{3}PK
@@ -369,8 +418,7 @@ The hydrodynamical equations are written in the form $$\begin{aligned}
 \left(-\Gamma\alpha_{,j}+u_{k}\beta^{k}_{,j}-\frac{u_{k}u_{l}}{2u^{t}}\gamma^{kl}_{,j}\right). 
 \label{eq:Hyd_mom}\end{aligned}$$
 
-Linear perturbation equations {#sec:linear}
-=============================
+### Linear perturbation equations
 
 For simplicity, we focus on the case $P=w\rho$ hereafter. In this
 section, we consider the linear perturbation on a background homogeneous
@@ -379,6 +427,7 @@ with respect to the perturbation amplitude as $\epsilon$. Then, the
 order of each variable introduced in
 Sec. [5](#sec:ccdec){reference-type="ref" reference="sec:ccdec"} is
 given as follows:
+
 $$\psi=1+\mathcal O(\epsilon),~\gamma_{ij}=f_{ij}+\mathcal O(\epsilon),
 ~K=-3H+ O(\epsilon),~\tilde A_{ij}= O(\epsilon),~
 \rho=\rho_{\rm b}+ O(\epsilon),$$
@@ -387,7 +436,9 @@ where $H$ is the background Hubble
 expansion rate and $\rho_{\rm b}=3H^2/(8\pi)$.
 
 We introduce the followig perturbation variables of
-$\mathcal O(\epsilon)$: $$\begin{aligned}
+$\mathcal O(\epsilon)$: 
+
+$$\begin{aligned}
 \xi&:=&\psi-1, \\
 \chi&:=&\alpha-1, \\
 \kappa&:=&-\frac{K+3H}{3H}, \\
@@ -397,7 +448,9 @@ h_{ij}&:=&\tilde \gamma_{ij}-f_{ij}. \end{aligned}$$
 Since we are
 interested in the scalar perturbation, introducing the two scalar
 variables $h$ and $A$, we assume that $h_{ij}$ and $\tilde A_{ij}$ are
-respectively given as $$\begin{aligned}
+respectively given as 
+
+$$\begin{aligned}
 h_{ij}&=&\left(\mathcal D_i\mathcal D_j -\frac{1}{3}f_{ij}\triangle\right)h, \\
 \tilde A_{ij}&=&\left(\mathcal D_i\mathcal D_j -\frac{1}{3}f_{ij}\triangle\right)A. \end{aligned}$$
 Then, in the linear order, EoM can be written as follows:
@@ -413,7 +466,9 @@ $$\begin{aligned}
 6\partial_t\xi+\partial_t \delta&=&-(1+w)\frac{1}{a^2}\triangle v-w\frac{1}{a^2}\triangle \beta -3wH(\chi+\kappa), \\
 \partial_t v+\partial_t \beta&=&3wH(v+\beta)-\frac{w}{1+w}\delta-\chi. \end{aligned}$$
 
-A useful set of gauge invariant variables is given by $$\begin{aligned}
+A useful set of gauge invariant variables is given by 
+
+$$\begin{aligned}
 \Psi&:=&2\xi+H\left(\beta-\frac{1}{2}a^2\partial_th\right)-\frac{1}{6}\triangle h, 
 \label{eq:Psixi}\\
 \Phi&:=&\chi+\partial_t \left(\beta-\frac{1}{2}a^2\partial_t h\right), 
@@ -429,7 +484,9 @@ V&:=&\frac{v}{a}+\frac{1}{2}a\partial_t h,
 \label{eq:XiA}\end{aligned}$$
 
 EoM can be reduced to the following
-equations: $$\begin{aligned}
+equations: 
+
+$$\begin{aligned}
 0&=&a\partial_t\left(a\partial_t\Phi\right)+3(1+w)a^2H\partial_t\Phi 
 -w \triangle\Phi 
 +(1+w)a^2\Lambda \Phi, 
@@ -448,8 +505,7 @@ Therefore, a linear solution is described by a
 solution of Eq. [\[eq:forPhi\]](#eq:forPhi){reference-type="eqref"
 reference="eq:forPhi"}.
 
-Solution of the perturbation equations with the synchronous gauge {#sec:sols_synchronous}
-=================================================================
+### Solution of the perturbation equations with the synchronous gauge
 
 In the synchronous gauge given by $\alpha=\beta^i=0$, for the single
 mode perturbation in the radiation-dominated universe, the master
@@ -459,6 +515,7 @@ $$\frac{3}{H^2}\partial_t^2\Phi+\frac{15}{H}\partial_t\Phi+\frac{k^2}{a^2H^2}\Ph
 The growing mode solution is given by
 Eq. [\[eq:Phisol\]](#eq:Phisol){reference-type="eqref"
 reference="eq:Phisol"} with
+
 $$f(t)=-\frac{1}{a}j_1\left(\frac{k}{\sqrt{3}{aH}}\right),$$
 
 where $j_1$
@@ -483,19 +540,22 @@ reference="eq:Vv"}, [\[eq:Kap\]](#eq:Kap){reference-type="ref"
 reference="eq:Kap"}, [\[eq:XiA\]](#eq:XiA){reference-type="ref"
 reference="eq:XiA"}). Specifically, for $H_{\rm i}=2/L$ and
 $t=t_{\rm i}:=1/(2H_{\rm i})$, we obtain the values of the geometrical
-variables as follows: $$\begin{aligned}
+variables as follows: 
+
+$$\begin{aligned}
     \frac{h(t_{\rm i},\bm x)}{\mathcal A g(\bm x)}&=&0.0370205697380725 L^2, \\
     \frac{\kappa(t_{\rm i},\bm x)}{\mathcal A g(\bm x)}&=&-0.178126451216426, \\
     \frac{\xi(t_{\rm i},\bm x)}{\mathcal A g(\bm x)}&=&0.181157064844222, \\
     \frac{v(t_{\rm i},\bm x)}{\mathcal A g(\bm x)}&=&-0.01470597764359731 L, \\
     \frac{A(t_{\rm i},\bm x)}{\mathcal A g(\bm x)}&=&-0.0725272477763359 L^2.  \end{aligned}$$
 
-Other useful gauge invariant variables {#sec:other_gauge_var}
-======================================
+### Other useful gauge invariant variables
 
 Another useful set of gauge invariant variables is given by replacing
 $\mathcal K$ and $\Xi$ by $\widetilde{\mathcal K}$ and $\widetilde\Xi$
-defined as $$\begin{aligned}
+defined as 
+
+$$\begin{aligned}
 \widetilde{\mathcal K}&:=&\kappa-\left[\frac{1}{2}(1+w)\left(3H-\frac{\Lambda}{H}\right)-\frac{1}{3a^2H}\triangle\right]\left(\beta+v\right), \\
 \widetilde \Xi&:=&A-\frac{1}{a^2}\left(\beta+v\right). \end{aligned}$$
 By definition, these varables are equivalent to the perturbation of the
@@ -507,6 +567,7 @@ velocity. From EoM, we obtain $$\begin{aligned}
 \widetilde \Xi&=&2\frac{\partial_t(a\Phi)}{(1+w)a^3\left(3H^2-\Lambda\right)}. \end{aligned}$$
 
 Yet another useful vriable is $\widetilde\Psi$ defined as follows:
+
 $$\widetilde \Psi:=2\xi+H(\beta+v)-\frac{1}{6}\triangle h.$$
 
 In the
