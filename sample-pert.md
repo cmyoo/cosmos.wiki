@@ -71,9 +71,9 @@ Let us define the following
 variables: 
 
 $$\begin{aligned}
-\rho_*&=&\sqrt{\gamma}D,\\
-S_0&=&\sqrt{\gamma}E,\\
-S_i&=&\sqrt{\gamma}p_i. \end{aligned}$$
+\rho_\* =&\sqrt{\gamma}D,\\
+S_0 =&\sqrt{\gamma}E,\\
+S_i =&\sqrt{\gamma}p_i. \end{aligned}$$
 
 Then, the equations can be
 rewritten as 
@@ -98,9 +98,9 @@ $S_0$ and $S_i$. The so-called primitive variables are $\rho$, $V^i$ and
 $\varepsilon$. The fluxes are given by 
 
 $$\begin{aligned}
-f_{\rho_*}^i&=&\rho_*V^i, \\
-f_{S_0}^i&=&S_0V^i+\sqrt{\gamma}P(V^i+\beta^i), \\
-f_{S_j}^i&=&S_jV^i+\alpha\sqrt{\gamma}\delta^i_jP. \end{aligned}$$
+f_{\rho_*}^i =&\rho_*V^i, \\
+f_{S_0}^i =&S_0V^i+\sqrt{\gamma}P(V^i+\beta^i), \\
+f_{S_j}^i =&S_jV^i+\alpha\sqrt{\gamma}\delta^i_jP. \end{aligned}$$
 
 We note that the variable $\gamma$ in the fluxes can be evaluated by
 $\gamma={\rm e}^{12\psi}\tilde \gamma
@@ -110,8 +110,8 @@ From the Jacobi matrix of the fluxes, we obtain the following expression
 for the three characteristic speeds for three directions:
 
 $$\begin{aligned}
-\lambda_0^i&=&V^i,\\
-\lambda_\pm^i&=&
+\lambda_0^i =&V^i,\\
+\lambda_\pm^i =&
 \frac{\alpha}{1-U^2c_{\rm s}^2}\left\\{U^i(1-c_{\rm s}^2)
 \pm c_{\rm s}\sqrt{(1-U^2)\left[\gamma^{ii}(1-U^2c_{\rm s}^2)-(1-c_{\rm s}^2)U^iU^i\right]}\right\\}, \end{aligned}$$
 
@@ -127,13 +127,13 @@ The equations between the primitive variables and the conserved
 variables are given by 
 
 $$\begin{aligned}
-P&=&P(\rho,\varepsilon), 
+P =&P(\rho,\varepsilon), 
 \label{eq:ptod1}\\
-\rho_\*&=&\sqrt{\gamma}\Gamma\frac{\rho}{1+\varepsilon}, 
+\rho_\* =&\sqrt{\gamma}\Gamma\frac{\rho}{1+\varepsilon}, 
 \label{eq:ptod2}\\
-S_0&=&\sqrt{\gamma}\left[\Gamma^2(\rho+P)-P\right], 
+S_0 =&\sqrt{\gamma}\left[\Gamma^2(\rho+P)-P\right], 
 \label{eq:ptod3}\\
-S_i&=&\sqrt{\gamma}\left(E+P\right)U_i
+S_i =&\sqrt{\gamma}\left(E+P\right)U_i
 =\frac{1}{\alpha}\left(S_0+\sqrt{\gamma}P\right)\gamma_{ij}\left(V^j+\beta^j\right). 
 \label{eq:ptod4}\end{aligned}$$
 
@@ -241,23 +241,23 @@ In order to evaluate $f_{i\pm1/2}$, we first introduce the following
 variables for the value of $u$ at the point specified by $i+1/2$:
 
 $$\begin{aligned}
-(u\_L)\_{i+1/2}&=&u\_i+\frac{1}{4}\left((1-\kappa)(\bar \Delta\_-)\_i+(1+\kappa)(\bar \Delta\_+)\_i\right),
+(u\_L)\_{i+1/2} =&u\_i+\frac{1}{4}\left((1-\kappa)(\bar \Delta\_-)\_i+(1+\kappa)(\bar \Delta\_+)\_i\right),
 \label{eq:uL}\\
-(u\_R)\_{i+1/2}&=&u\_{i+1}-\frac{1}{4}\left((1-\kappa)(\bar{\Delta}\_+)\_{i+1}+(1+\kappa)(\bar{\Delta}\_-)\_{i+1}\right), 
+(u\_R)\_{i+1/2} =&u\_{i+1}-\frac{1}{4}\left((1-\kappa)(\bar{\Delta}\_+)\_{i+1}+(1+\kappa)(\bar{\Delta}\_-)\_{i+1}\right), 
 \label{eq:uR}\end{aligned}$$
 
 where $\kappa$ is a parameter to specify
 the way to the interpolation, and $(\bar \Delta\_\pm)\_i$ is defined by
 
 $$\begin{aligned}
-(\bar \Delta\_+)\_i&=&{\rm minmod}((\Delta\_+)\_i,b(\Delta\_-)\_i),\\
-(\bar \Delta\_-)\_i&=&{\rm minmod}((\Delta\_-)\_i,b(\Delta\_+)\_i)\end{aligned}$$
+(\bar \Delta\_+)\_i =&{\rm minmod}((\Delta\_+)\_i,b(\Delta\_-)\_i),\\
+(\bar \Delta\_-)\_i =&{\rm minmod}((\Delta\_-)\_i,b(\Delta\_+)\_i)\end{aligned}$$
 
 with 
 
 $$\begin{aligned}
-(\Delta\_+)\_i&=&u\_{i+1}-u\_i,\\
-(\Delta\_-)\_i&=&u\_i-u\_{i-1}.\end{aligned}$$
+(\Delta\_+)\_i =&u\_{i+1}-u\_i,\\
+(\Delta\_-)\_i =&u\_i-u\_{i-1}.\end{aligned}$$
 
 The function minmod($a$,$b$)
 returns 0 if $a$ and $b$ have different signs, and if not, the value of
@@ -348,8 +348,8 @@ Ref.[@Shibata:1999zs], we decompose the spatial metric and the extrinsic
 curvature $K\_{ij}$ as follows: 
 
 $$\begin{aligned}
-\gamma\_{ij}&=&\psi^4a(t)^2\tilde\gamma\_{ij}\\
-K\_{ij}&=&\psi^4a^2\tilde A\_{ij}+\frac{\gamma\_{ij}}{3}K,
+\gamma\_{ij} =&\psi^4a(t)^2\tilde\gamma\_{ij}\\
+K\_{ij} =&\psi^4a^2\tilde A\_{ij}+\frac{\gamma\_{ij}}{3}K,
 \label{eq:decK}\end{aligned}$$
 
 where $a(t)$ is the scale factor of
@@ -368,9 +368,9 @@ $f\_{ij}$, respectively.
 From the definition of the extrinsic curvature, we obtain
 
 $$\begin{aligned}
-(\partial\_t-\mathcal L\_\beta)\psi&=&-\frac{\dot a}{2a}\psi+\frac{\psi}{6}\left(-\alpha K+\mathcal D\_k\beta^k\right),
+(\partial\_t-\mathcal L\_\beta)\psi =&-\frac{\dot a}{2a}\psi+\frac{\psi}{6}\left(-\alpha K+\mathcal D\_k\beta^k\right),
 \label{eq:psievo}\\
-(\partial\_t-\mathcal L\_\beta)\tilde \gamma\_{ij}&=&-2\alpha \tilde A\_{ij}-\frac{2}{3}\tilde \gamma\_{ij} \mathcal D\_k \beta^k. 
+(\partial\_t-\mathcal L\_\beta)\tilde \gamma\_{ij} =&-2\alpha \tilde A\_{ij}-\frac{2}{3}\tilde \gamma\_{ij} \mathcal D\_k \beta^k. 
 \label{eq:gammaevo}\end{aligned}$$
 
 The Hamiltonian and momentum
@@ -387,10 +387,10 @@ curvature tensor with respect to the metric $\tilde \gamma\_{ij}$. The
 evolution equations are written as 
 
 $$\begin{aligned}
-    (\partial\_t-\mathcal L\_\beta)\tilde A\_{ij}&=&\frac{1}{a^2\psi^4}\left[\alpha\left(R\_{ij}-\frac{8\pi}{a^2\psi^4}S\_{ij}\right)-D\_iD\_j\alpha\right]\_{\rm TL}\cr
+    (\partial\_t-\mathcal L\_\beta)\tilde A\_{ij} =&\frac{1}{a^2\psi^4}\left[\alpha\left(R\_{ij}-\frac{8\pi}{a^2\psi^4}S\_{ij}\right)-D\_iD\_j\alpha\right]\_{\rm TL}\cr
     &&+\alpha\left(K\tilde A\_{ij}-2\tilde A\_{ik}\tilde A^k\_j\right)-\frac{2}{3}\tilde A\_{ij}\mathcal D\_k\beta^k, 
     \label{eq:Aevo}\\
-    (\partial\_t-\mathcal L\_\beta)K&=&\alpha\left(\tilde A\_{ij}\tilde A^{ij}+\frac{1}{3}K^2-\Lambda\right)-D\_kD^k\alpha+4\pi\alpha(E+S^k\_k), 
+    (\partial\_t-\mathcal L\_\beta)K =&\alpha\left(\tilde A\_{ij}\tilde A^{ij}+\frac{1}{3}K^2-\Lambda\right)-D\_kD^k\alpha+4\pi\alpha(E+S^k\_k), 
     \label{eq:Kevo}\end{aligned}$$
 
 where $R\_{ij}$ is the Ricci curvature
@@ -405,7 +405,7 @@ $$\begin{aligned}
 +\frac{1}{\sqrt{f}}\left[\sqrt{f}
 \psi^{6}a^{3}\left\\{(\rho+P)\Gamma^{2}-P\right\\}V^{l}\right]\_{,l}
 \nonumber \\
-&=&-\frac{1}{\sqrt{f}}\left[\sqrt{f}\psi^{6}a^{3}P(V^{l}+\beta^{l})\right]\_{,l}
+ =&-\frac{1}{\sqrt{f}}\left[\sqrt{f}\psi^{6}a^{3}P(V^{l}+\beta^{l})\right]\_{,l}
 +\alpha\psi^{6}a^{3}PK
 -\alpha^{-1}\alpha\_{,l}\psi^{6}a^{3}\Gamma^{2}(\rho+P)(V^{l}+\beta^{l})
 \nonumber \\
@@ -451,20 +451,20 @@ variables $h$ and $A$, we assume that $h\_{ij}$ and $\tilde A\_{ij}$ are
 respectively given as 
 
 $$\begin{aligned}
-h\_{ij}&=&\left(\mathcal D\_i\mathcal D\_j -\frac{1}{3}f\_{ij}\triangle\right)h, \\
-\tilde A\_{ij}&=&\left(\mathcal D\_i\mathcal D\_j -\frac{1}{3}f\_{ij}\triangle\right)A. \end{aligned}$$
+h\_{ij} =&\left(\mathcal D\_i\mathcal D\_j -\frac{1}{3}f\_{ij}\triangle\right)h, \\
+\tilde A\_{ij} =&\left(\mathcal D\_i\mathcal D\_j -\frac{1}{3}f\_{ij}\triangle\right)A. \end{aligned}$$
 Then, in the linear order, EoM can be written as follows:
 $$\begin{aligned}
-\triangle \xi&=&\frac{1}{12}\triangle\triangle h -\frac{3}{4}a^2(H^2-3\Lambda)\delta+\frac{3}{2}a^2H^2\kappa, \\
-\triangle A&=&-3H\kappa+\frac{3}{2}(3H^2-\Lambda)(1+w)(v+\beta), \\
-\partial\_t A&=&\frac{1}{a^2}\left(-2\xi+\frac{1}{6}\triangle h -\chi\right)-3HA, \\
-\partial\_t \xi&=&\frac{1}{2}H(\chi+\kappa)+\frac{1}{6a^2}\triangle \beta, \\
-\partial\_t \kappa&=&-\frac{1}{2}(1+w)\left(3H-\frac{\Lambda}{H}\right)\chi+\frac{1}{3a^2H}\triangle \chi\cr
+\triangle \xi =&\frac{1}{12}\triangle\triangle h -\frac{3}{4}a^2(H^2-3\Lambda)\delta+\frac{3}{2}a^2H^2\kappa, \\
+\triangle A =&-3H\kappa+\frac{3}{2}(3H^2-\Lambda)(1+w)(v+\beta), \\
+\partial\_t A =&\frac{1}{a^2}\left(-2\xi+\frac{1}{6}\triangle h -\chi\right)-3HA, \\
+\partial\_t \xi =&\frac{1}{2}H(\chi+\kappa)+\frac{1}{6a^2}\triangle \beta, \\
+\partial\_t \kappa =&-\frac{1}{2}(1+w)\left(3H-\frac{\Lambda}{H}\right)\chi+\frac{1}{3a^2H}\triangle \chi\cr
             &&-\frac{1}{2}\left[(1-3w)H+(1+w)\frac{\Lambda}{H}\right]\kappa 
             -\frac{1}{6}(1+3w)\left(3H-\frac{\Lambda}{H}\right)\delta, \\
-\partial\_t h&=&-2A+\frac{2}{a^2}\beta, \\
-6\partial\_t\xi+\partial\_t \delta&=&-(1+w)\frac{1}{a^2}\triangle v-w\frac{1}{a^2}\triangle \beta -3wH(\chi+\kappa), \\
-\partial\_t v+\partial\_t \beta&=&3wH(v+\beta)-\frac{w}{1+w}\delta-\chi. \end{aligned}$$
+\partial\_t h =&-2A+\frac{2}{a^2}\beta, \\
+6\partial\_t\xi+\partial\_t \delta =&-(1+w)\frac{1}{a^2}\triangle v-w\frac{1}{a^2}\triangle \beta -3wH(\chi+\kappa), \\
+\partial\_t v+\partial\_t \beta =&3wH(v+\beta)-\frac{w}{1+w}\delta-\chi. \end{aligned}$$
 
 A useful set of gauge invariant variables is given by 
 
@@ -487,19 +487,19 @@ EoM can be reduced to the following
 equations: 
 
 $$\begin{aligned}
-0&=&a\partial\_t\left(a\partial\_t\Phi\right)+3(1+w)a^2H\partial\_t\Phi 
+0 =&a\partial\_t\left(a\partial\_t\Phi\right)+3(1+w)a^2H\partial\_t\Phi 
 -w \triangle\Phi 
 +(1+w)a^2\Lambda \Phi, 
 \label{eq:forPhi}\\
-\Psi&=&-\Phi, 
+\Psi =&-\Phi, 
 \label{eq:Psi}\\
-\Delta&=&\frac{2}{a^2(3H^2-\Lambda)}\triangle \Phi, 
+\Delta =&\frac{2}{a^2(3H^2-\Lambda)}\triangle \Phi, 
 \label{eq:Delta}\\
-\mathcal K&=&-\frac{1}{aH}\partial\_t(a\Phi), 
+\mathcal K =&-\frac{1}{aH}\partial\_t(a\Phi), 
 \label{eq:K}\\
-V&=&-\frac{2}{(1+w)a^2(3H^2-\Lambda)}\partial\_t(a\Phi), 
+V =&-\frac{2}{(1+w)a^2(3H^2-\Lambda)}\partial\_t(a\Phi), 
 \label{eq:V}\\
-\Xi&=&0. \end{aligned}$$
+\Xi =&0. \end{aligned}$$
 
 Therefore, a linear solution is described by a
 solution of Eq. [\[eq:forPhi\]](#eq:forPhi){reference-type="eqref"
@@ -543,11 +543,11 @@ $t=t\_{\rm i}:=1/(2H\_{\rm i})$, we obtain the values of the geometrical
 variables as follows: 
 
 $$\begin{aligned}
-    \frac{h(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})}&=&0.0370205697380725 L^2, \\
-    \frac{\kappa(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})}&=&-0.178126451216426, \\
-    \frac{\xi(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})}&=&0.181157064844222, \\
-    \frac{v(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})}&=&-0.01470597764359731 L, \\
-    \frac{A(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})}&=&-0.0725272477763359 L^2.  \end{aligned}$$
+    \frac{h(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})} =&0.0370205697380725 L^2, \\
+    \frac{\kappa(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})} =&-0.178126451216426, \\
+    \frac{\xi(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})} =&0.181157064844222, \\
+    \frac{v(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})} =&-0.01470597764359731 L, \\
+    \frac{A(t\_{\rm i},\mathbf{x})}{\mathcal A g(\mathbf{x})} =&-0.0725272477763359 L^2.  \end{aligned}$$
 
 ### Other useful gauge invariant variables
 
@@ -563,8 +563,8 @@ trace and the traceless part of the extrinsic curvature in the comoving
 gauge $v+\beta=0$ or equivalently $u^\mu=n^\mu$. Therefore, these two
 variables correspond to the expansion and shear of the fluid four
 velocity. From EoM, we obtain $$\begin{aligned}
-\widetilde{\mathcal K}&=&-\frac{2}{3}\frac{\partial\_t(a\triangle\Phi)}{(1+w)a^3H\left(3H^2-\Lambda\right)}, \\
-\widetilde \Xi&=&2\frac{\partial\_t(a\Phi)}{(1+w)a^3\left(3H^2-\Lambda\right)}. \end{aligned}$$
+\widetilde{\mathcal K} =&-\frac{2}{3}\frac{\partial\_t(a\triangle\Phi)}{(1+w)a^3H\left(3H^2-\Lambda\right)}, \\
+\widetilde \Xi =&2\frac{\partial\_t(a\Phi)}{(1+w)a^3\left(3H^2-\Lambda\right)}. \end{aligned}$$
 
 Yet another useful vriable is $\widetilde\Psi$ defined as follows:
 
