@@ -22,7 +22,7 @@ $n^\mu U_\mu=0$ and
 
 <!-- $$\Gamma=\left(1-U^iU_i\right)^{-1/2}. \label{eq:Gam}$$ -->
 
-```math
+```{math}
 :label: eq:Gam
 \Gamma=\left(1-U^iU_i\right)^{-1/2}. 
 ```
