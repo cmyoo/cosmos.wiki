@@ -20,7 +20,13 @@ $$u^\mu=\Gamma(n^\mu+U^\mu)$$
 with
 $n^\mu U_\mu=0$ and 
 
-$$\Gamma=\left(1-U^iU_i\right)^{-1/2}. \label{eq:Gam}$$
+<!-- $$\Gamma=\left(1-U^iU_i\right)^{-1/2}. \label{eq:Gam}$$ -->
+
+```math
+:label: eq:Gam
+\Gamma=\left(1-U^iU_i\right)^{-1/2}. 
+```
+
 
 The fluid energy density measured by the Eulerian
 observer is given by 
