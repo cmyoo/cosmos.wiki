@@ -18,9 +18,10 @@ observer $U^\mu$ as [^2]
 $$u^\mu=\Gamma(n^\mu+U^\mu)$$
 
 with
-$n^\mu U_\mu=0$ and 
-
+$n^\mu U_\mu=0$ 
 <a name="equationgamma"></a> 
+and 
+
 $$
 \Gamma=\left(1-U^iU_i\right)^{-1/2}. \tag{1}
 $$
