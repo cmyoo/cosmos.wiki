@@ -27,28 +27,27 @@ $$
 $$
 
 The fluid energy density measured by the Eulerian
-observer is given by 
+observer is given <a id="eq-egam"></a> by 
 
-$$E=T^{\mu\nu}n_\mu n_\nu=\Gamma^2(\rho+P)-P. 
-\label{eq:EGam}$$
+$$E=T^{\mu\nu}n_\mu n_\nu=\Gamma^2(\rho+P)-P. \tag{2}$$
 
 Let us write the proper rest mass energy density as
 $\rho_0$. Then, the relativistic specific enthalpy is defined by [^3]
 
-$$h=\frac{\rho+P}{\rho_0}=\frac{\rho_0(1+\varepsilon)+P}{\rho_0},
-\label{eq:ent}
-.$$
+$$h=\frac{\rho+P}{\rho_0}=\frac{\rho_0(1+\varepsilon)+P}{\rho_0}.$$
 
 where $\rho_0\varepsilon$ is
 the internal energy. Let $D$ denote the baryon rest mass density
-measured by the Eulerian observer as [^4] $$D=\rho_0\Gamma. 
-\label{eq:DGam}$$
+measured by the Eulerian observer as [^4] 
+
+$$D=\rho_0\Gamma.$$
 
 For later convenience, we also introduce the fluid
-momentum density measured by the Eulerian observer $p_\mu$ as
+momentum density measured by the Eulerian observer $p_\mu$ 
+<a id="eq-pmu"></a> as
 
-$$p_\mu=(E+P)U_\mu. 
-\label{eq:pmu}$$
+$$p_\mu=(E+P)U_\mu. \tag{3}$$
+<!-- $$p_\mu=(E+P)U_\mu. \label{eq:pmu}$$ -->
 
 Then, the fluid equations are written
 as [@gourgoulhon20123+1] 
@@ -82,14 +81,13 @@ S_0 =&\sqrt{\gamma}E,\\
 S_i =&\sqrt{\gamma}p_i. \end{aligned}$$
 
 Then, the equations can be
-rewritten as 
+rewritten <a id="eq-continuity"></a> <a id="eq-energycons"></a> as 
 
 $$\begin{aligned}
-\partial_t\rho\_\*+&\partial_i\left[\rho\_\*V^i\right]=0,
-\label{eq:continuity}\\
+\partial_t\rho\_\*+&\partial_i\left[\rho\_\*V^i\right]=0,\tag{4}\\
 \partial_tS\_0+&\partial\_i\left[S\_0V^i+P\sqrt{\gamma}(V^i+\beta^i)\right]
 +S^iD\_i\alpha-\alpha \sqrt{\gamma}S\_{ij}K^{ij}=0,  
-\label{eq:energycons}\\
+\tag{5}\\
 \partial\_tS_i+&\partial_j \left[S\_iV^j+\alpha\sqrt{\gamma}\delta^j\_iP\right]+S\_0D\_i\alpha-S\_j\partial\_i\beta^j+\frac{1}{2}\alpha \sqrt{\gamma}S\_{jk}\partial\_i\gamma^{jk}=0, 
 \label{eq:euler}\end{aligned}$$
 
@@ -146,13 +144,13 @@ S_i =&\sqrt{\gamma}\left(E+P\right)U_i
 We need to invert these equations to
 obtain the primitive variables from the dynamical variables.
 
-From Eqs. [(1)](#eq-gam) and [\[eq:pmu\]](#eq:pmu){reference-type="eqref" reference="eq:pmu"}, we obtain 
+From Eqs. [(1)](#eq-gam) and [(3)](#eq-pmu), we obtain 
 
 $$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), 
 \label{eq:Gam2p2}$$
 
 where $p^2=p^\mu p_\mu$. From
-Eq. [\[eq:EGam\]](#eq:EGam){reference-type="eqref" reference="eq:EGam"},
+Eq. [(2)](#eq-egam),
 we find 
 
 $$\Gamma^2=\frac{E+P}{\rho+P}. 
@@ -170,8 +168,7 @@ $$p^2-E^2-(P-\rho)E+\rho P=0.
 
 Let us assume $P=P(\rho)$. In this case, we need not solve the
 continuity equation
-[\[eq:continuity\]](#eq:continuity){reference-type="eqref"
-reference="eq:continuity"} unless we are interested in the value of the
+[(4)](#eq-continuity) unless we are interested in the value of the
 internal energy. Since the values of $E$ and $p_i$ can be calculated
 from the dynamical variables $S_0$ and $S_i$,
 Eq. [\[eq:Prho\]](#eq:Prho){reference-type="eqref" reference="eq:Prho"}
@@ -216,8 +213,7 @@ $$\varepsilon=\varepsilon_\rho:=C'\rho^{w/(1+w)}-1,
 
 where $C$ and $C'$ are integration constants fixed
 by the initial condition. If we solve
-Eq. [\[eq:continuity\]](#eq:continuity){reference-type="eqref"
-reference="eq:continuity"}, the value of $\varepsilon$ calculated by
+Eq. [(4)](#eq-continuity), the value of $\varepsilon$ calculated by
 Eq. [\[eq:varep\]](#eq:varep){reference-type="eqref"
 reference="eq:varep"} should be consistent with
 Eq. [\[eq:vareps\]](#eq:vareps){reference-type="eqref"
@@ -281,10 +277,8 @@ $$a^\*={\rm max}\{|\lambda\_{0L}|,|\lambda\_{+L}|,|\lambda\_{-L}|,|\lambda\_{0R}
 ### Consistency check 
 
 We solve the hydro-dynamic
-equations [\[eq:continuity\]](#eq:continuity){reference-type="eqref"
-reference="eq:continuity"},
-[\[eq:energycons\]](#eq:energycons){reference-type="eqref"
-reference="eq:energycons"} and
+equations [(4)](#eq-continuity),
+[(5)](#eq-energycons) and
 [\[eq:euler\]](#eq:euler){reference-type="eqref" reference="eq:euler"}
 by a central scheme briefly explained in the previous section. As a
 first check, let us compare our non-linear calculation with a linear
