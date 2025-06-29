@@ -19,7 +19,7 @@ $$u^\mu=\Gamma(n^\mu+U^\mu)$$
 
 with
 $n^\mu U_\mu=0$ 
-<a name="eq-gam"></a> 
+<a id="eq-gam"></a> 
 and
 
 $$
