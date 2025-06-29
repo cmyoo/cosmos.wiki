@@ -144,7 +144,7 @@ S_i =&\sqrt{\gamma}\left(E+P\right)U_i
 We need to invert these equations to
 obtain the primitive variables from the dynamical variables.
 
-From Eqs. [(1)](#eq:Gam) and [\[eq:pmu\]](#eq:pmu){reference-type="eqref"
+From Eqs. [(1)](#eq:gam) and [\[eq:pmu\]](#eq:pmu){reference-type="eqref"
 reference="eq:pmu"}, we obtain 
 
 $$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), 
