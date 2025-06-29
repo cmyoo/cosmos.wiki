@@ -21,7 +21,7 @@ with
 $n^\mu U_\mu=0$ and 
 
 $$
-\Gamma=\left(1-U^iU_i\right)^{-1/2}. \tag{1}
+\Gamma=\left(1-U^iU_i\right)^{-1/2}. \tag{<a id="eq:Gam">1</a>}
 $$
 
 The fluid energy density measured by the Eulerian
@@ -144,7 +144,7 @@ S_i =&\sqrt{\gamma}\left(E+P\right)U_i
 We need to invert these equations to
 obtain the primitive variables from the dynamical variables.
 
-From Eqs. [](1) \ref{1} and [\[eq:pmu\]](#eq:pmu){reference-type="eqref"
+From Eqs. [(1)](#eq:Gam) and [\[eq:pmu\]](#eq:pmu){reference-type="eqref"
 reference="eq:pmu"}, we obtain 
 
 $$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), 
