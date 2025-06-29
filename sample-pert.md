@@ -20,8 +20,7 @@ $$u^\mu=\Gamma(n^\mu+U^\mu)$$
 with
 $n^\mu U_\mu=0$ and 
 
-<a id="eq:Gam"></a> 
-
+<a name="equationgamma"></a> 
 $$
 \Gamma=\left(1-U^iU_i\right)^{-1/2}. \tag{1}
 $$
@@ -146,7 +145,7 @@ S_i =&\sqrt{\gamma}\left(E+P\right)U_i
 We need to invert these equations to
 obtain the primitive variables from the dynamical variables.
 
-From Eqs. [(1)](#eqgam) and [\[eq:pmu\]](#eq:pmu){reference-type="eqref" reference="eq:pmu"}, we obtain 
+From Eqs. [(1)](#equationgamma) and [\[eq:pmu\]](#eq:pmu){reference-type="eqref" reference="eq:pmu"}, we obtain 
 
 $$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), 
 \label{eq:Gam2p2}$$
