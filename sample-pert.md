@@ -23,15 +23,14 @@ $n^\mu U_\mu=0$
 and
 
 $$ \begin{eqnarray}
-\Gamma=\left(1-U^iU_i\right)^{-1/2}. \\
-\ \tag{1}
+\Gamma=\left(1-U^iU_i\right)^{-1/2}. \quad (1)
 \end{eqnarray} $$
 
 
 The fluid energy density measured by the Eulerian
 observer is given <a id="eq-egam"></a> by 
 
-$$E=T^{\mu\nu}n_\mu n_\nu=\Gamma^2(\rho+P)-P. \tag{2}$$
+$$E=T^{\mu\nu}n_\mu n_\nu=\Gamma^2(\rho+P)-P.  \quad (2)$$
 
 Let us write the proper rest mass energy density as
 $\rho_0$. Then, the relativistic specific enthalpy is defined by [^3]
@@ -48,7 +47,7 @@ For later convenience, we also introduce the fluid
 momentum density measured by the Eulerian observer $p_\mu$ 
 <a id="eq-pmu"></a> as
 
-$$p_\mu=(E+P)U_\mu. \tag{3}$$
+$$p_\mu=(E+P)U_\mu.  \quad (3)$$
 
 Then, the fluid equations are written
 as [@gourgoulhon20123+1] 
@@ -85,11 +84,11 @@ Then, the equations can be
 rewritten <a id="eq-continuity"></a> <a id="eq-energycons"></a> <a id="eq-euler"></a> as 
 
 $$\begin{eqnarray}
-\partial_t\rho\_\*+&\partial_i\left[\rho\_\*V^i\right]=0,\tag{4}\\
+\partial_t\rho\_\*+&\partial_i\left[\rho\_\*V^i\right]=0, \quad (4)\\
 \partial_tS\_0+&\partial\_i\left[S\_0V^i+P\sqrt{\gamma}(V^i+\beta^i)\right]
 +S^iD\_i\alpha-\alpha \sqrt{\gamma}S\_{ij}K^{ij}=0,  
-\tag{5}\\
-\partial\_tS_i+&\partial_j \left[S\_iV^j+\alpha\sqrt{\gamma}\delta^j\_iP\right]+S\_0D\_i\alpha-S\_j\partial\_i\beta^j+\frac{1}{2}\alpha \sqrt{\gamma}S\_{jk}\partial\_i\gamma^{jk}=0, \tag{6}
+ \quad (5)\\
+\partial\_tS_i+&\partial_j \left[S\_iV^j+\alpha\sqrt{\gamma}\delta^j\_iP\right]+S\_0D\_i\alpha-S\_j\partial\_i\beta^j+\frac{1}{2}\alpha \sqrt{\gamma}S\_{jk}\partial\_i\gamma^{jk}=0,  \quad (6)
 \end{eqnarray}$$
 
 where we have introduced $V^i$ as
@@ -136,7 +135,7 @@ P =&P(\rho,\varepsilon), \\
 \rho_\* =&\sqrt{\gamma}\Gamma\frac{\rho}{1+\varepsilon}, \\
 S_0 =&\sqrt{\gamma}\left[\Gamma^2(\rho+P)-P\right], \\
 S_i =&\sqrt{\gamma}\left(E+P\right)U_i
-=\frac{1}{\alpha}\left(S_0+\sqrt{\gamma}P\right)\gamma_{ij}\left(V^j+\beta^j\right). \tag{7}
+=\frac{1}{\alpha}\left(S_0+\sqrt{\gamma}P\right)\gamma_{ij}\left(V^j+\beta^j\right).  \quad (7)
 \end{eqnarray}$$
 
 We need to invert these equations to
@@ -144,17 +143,17 @@ obtain the primitive variables from the dynamical variables.
 
 From Eqs. [(1)](#eq-gam) and [(3)](#eq-pmu), we <a id="eq-gam2p2"></a> obtain 
 
-$$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), \tag{8}$$
+$$\Gamma^2p^2=(E+P)^2(\Gamma^2-1),  \quad (8)$$
 
 where $p^2=p^\mu p_\mu$. From Eq. [(2)](#eq-egam), 
 we <a id="eq-gam2"></a> find 
 
-$$\Gamma^2=\frac{E+P}{\rho+P}. \tag{(9)}$$
+$$\Gamma^2=\frac{E+P}{\rho+P}.  \quad (9)$$
 
 Substituting Eq. [(9)](#eq-gam2) into Eq. [(8)](#eq-gam2p2), 
 we <a id="eq-prho"></a> obtain 
 
-$$p^2-E^2-(P-\rho)E+\rho P=0. \tag{10}$$
+$$p^2-E^2-(P-\rho)E+\rho P=0.  \quad (10)$$
 
 ### Barotropic EoM
 
@@ -174,7 +173,7 @@ $$V^i=\alpha U^i-\beta^i=\alpha\frac{\gamma^{ij}S_j}{S_0+\sqrt{\gamma}P}-\beta^i
 
 The value of $\varepsilon$ is given <a id="eq-varep"></a> by
 
-$$\varepsilon=\frac{\rho-\rho_0}{\rho_0}=\frac{\sqrt{\gamma}\Gamma\rho-\rho_\*}{\rho_\*}. \tag{11}$$
+$$\varepsilon=\frac{\rho-\rho_0}{\rho_0}=\frac{\sqrt{\gamma}\Gamma\rho-\rho_\*}{\rho_\*}.  \quad (11)$$
 
 For the case $P=w\rho$, we obtain
 
@@ -197,7 +196,7 @@ $$\varepsilon=C\rho_0^w-1,$$
 
 or, <a id="eq-vareps"></a> equivalently, 
 
-$$\varepsilon=\varepsilon_\rho:=C'\rho^{w/(1+w)}-1, \tag{12}$$
+$$\varepsilon=\varepsilon_\rho:=C'\rho^{w/(1+w)}-1,  \quad (12)$$
 
 where $C$ and $C'$ are integration constants fixed
 by the initial condition. If we solve
@@ -269,7 +268,7 @@ perturbation solution. The linear perturbation equations and useful
 gauge invariant variables are summarized in Appendix. For simplicity, we
 consider the following single-mode <a id="eq-phisol"></a> perturbation:
 
-$$\Phi(t,\mathbf{x})=\mathcal A f(t)g(\mathbf{x})=\mathcal A f(t) \sum\_{i=1}^3 \cos(k x\_i), \tag{13}$$
+$$\Phi(t,\mathbf{x})=\mathcal A f(t)g(\mathbf{x})=\mathcal A f(t) \sum\_{i=1}^3 \cos(k x\_i),  \quad (13)$$
 
 where each component $x\_i$ denotes the spatial
 coordinates $x$, $y$ and $z$, and $f(t)$ gives the growing mode solution
@@ -325,7 +324,7 @@ curvature $K\_{ij}$ as <a id="eq-deck"></a> follows:
 
 $$\begin{aligned}
 \gamma\_{ij} =&\psi^4a(t)^2\tilde\gamma\_{ij}\\
-K\_{ij} =&\psi^4a^2\tilde A\_{ij}+\frac{\gamma\_{ij}}{3}K,\tag{14}
+K\_{ij} =&\psi^4a^2\tilde A\_{ij}+\frac{\gamma\_{ij}}{3}K, \quad (14)
 \end{aligned}$$
 
 where $a(t)$ is the scale factor of
@@ -352,8 +351,8 @@ The Hamiltonian and momentum
 constraints are given <a id="eq-hamcon"></a> <a id="eq-momcon"></a> by 
 
 $$\begin{eqnarray}
-&&\tilde\triangle\psi=\frac{\tilde R^i\_i}{8}\psi-2\pi\psi^5a^2E-\frac{\psi^5a^2}{8}\left(\tilde A\_{ij}\tilde A^{ij}-\frac{2}{3}K^2+2\Lambda\right),\tag{15}\\
-&&\tilde D^j(\psi^6 \tilde A\_{ij})-\frac{2}{3}\psi^6\tilde D\_i K=8\pi p\_i \psi^6,\tag{16}
+&&\tilde\triangle\psi=\frac{\tilde R^i\_i}{8}\psi-2\pi\psi^5a^2E-\frac{\psi^5a^2}{8}\left(\tilde A\_{ij}\tilde A^{ij}-\frac{2}{3}K^2+2\Lambda\right), \quad (15)\\
+&&\tilde D^j(\psi^6 \tilde A\_{ij})-\frac{2}{3}\psi^6\tilde D\_i K=8\pi p\_i \psi^6, \quad (16)
 \end{eqnarray}$$
 
 where $\tilde R\_{ij}$ is the Ricci
@@ -445,13 +444,13 @@ given <a id="eq-psixi"></a> <a id="eq-phichi"></a> <a id="eq-deldel"></a>
 by 
 
 $$\begin{eqnarray}
-\Psi&:=&2\xi+H\left(\beta-\frac{1}{2}a^2\partial\_th\right)-\frac{1}{6}\triangle h, \tag{17}\\
-\Phi&:=&\chi+\partial\_t \left(\beta-\frac{1}{2}a^2\partial\_t h\right), \tag{18}\\
-\Delta&:=&\delta-3(1+w)H(\beta+v), \tag{19}\\
-V&:=&\frac{v}{a}+\frac{1}{2}a\partial\_t h, \tag{20}\\
-\mathcal K&:=&\kappa-\left[\frac{1}{2}(1+w)\left(3H-\frac{\Lambda}{H}\right)-\frac{1}{3a^2H}\triangle\right]\left(\beta-\frac{1}{2}a^2\partial\_th\right),\tag{21}
+\Psi&:=&2\xi+H\left(\beta-\frac{1}{2}a^2\partial\_th\right)-\frac{1}{6}\triangle h,  \quad (17)\\
+\Phi&:=&\chi+\partial\_t \left(\beta-\frac{1}{2}a^2\partial\_t h\right), \quad (18)\\
+\Delta&:=&\delta-3(1+w)H(\beta+v), \quad (19)\\
+V&:=&\frac{v}{a}+\frac{1}{2}a\partial\_t h, \quad (20)\\
+\mathcal K&:=&\kappa-\left[\frac{1}{2}(1+w)\left(3H-\frac{\Lambda}{H}\right)-\frac{1}{3a^2H}\triangle\right]\left(\beta-\frac{1}{2}a^2\partial\_th\right), \quad (21)
 \\
-\Xi&:=&A-\frac{1}{a^2}\left(\beta-\frac{1}{2}a^2\partial\_t h\right). \tag{22}
+\Xi&:=&A-\frac{1}{a^2}\left(\beta-\frac{1}{2}a^2\partial\_t h\right). \quad (22)
 \end{eqnarray}$$
 
 EoM can be reduced to the following
@@ -465,12 +464,11 @@ equations:
 $$\begin{eqnarray}
 0 =&a\partial\_t\left(a\partial\_t\Phi\right)+3(1+w)a^2H\partial\_t\Phi 
 -w \triangle\Phi 
-+(1+w)a^2\Lambda \Phi, \tag{23}\\
-\Psi =&-\Phi, \tag{24}\\
-\Delta =&\frac{2}{a^2(3H^2-\Lambda)}\triangle \Phi, \tag{25}\\
-\mathcal K =&-\frac{1}{aH}\partial\_t(a\Phi), \tag{26}\\
-V =&-\frac{2}{(1+w)a^2(3H^2-\Lambda)}\partial\_t(a\Phi), 
-\tag{27}\\
++(1+w)a^2\Lambda \Phi, \quad (23)\\
+\Psi =&-\Phi, \quad (24)\\
+\Delta =&\frac{2}{a^2(3H^2-\Lambda)}\triangle \Phi, \quad (25)\\
+\mathcal K =&-\frac{1}{aH}\partial\_t(a\Phi), \quad (26)\\
+V =&-\frac{2}{(1+w)a^2(3H^2-\Lambda)}\partial\_t(a\Phi), \quad (27)\\
 \Xi =&0. 
 \end{eqnarray}$$
 
