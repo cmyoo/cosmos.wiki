@@ -22,9 +22,11 @@ $n^\mu U_\mu=0$
 <a id="eq-gam"></a> 
 and
 
-$$ \Gamma=\left(1-U^iU_i\right)^{-1/2}. $$
-
-$$\tag{1}$$
+$$ \begin{aligned}
+\Gamma=\left(1-U^iU_i\right)^{-1/2}. \\
+\tag{1}
+\end{aligned}
+$$
 
 
 The fluid energy density measured by the Eulerian
