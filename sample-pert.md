@@ -1,30 +1,30 @@
 The notation is complicatedly mixed from
-Refs. [@gourgoulhon20123+1; @Font:2008fka; @shibata2016numerical]. 
+Refs. [@gourgoulhon20123+1; @Font:2008fka; @shibata2016numerical]. 
 The relation is written as much as possible.
 
 ### Fluid quantities and dynamical eqs in 3+1 form
 
 We consider the perfect fluid whose energy-momentum tensor is given by
 
-$$T_{\mu\nu}=(\rho + P)u_\mu u_\nu +P g_{\mu\nu},$$
+$$ T\_{\mu\nu}=(\rho + P)u\_\mu u\_\nu +P g\_{\mu\nu},$$
 
-where $u^\mu$ is the
+where $ u^\mu $ is the
 fluid four-velocity and the Lorentz factor $\Gamma$ is given by [^1]
 $\Gamma=-u^\mu n_\mu$
 with $n_\mu$ being the normal one-form for the
 time slice. We also introduce the velocity relative to the Eulerian
 observer $U^\mu$ as [^2] 
 
-$$u^\mu=\Gamma(n^\mu+U^\mu)$$
+$$ u^\mu =\Gamma ( n^\mu+U^\mu ) $$
 
 with
 $n^\mu U_\mu=0$ 
 <a id="eq-gam"></a> 
 and
 
-$$
+```math
 \Gamma=\left(1-U^iU_i\right)^{-1/2}. \tag{1}
-$$
+```
 
 The fluid energy density measured by the Eulerian
 observer is given <a id="eq-egam"></a> by 
@@ -49,7 +49,7 @@ momentum density measured by the Eulerian observer $p_\mu$
 $$p_\mu=(E+P)U_\mu. \tag{3}$$
 
 Then, the fluid equations are written
-as [@gourgoulhon20123+1] 
+as [@gourgoulhon20123+1] 
 
 $$\begin{aligned}
 \left(\partial_t-\mathcal L_\beta\right)D+&D_i(\alpha D U^i)-\alpha K D=0,  \\
@@ -140,16 +140,16 @@ S_i =&\sqrt{\gamma}\left(E+P\right)U_i
 We need to invert these equations to
 obtain the primitive variables from the dynamical variables.
 
-From Eqs. [(1)](#eq-gam) and [(3)](#eq-pmu), we <a id="eq-gam2p2"></a> obtain 
+From Eqs. [(1)](#eq-gam) and [(3)](#eq-pmu), we <a id="eq-gam2p2"></a> obtain 
 
 $$\Gamma^2p^2=(E+P)^2(\Gamma^2-1), \tag{8}$$
 
-where $p^2=p^\mu p_\mu$. From Eq. [(2)](#eq-egam), 
+where $p^2=p^\mu p_\mu$. From Eq. [(2)](#eq-egam), 
 we <a id="eq-gam2"></a> find 
 
 $$\Gamma^2=\frac{E+P}{\rho+P}. \tag{(9)}$$
 
-Substituting Eq. [(9)](#eq-gam2) into Eq. [(8)](#eq-gam2p2), 
+Substituting Eq. [(9)](#eq-gam2) into Eq. [(8)](#eq-gam2p2), 
 we <a id="eq-prho"></a> obtain 
 
 $$p^2-E^2-(P-\rho)E+\rho P=0. \tag{10}$$
@@ -161,12 +161,12 @@ continuity equation
 [(4)](#eq-continuity) unless we are interested in the value of the
 internal energy. Since the values of $E$ and $p_i$ can be calculated
 from the dynamical variables $S_0$ and $S_i$,
-Eq. [(10)](#eq-prho)
+Eq. [(10)](#eq-prho)
 can be regarded as an equation to get the value of $\rho$ with a given
 equation of state $P=P(\rho)$. Once the value of $\rho$ is calculated,
 the value of $\Gamma$ is given by
-Eq. [(9)](#eq-gam2).
-From Eq. [(7)](#eq-ptod4), the value of $V^i$ is given by
+Eq. [(9)](#eq-gam2).
+From Eq. [(7)](#eq-ptod4), the value of $V^i$ is given by
 
 $$V^i=\alpha U^i-\beta^i=\alpha\frac{\gamma^{ij}S_j}{S_0+\sqrt{\gamma}P}-\beta^i.$$
 
@@ -178,7 +178,7 @@ For the case $P=w\rho$, we obtain
 
 $$\rho=\frac{1}{2w}\left[-(1-w)E+\sqrt{E^2(1-w)^2+4w(E^2-p^2)}\right].$$
 
-From Eq. [(9)](#eq-gam2), the value of $\Gamma$ is given by
+From Eq. [(9)](#eq-gam2), the value of $\Gamma$ is given by
 
 $$\Gamma^2=\frac{E+w\rho}{(1+w)\rho}.$$
 
@@ -199,15 +199,15 @@ $$\varepsilon=\varepsilon_\rho:=C'\rho^{w/(1+w)}-1, \tag{12}$$
 
 where $C$ and $C'$ are integration constants fixed
 by the initial condition. If we solve
-Eq. [(4)](#eq-continuity), the value of $\varepsilon$ calculated by
-Eq. [(11)](#eq-varep) should be consistent with
-Eq. [(12)](#eq-vareps).
+Eq. [(4)](#eq-continuity), the value of $\varepsilon$ calculated by
+Eq. [(11)](#eq-varep) should be consistent with
+Eq. [(12)](#eq-vareps).
 
 ### Flux calculation scheme
 
 For the flux calculation, we use a central scheme with MUSCL (Mono
 Upstream-centered Scheme for Conserva-tion
-Laws) [@2000JCoPh.160..241K; @Shibata:2005jv].
+Laws) [@2000JCoPh.160..241K; @Shibata:2005jv].
 
 For simplicity, let us consider the following 1-dimensional equation in
 a conserved form: 
@@ -258,7 +258,7 @@ $$a^\*={\rm max}\{|\lambda\_{0L}|,|\lambda\_{+L}|,|\lambda\_{-L}|,|\lambda\_{0R}
 ### Consistency check 
 
 We solve the hydro-dynamic
-equations [(4)](#eq-continuity),
+equations [(4)](#eq-continuity),
 [(5)](#eq-energycons) and
 [(6)](#eq-euler)
 by a central scheme briefly explained in the previous section. As a
@@ -290,7 +290,7 @@ equations [(15)](#eq-hamcon) and
 [(16)](#eq-momcon).
 
 Let us compare our result with that given by the linearized equations.
-In Fig. [1](#fig:kap){reference-type="ref" reference="fig:kap"}, we show
+In Fig. [1](#fig:kap){reference-type="ref" reference="fig:kap"}, we show
 the value of $\kappa$ defined by 
 
 $$\kappa=-\frac{K+3H}{3H}.$$
@@ -312,7 +312,7 @@ respectively. The values of $x[L]$ and $K[1/L]$ on the $x$-axis are
 given in the first and 22nd columns, respectively. Therefore plotting
 the value of $\kappa=-(K(t,x)+3H(t))/(3H(t))$ as a function of $x$ for
 each block, one can obtain the same plot as
-Fig. [1](#fig:kap){reference-type="ref" reference="fig:kap"}, where
+Fig. [1](#fig:kap){reference-type="ref" reference="fig:kap"}, where
 $H(t)=1/(2t)$.
 
 ### Cosmological conformal 3+1 decomposition
@@ -333,7 +333,7 @@ ${\rm det}(\tilde \gamma\_{ij})$ is time independent and equal to
 ${\rm det}(f\_{ij})$ with $f\_{ij}$ being flat metric components.
 Hereafter, we raise and lower the indices of an object with tilde by
 using $\tilde \gamma\_{ij}$ and its inverse $\tilde \gamma^{ij}$. From
-Eq. ([(14)](#eq-deck)),
+Eq. ([(14)](#eq-deck)),
 we find $\tilde\gamma^{ij}\tilde A\_{ij}=0$. We define three covariant
 derivatives $D\_i$, $\tilde D\_i$ and $\mathcal D\_i$ as the covariant
 derivatives associated with $\gamma\_{ij}$, $\tilde\gamma\_{ij}$ and
@@ -396,7 +396,7 @@ section, we consider the linear perturbation on a background homogeneous
 and isotropic spatially flat spacetime. We denote the small parameter
 with respect to the perturbation amplitude as $\epsilon$. Then, the
 order of each variable introduced in
-Sec. [5](#sec:ccdec){reference-type="ref" reference="sec:ccdec"} is
+Sec. [5](#sec:ccdec){reference-type="ref" reference="sec:ccdec"} is
 given as follows:
 
 $$\psi=1+\mathcal O(\epsilon),~\gamma\_{ij}=f\_{ij}+\mathcal O(\epsilon),
@@ -473,7 +473,7 @@ V =&-\frac{2}{(1+w)a^2(3H^2-\Lambda)}\partial\_t(a\Phi),
 \end{eqnarray}$$
 
 Therefore, a linear solution is described by a
-solution of Eq. [(23)](#eq-forphi).
+solution of Eq. [(23)](#eq-forphi).
 
 ### Solution of the perturbation equations with the synchronous gauge
 
@@ -484,7 +484,7 @@ equation [(23)](#eq-forphi) can be rewritten as
 $$\frac{3}{H^2}\partial\_t^2\Phi+\frac{15}{H}\partial\_t\Phi+\frac{k^2}{a^2H^2}\Phi=0.$$
 
 The growing mode solution is given by
-Eq. [(13)](#eq-phisol) with
+Eq. [(13)](#eq-phisol) with
 
 $$f(t)=-\frac{1}{a}j\_1\left(\frac{k}{\sqrt{3}{aH}}\right),$$
 
@@ -494,7 +494,7 @@ invariant variables $\Psi$, $\Delta$, $\mathcal K$ and $V$ can be
 explicitly written through $\Phi$ by using
 Eqs. [(24)](#eq-psi), [(25)](#eq-delta), [(26)](#eq-k), [(27)](#eq-v). 
 Since $\chi=\beta=0$ in the synchronous gauge, from
-Eq. [(18)](#eq-phichi), we obtain
+Eq. [(18)](#eq-phichi), we obtain
 
 $$\frac{h(t,\mathbf{x})}{\mathcal A g(\mathbf{x})}=-2\int\_0^t \mathrm{d}t'\frac{1}{a^2(t')}\int^{t'}\_0\mathrm{d}t''f(t'').$$
 
@@ -542,14 +542,14 @@ where
 $R$ is the Ricci scalar with respect to the 3-metric $\gamma\_{ij}$. It
 can be shown that $\partial\_t\widetilde \Psi=0$ for $w=0$.
 
-[^1]: $\Gamma$ is $W$ in Font [@Font:2008fka] and $w$ in
-    Shibata [@shibata2016numerical].
+[^1]: $\Gamma$ is $W$ in Font [@Font:2008fka] and $w$ in
+    Shibata [@shibata2016numerical].
 
-[^2]: $U^i$ is $v^i$ in Font [@Font:2008fka].
+[^2]: $U^i$ is $v^i$ in Font [@Font:2008fka].
 
-[^3]: $\rho\_0$ is $\rho$ in Shibata [@shibata2016numerical].
+[^3]: $\rho\_0$ is $\rho$ in Shibata [@shibata2016numerical].
 
 [^4]: $D$ is $m\_{\rm B}\mathcal  N\_{\rm B}$ in
-    Gourgoulhon [@gourgoulhon20123+1].
+    Gourgoulhon [@gourgoulhon20123+1].
 
-[^5]: $V^i$ is $v^i$ in Shibata [@shibata2016numerical].
+[^5]: $V^i$ is $v^i$ in Shibata [@shibata2016numerical].
