@@ -24,7 +24,7 @@ and
 
 $$ \Gamma=\left(1-U^iU_i\right)^{-1/2}. $$
 
-$\tag{1}$
+$$\tag{1}$$
 
 
 The fluid energy density measured by the Eulerian
