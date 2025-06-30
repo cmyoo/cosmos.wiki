@@ -24,9 +24,8 @@ and
 
 $$ \begin{eqnarray}
 \Gamma=\left(1-U^iU_i\right)^{-1/2}. \\
-\tag{1}
-\end{eqnarray}
-$$
+\ \tag{1}
+\end{eqnarray} $$
 
 
 The fluid energy density measured by the Eulerian
@@ -69,7 +68,7 @@ rewritten as
 $$\begin{aligned}
 \partial_t(\sqrt{\gamma}D)+&\partial_i\left[\alpha\sqrt{\gamma}D\left(U^i-\frac{\beta^i}{\alpha}\right)\right]=0,  \\
 \partial_t(\sqrt{\gamma}E)+&\partial_i\left[\alpha\sqrt{\gamma}\left(p^i-\frac{\beta^i}{\alpha}E\right)\right]
-+\sqrt{\gamma}\left(p^i\partial_i\alpha-\alpha S_{ij}K^{ij}\right)=0,  \\
++\sqrt{\gamma}\left(p^i\partial_i\alpha-\alpha S_{ij}K^{ij}\right)=0, \\
 \partial_t(\sqrt{\gamma}p_i)+&\partial_j \left[\alpha\sqrt{\gamma}\left\\{p_i\left(U^j-\frac{\beta^j}{\alpha}\right)+\delta^j_iP\right\\}\right]\cr
 &+\sqrt{\gamma}\left(E\partial_i\alpha-p_j\partial_i\beta^j+\frac{1}{2}\alpha S_{jk}\partial_i\gamma^{jk}\right)=0, \end{aligned}$$
 where $$S_{ij}=(E+P)U_iU_j+P\gamma_{ij}.$$
