@@ -22,11 +22,8 @@ $n^\mu U_\mu=0$
 <a id="eq-gam"></a> 
 and
 
-$$
-\begin{equation} 
-\Gamma=\left(1-U^iU_i\right)^{-1/2}.
-\end{equation}
-$$
+$$ \Gamma=\left(1-U^iU_i\right)^{-1/2}. $$
+
 $\tag{1}$
 
 
