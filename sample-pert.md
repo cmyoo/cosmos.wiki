@@ -23,7 +23,7 @@ $n^\mu U_\mu=0$
 and
 
 $$
-\begin{equation} \label{eq-gam}
+\begin{equation} \label{eq-gam} \tag{1}
 \Gamma=\left(1-U^iU_i\right)^{-1/2}.
 \end{equation}
 $$
