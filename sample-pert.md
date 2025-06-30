@@ -6,7 +6,7 @@ The relation is written as much as possible.
 
 We consider the perfect fluid whose energy-momentum tensor is given by
 
-$$ T\_{\mu\nu}=(\rho + P)u\_\mu u\_\nu +P g\_{\mu\nu},$$
+$$ T\_{\mu\nu}=(\rho + P)u\_\mu u\_\nu +P g\_{\mu\nu}, $$
 
 where $ u^\mu $ is the
 fluid four-velocity and the Lorentz factor $\Gamma$ is given by [^1]
@@ -23,10 +23,12 @@ $n^\mu U_\mu=0$
 and
 
 $$
-\begin{equation} \label{eq-gam} \tag{1}
+\begin{equation} 
 \Gamma=\left(1-U^iU_i\right)^{-1/2}.
 \end{equation}
 $$
+$\tag{1}$
+
 
 The fluid energy density measured by the Eulerian
 observer is given <a id="eq-egam"></a> by 
