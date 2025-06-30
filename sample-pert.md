@@ -22,10 +22,10 @@ $n^\mu U_\mu=0$
 <a id="eq-gam"></a> 
 and
 
-$$ \begin{aligned}
+$$ \begin{eqnarray}
 \Gamma=\left(1-U^iU_i\right)^{-1/2}. \\
 \tag{1}
-\end{aligned}
+\end{eqnarray}
 $$
 
 
