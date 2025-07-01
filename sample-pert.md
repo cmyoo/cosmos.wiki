@@ -1,5 +1,7 @@
+## Note for the time evolution sample for radiation fluid
+
 The notation is complicatedly mixed from
-Refs. [@gourgoulhon20123+1; @Font:2008fka; @shibata2016numerical]. 
+Refs. [\[1-3\]](#ref-1).
 The relation is written as much as possible.
 
 ### Fluid quantities and dynamical eqs in 3+1 form
@@ -9,11 +11,11 @@ We consider the perfect fluid whose energy-momentum tensor is given by
 $$ T\_{\mu\nu}=(\rho + P)u\_\mu u\_\nu +P g\_{\mu\nu}, $$
 
 where $ u^\mu $ is the
-fluid four-velocity and the Lorentz factor $\Gamma$ is given by [^1]
+fluid four-velocity and the Lorentz factor $\Gamma$ is given by [\[f1\]](#footnote-1)
 $\Gamma=-u^\mu n_\mu$
 with $n_\mu$ being the normal one-form for the
 time slice. We also introduce the velocity relative to the Eulerian
-observer $U^\mu$ as [^2] 
+observer $U^\mu$ as [\[f2\]](#footnote-2) 
 
 $$ u^\mu =\Gamma ( n^\mu+U^\mu ) $$
 
@@ -33,13 +35,13 @@ observer is given <a id="eq-egam"></a> by
 $$E=T^{\mu\nu}n_\mu n_\nu=\Gamma^2(\rho+P)-P.  \quad (2)$$
 
 Let us write the proper rest mass energy density as
-$\rho_0$. Then, the relativistic specific enthalpy is defined by [^3]
+$\rho_0$. Then, the relativistic specific enthalpy is defined by [\[f3\]](#footnote-3) 
 
 $$h=\frac{\rho+P}{\rho_0}=\frac{\rho_0(1+\varepsilon)+P}{\rho_0}.$$
 
 where $\rho_0\varepsilon$ is
 the internal energy. Let $D$ denote the baryon rest mass density
-measured by the Eulerian observer as [^4] 
+measured by the Eulerian observer as [\[f4\]](#footnote-4) 
 
 $$D=\rho_0\Gamma.$$
 
@@ -50,7 +52,7 @@ momentum density measured by the Eulerian observer $p_\mu$
 $$p_\mu=(E+P)U_\mu.  \quad (3)$$
 
 Then, the fluid equations are written
-as [@gourgoulhon20123+1] 
+as [\[1\]](#ref-1)
 
 $$\begin{aligned}
 \left(\partial_t-\mathcal L_\beta\right)D+&D_i(\alpha D U^i)-\alpha K D=0,  \\
@@ -97,7 +99,7 @@ and used the following relations
 $\alpha p^i-E\beta^i=EV^i+P(V^i+\beta^i).$
 
 Note that $V^i=u^i/u^0$.
-[^5] We solve the above equations for the dynamical variables $\rho_*$,
+[\[f5\]](#footnote-5) We solve the above equations for the dynamical variables $\rho_*$,
 $S\_0$ and $S\_i$. The so-called primitive variables are $\rho$, $V^i$ and
 $\varepsilon$. The fluxes are given by 
 
@@ -208,7 +210,7 @@ Eq. [(12)](#eq-vareps).
 
 For the flux calculation, we use a central scheme with MUSCL (Mono
 Upstream-centered Scheme for Conserva-tion
-Laws) [@2000JCoPh.160..241K; @Shibata:2005jv].
+Laws) [\[4\]](#ref-4) [\[5\]](#ref-5).
 
 For simplicity, let us consider the following 1-dimensional equation in
 a conserved form: 
@@ -258,6 +260,8 @@ $$a^\*={\rm max}\{|\lambda\_{0L}|,|\lambda\_{+L}|,|\lambda\_{-L}|,|\lambda\_{0R}
 
 ### Consistency check 
 
+<a id="sec-ccdec"></a>
+
 We solve the hydro-dynamic
 equations [(4)](#eq-continuity),
 [(5)](#eq-energycons) and
@@ -273,8 +277,7 @@ $$\Phi(t,\mathbf{x})=\mathcal A f(t)g(\mathbf{x})=\mathcal A f(t) \sum\_{i=1}^3 
 where each component $x\_i$ denotes the spatial
 coordinates $x$, $y$ and $z$, and $f(t)$ gives the growing mode solution
 of the master equation
-[\[eq:forPhi\](#eq:forPhi){reference-type="eqref"
-reference="eq:forPhi"}. In the following calculation, we set $w=1/3$,
+[(23)](#eq-forphi).  In the following calculation, we set $w=1/3$,
 $k=\pi/L$, $H\_{\rm i}=2/L$ and $\mathcal A=0.01$, where $H\_{\rm i}$ and
 $L$ are the initial Hubble parameter and the size of the numerical box.
 The initial scale factor is set to be 1. The calculation is performed in
@@ -291,7 +294,7 @@ equations [(15)](#eq-hamcon) and
 [(16)](#eq-momcon).
 
 Let us compare our result with that given by the linearized equations.
-In Fig. [1](#fig:kap){reference-type="ref" reference="fig:kap"}, we show
+In Fig. [1](#fig-kap), we show
 the value of $\kappa$ defined by 
 
 $$\kappa=-\frac{K+3H}{3H}.$$
@@ -299,8 +302,12 @@ $$\kappa=-\frac{K+3H}{3H}.$$
 The deviation between the numerical solution and the linearized solution can
 be regarded as the effect of the non-linearity.
 
-![The value of $\kappa$ on $x$ axis is depicted as a function of $x$ for
-each time. ](kap.pdf){#fig:kap}
+<a id="fig-kap"></a>
+
+![The value of $\kappa$ on $x$ axis is depicted as a function of $x$ for each time. ](images/kap.png)
+
+Figure 1: The value of $\kappa$ on $x$ axis is depicted as a function of $x$ for each time.
+
 
 To obtain the results, first one has to set the parameter in `par_ini.d`
 indicated by *maximum time to evolve* to 1.0, and run the simulation.
@@ -313,13 +320,12 @@ respectively. The values of $x[L]$ and $K[1/L]$ on the $x$-axis are
 given in the first and 22nd columns, respectively. Therefore plotting
 the value of $\kappa=-(K(t,x)+3H(t))/(3H(t))$ as a function of $x$ for
 each block, one can obtain the same plot as
-Fig. [1](#fig:kap){reference-type="ref" reference="fig:kap"}, where
-$H(t)=1/(2t)$.
+Fig. [1](#fig-kap), where $H(t)=1/(2t)$.
 
 ### Cosmological conformal 3+1 decomposition
 
-We refer to [@Harada:2015yda] for this section. Following
-Ref.[@Shibata:1999zs], we decompose the spatial metric and the extrinsic
+We refer to [\[6\]](#ref-6) for this section. Following
+Ref. [\[7\]](#ref-7), we decompose the spatial metric and the extrinsic
 curvature $K\_{ij}$ as <a id="eq-deck"></a> follows: 
 
 $$\begin{aligned}
@@ -397,8 +403,7 @@ section, we consider the linear perturbation on a background homogeneous
 and isotropic spatially flat spacetime. We denote the small parameter
 with respect to the perturbation amplitude as $\epsilon$. Then, the
 order of each variable introduced in
-Sec. [5](#sec:ccdec){reference-type="ref" reference="sec:ccdec"} is
-given as follows:
+Sec. [5](#sec-ccdec) is given as follows:
 
 $$\psi=1+\mathcal O(\epsilon),~\gamma\_{ij}=f\_{ij}+\mathcal O(\epsilon),
 ~K=-3H+ O(\epsilon),~\tilde A\_{ij}= O(\epsilon),~
@@ -542,14 +547,39 @@ where
 $R$ is the Ricci scalar with respect to the 3-metric $\gamma\_{ij}$. It
 can be shown that $\partial\_t\widetilde \Psi=0$ for $w=0$.
 
-[^1]: $\Gamma$ is $W$ in Font [@Font:2008fka] and $w$ in
-    Shibata [@shibata2016numerical].
+<a id="ref-1"></a>[1]: 
+E. Gourgoulhon, 3+1 formalism in general relativity: bases of numerical relativity(Springer, Berlin New York, 2012)
 
-[^2]: $U^i$ is $v^i$ in Font [@Font:2008fka].
+<a id="ref-2"></a>[2]:
+J. A. Font, Living Rev. Rel. **11**, 7 (2008), Numerical Hydrodynamics and Magnetohydrodynamics in General Relativity.
 
-[^3]: $\rho\_0$ is $\rho$ in Shibata [@shibata2016numerical].
+<a id="ref-3"></a>[3]:
+M. Shibata, Numerical Relativity (World Scientific Publishing Co. Pte. Ltd, Singapore, 2016)
 
-[^4]: $D$ is $m\_{\rm B}\mathcal  N\_{\rm B}$ in
-    Gourgoulhon [@gourgoulhon20123+1].
+<a id="ref-4"></a>[4]:
+A. Kurganov and E. Tadmor, Journal of Computational Physics **160**, 241 (2000), New High-Resolution Central Schemes for Nonlinear Conservation Laws and Convection-Diffusion Equations.
 
-[^5]: $V^i$ is $v^i$ in Shibata [@shibata2016numerical].
+<a id="ref-5"></a>[5]:
+M. Shibata and J. A. Font, Phys. Rev. **D72**, 047501 (2005), Robustness of a high-resolution central scheme for hydrodynamic simulations in full general relativity.
+
+<a id="ref-6"></a>[6]:
+T. Harada, C.-M. Yoo, T. Nakama, and Y. Koga, Phys. Rev. **D91**, 084057 (2015), Cosmological long-wavelength solutions and primodial black hole formation.
+
+<a id="ref-7"></a>[7]:
+M. Shibata and M. Sasaki, Phys. Rev. **D60**, 084002 (1999), Black hole formation in the Friedmann universe: Formulation and computation in numerical relativity.
+
+
+<a id="footnote-1"></a>[f1]: 
+$\Gamma$ is $W$ in Font [\[2\]](#ref-2) and $w$ in Shibata [\[3\]](#ref-3).
+
+<a id="footnote-2"></a>[f2]:
+$U^i$ is $v^i$ in Font [\[2\]](#ref-2).
+
+<a id="footnote-3"></a>[f3]:
+$\rho\_0$ is $\rho$ in Shibata [\[3\]](#ref-3).
+
+<a id="footnote-4"></a>[f4]:
+$D$ is $m\_{\rm B}\mathcal  N\_{\rm B}$ in [\[1\]](#ref-1).
+
+<a id="footnote-5"></a>[f5]:
+$V^i$ is $v^i$ in Shibata [\[3\]](#ref-3).
