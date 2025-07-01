@@ -86,11 +86,11 @@ Then, the equations can be
 rewritten <a id="eq-continuity"></a> <a id="eq-energycons"></a> <a id="eq-euler"></a> as 
 
 $$\begin{eqnarray}
-\partial_t\rho\_\*+&\partial_i\left[\rho\_\*V^i\right]=0, \quad (4)\\
-\partial_tS\_0+&\partial\_i\left[S\_0V^i+P\sqrt{\gamma}(V^i+\beta^i)\right]
+\partial_t\rho\_\* &+&\partial_i\left[\rho\_\*V^i\right]=0, \quad (4)\\
+\partial_tS\_0 &+&\partial\_i\left[S\_0V^i+P\sqrt{\gamma}(V^i+\beta^i)\right]
 +S^iD\_i\alpha-\alpha \sqrt{\gamma}S\_{ij}K^{ij}=0,  
  \quad (5)\\
-\partial\_tS_i+&\partial_j \left[S\_iV^j+\alpha\sqrt{\gamma}\delta^j\_iP\right]+S\_0D\_i\alpha-S\_j\partial\_i\beta^j+\frac{1}{2}\alpha \sqrt{\gamma}S\_{jk}\partial\_i\gamma^{jk}=0,  \quad (6)
+\partial\_tS_i &+&\partial_j \left[S\_iV^j+\alpha\sqrt{\gamma}\delta^j\_iP\right]+S\_0D\_i\alpha-S\_j\partial\_i\beta^j+\frac{1}{2}\alpha \sqrt{\gamma}S\_{jk}\partial\_i\gamma^{jk}=0,  \quad (6)
 \end{eqnarray}$$
 
 where we have introduced $V^i$ as
@@ -367,7 +367,7 @@ evolution equations are written as
 
 $$\begin{aligned}
     (\partial\_t-\mathcal L\_\beta)\tilde A\_{ij} =&\frac{1}{a^2\psi^4}\left[\alpha\left(R\_{ij}-\frac{8\pi}{a^2\psi^4}S\_{ij}\right)-D\_iD\_j\alpha\right]\_{\rm TL}\cr
-    &&+\alpha\left(K\tilde A\_{ij}-2\tilde A\_{ik}\tilde A^k\_j\right)-\frac{2}{3}\tilde A\_{ij}\mathcal D\_k\beta^k,\\
+    &+\alpha\left(K\tilde A\_{ij}-2\tilde A\_{ik}\tilde A^k\_j\right)-\frac{2}{3}\tilde A\_{ij}\mathcal D\_k\beta^k,\\
     (\partial\_t-\mathcal L\_\beta)K =&\alpha\left(\tilde A\_{ij}\tilde A^{ij}+\frac{1}{3}K^2-\Lambda\right)-D\_kD^k\alpha+4\pi\alpha(E+S^k\_k), 
 \end{aligned}$$
 
@@ -379,7 +379,7 @@ derivative along $\beta^i$.
 The hydrodynamical equations are written in the form 
 
 $$\begin{aligned}
-&&\left[\psi^{6}a^{3}\left\\{(\rho+P)\Gamma^{2}-P\right\\}\right]\_{,t}
+&\left[\psi^{6}a^{3}\left\\{(\rho+P)\Gamma^{2}-P\right\\}\right]\_{,t}
 +\frac{1}{\sqrt{f}}\left[\sqrt{f}
 \psi^{6}a^{3}\left\\{(\rho+P)\Gamma^{2}-P\right\\}V^{l}\right]\_{,l}
 \nonumber \\
@@ -387,12 +387,12 @@ $$\begin{aligned}
 +\alpha\psi^{6}a^{3}PK
 -\alpha^{-1}\alpha\_{,l}\psi^{6}a^{3}\Gamma^{2}(\rho+P)(V^{l}+\beta^{l})
 \nonumber \\
-&&
+&
  +\alpha^{-1}\psi^{10}a^{5}\Gamma^{2}(\rho+P)(V^{l}+\beta^{l})(V^{m}+\beta^{m})\left(\tilde{A}\_{lm}+\frac{\tilde{\gamma}\_{lm}}{3}K\right), 
 \\
-&&(\Gamma\psi^{6}a^{3}(\rho+P)u\_{j})\_{,t}+\frac{1}{\sqrt{f}}(\sqrt{f}
+&(\Gamma\psi^{6}a^{3}(\rho+P)u\_{j})\_{,t}+\frac{1}{\sqrt{f}}(\sqrt{f}
 \Gamma\psi^{6}a^{3}(\rho+P)V^{k}u\_{j})\_{,k} \nonumber \\
-&&=-\alpha\psi^{6}a^{3}P\_{,j}+\Gamma\psi^{6}a^{3}(\rho+P)
+&=-\alpha\psi^{6}a^{3}P\_{,j}+\Gamma\psi^{6}a^{3}(\rho+P)
 \left(-\Gamma\alpha\_{,j}+u\_{k}\beta^{k}\_{,j}-\frac{u\_{k}u\_{l}}{2u^{t}}\gamma^{kl}\_{,j}\right). 
 \end{aligned}$$
 
@@ -437,7 +437,7 @@ $$\begin{aligned}
 \partial\_t A =&\frac{1}{a^2}\left(-2\xi+\frac{1}{6}\triangle h -\chi\right)-3HA, \\
 \partial\_t \xi =&\frac{1}{2}H(\chi+\kappa)+\frac{1}{6a^2}\triangle \beta, \\
 \partial\_t \kappa =&-\frac{1}{2}(1+w)\left(3H-\frac{\Lambda}{H}\right)\chi+\frac{1}{3a^2H}\triangle \chi\cr
-            &&-\frac{1}{2}\left[(1-3w)H+(1+w)\frac{\Lambda}{H}\right]\kappa 
+            &-\frac{1}{2}\left[(1-3w)H+(1+w)\frac{\Lambda}{H}\right]\kappa 
             -\frac{1}{6}(1+3w)\left(3H-\frac{\Lambda}{H}\right)\delta, \\
 \partial\_t h =&-2A+\frac{2}{a^2}\beta, \\
 6\partial\_t\xi+\partial\_t \delta =&-(1+w)\frac{1}{a^2}\triangle v-w\frac{1}{a^2}\triangle \beta -3wH(\chi+\kappa), \\
