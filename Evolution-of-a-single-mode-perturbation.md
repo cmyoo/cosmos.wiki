@@ -1,5 +1,6 @@
 Here we will only describe how to perform test calculations and how to check them. \
-We will not go into the details of the setup here, so please refer to the following PDF file in the source directory.: [sample_pert.pdf](https://github.com/user-attachments/files/19769565/sample_pert.pdf). \
+<!-- We will not go into the details of the setup here, so please refer to the following PDF file in the source directory.: [sample_pert.pdf](https://github.com/user-attachments/files/19769565/sample_pert.pdf). \ -->
+We describe the setup [here](Note-for-radiation-fluid-sample) \ 
 The main differences from the original source files in this sample code are described in [diff_sample_pert.pdf](https://github.com/user-attachments/files/19769558/diff_sample_pert.pdf)
 
 

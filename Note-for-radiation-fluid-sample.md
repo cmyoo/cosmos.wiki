@@ -392,7 +392,7 @@ $$\begin{aligned}
 \\
 &(\Gamma\psi^{6}a^{3}(\rho+P)u\_{j})\_{,t}+\frac{1}{\sqrt{f}}(\sqrt{f}
 \Gamma\psi^{6}a^{3}(\rho+P)V^{k}u\_{j})\_{,k} \nonumber \\
-&=-\alpha\psi^{6}a^{3}P\_{,j}+\Gamma\psi^{6}a^{3}(\rho+P)
+=& -\alpha\psi^{6}a^{3}P\_{,j}+\Gamma\psi^{6}a^{3}(\rho+P)
 \left(-\Gamma\alpha\_{,j}+u\_{k}\beta^{k}\_{,j}-\frac{u\_{k}u\_{l}}{2u^{t}}\gamma^{kl}\_{,j}\right). 
 \end{aligned}$$
 

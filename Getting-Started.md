@@ -12,7 +12,10 @@ The first step is to download a copy of COSMOS from [this repo](https://github.c
 
 - The second step is to make your own project by utilizing the attached script "makecosmos.sh".
 In short, as the initial test, you may create flat_simplest directory in the top of COSMOS directory by doing the command
-as `./makecosmos.sh flat_simplest`.
+as 
+
+`./makecosmos.sh flat_simplest`.
+
 If the flat\_simplest directory is created successfully in the top of COSMOS directory, you are ready to compile and run the code with the simplest setup.
 
 
@@ -21,4 +24,3 @@ If the flat\_simplest directory is created successfully in the top of COSMOS dir
 - The last step is to move to the flat\_simplest directory as `cd flat_simplest`, do `make` there and run the executable output as `./cosmos`.
 - This starts the numerical relativity simulation with the simplest setup explained [here](Sample-Flat-Simplest).
 
-[test](sample-pert)
