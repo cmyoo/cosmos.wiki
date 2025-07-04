@@ -133,10 +133,10 @@ The equations between the primitive variables and the conserved
 variables are given <a id="eq-ptod4"></a> by 
 
 $$\begin{eqnarray}
-P =&P(\rho,\varepsilon), \\
-\rho_\* =&\sqrt{\gamma}\Gamma\frac{\rho}{1+\varepsilon}, \\
-S_0 =&\sqrt{\gamma}\left[\Gamma^2(\rho+P)-P\right], \\
-S_i =&\sqrt{\gamma}\left(E+P\right)U_i
+P &=&P(\rho,\varepsilon), \\
+\rho_\* &=&\sqrt{\gamma}\Gamma\frac{\rho}{1+\varepsilon}, \\
+S_0 &=&\sqrt{\gamma}\left[\Gamma^2(\rho+P)-P\right], \\
+S_i &=&\sqrt{\gamma}\left(E+P\right)U_i
 =\frac{1}{\alpha}\left(S_0+\sqrt{\gamma}P\right)\gamma_{ij}\left(V^j+\beta^j\right).  \quad (7)
 \end{eqnarray}$$
 
