@@ -2,7 +2,7 @@
 - [Description](Description)
 - [Getting Started](Getting-Started)
   - [Prerequisites](Prerequisites)
-  - [Flat Test](Sample-Flat)
+  - [Flat Test](Sample-Flat-Test)
 - [Examples](Examples)
   - [Evolution of a single mode perturbation](Evolution-of-a-single-mode-perturbation)
   - [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation)
