@@ -16,7 +16,7 @@ To directly see the grid structure in the COSMOS simulation one can choose, ther
     - After running `make` and `./cosmos` in this directory, you will find `out_3d.dat` in the same directory.
     - To check the simplest grid in the three dimensional box, you can run the gnuplot script inside `gnuplot` as `load "show.gpl"`.
 
-![Simplest Grid Structure in COSMOS](images/grid_standard.png)
+    ![Simplest Grid Structure in COSMOS](images/grid_standard.png)
 
 
   - `flat_simplest_scaleup`
@@ -24,7 +24,7 @@ To directly see the grid structure in the COSMOS simulation one can choose, ther
     - After running `make` and `./cosmos` in this directory, you will find `out_3d.dat` in the same directory.
     - To check the scale-up grid in the three dimensional box, you can run the gnuplot script inside `gnuplot` as `load "show.gpl"`.
 
-![Scale-up Grid Structure in COSMOS](images/grid_scaleup.png)
+    ![Scale-up Grid Structure in COSMOS](images/grid_scaleup.png)
 
 
   - `flat_simplest_fmr`
@@ -32,4 +32,4 @@ To directly see the grid structure in the COSMOS simulation one can choose, ther
     - After running `make` and `./cosmos` in this directory, you will find `out_3d0.dat` and `out_3d1.dat` for two layers' data in the same directory.
     - To check the FMR grid in the three dimensional box, you can run the gnuplot script inside `gnuplot` as `load "show.gpl"`.
 
-![FMR Grid Structure in COSMOS](images/grid_fmr.png)
+    ![FMR Grid Structure in COSMOS](images/grid_fmr.png)
