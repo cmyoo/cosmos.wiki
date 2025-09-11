@@ -1,5 +1,6 @@
 ## Note for the time evolution sample for radiation fluid
 
+<!--
 The notation is complicatedly mixed from
 Refs. [\[1-3\]](#ref-1).
 The relation is written as much as possible.
@@ -258,15 +259,21 @@ the value of the fastest characteristic speed given by
 
 $$a^\*={\rm max}\{|\lambda\_{0L}|,|\lambda\_{+L}|,|\lambda\_{-L}|,|\lambda\_{0R}|,|\lambda\_{+R}|,|\lambda\_{-R}|\}.$$
 
+-->
+
 ### Consistency check 
 
 <a id="sec-ccdec"></a>
 
+<!--
 We solve the hydro-dynamic
 equations [(4)](#eq-continuity),
 [(5)](#eq-energycons) and
 [(6)](#eq-euler)
-by a central scheme briefly explained in the previous section. As a
+by a central scheme briefly explained in the previous section. 
+-->
+
+As a
 first check, let us compare our non-linear calculation with a linear
 perturbation solution. The linear perturbation equations and useful
 gauge invariant variables are summarized in Appendix. For simplicity, we
