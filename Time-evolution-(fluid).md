@@ -1,5 +1,3 @@
-## Time evolution for fluid
-
 The notation is complicatedly mixed from
 Refs. [\[1-3\]](#ref-1).
 The relation is written as much as possible.
