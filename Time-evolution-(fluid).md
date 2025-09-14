@@ -1,10 +1,7 @@
----
-title: Time evolution for fluid
----
 
 The notation is complicatedly mixed from
 Refs. [\[1-3\]](#ref-1). 
-The relation is written as much as possible.
+The relations are written as much as possible.
 
 # Fluid quantities and dynamical eqs in 3+1 form 
 
@@ -31,20 +28,21 @@ $$
 
 with $n^\mu U_\mu=0$ and 
 
+<a id="eq-Gam"></a>
+
 $$ \begin{equation}
 \Gamma=\left(1-U^iU_i\right)^{-1/2}.  \quad (1)
 \end{equation}$$ 
 
-<a id="eq:Gam"></a>
 
 The fluid energy density measured by the Eulerian
 observer is given by 
 
+<a id="eq:EGam"></a>
+
 $$ \begin{equation}
 E=T^{\mu\nu}n_\mu n_\nu=\Gamma^2(\rho+P)-P. \quad (2)
 \end{equation} $$ 
-
-<a id="eq:EGam"></a>
 
 Let us write the proper rest mass energy density as
 $\rho_0$. Then, the relativistic specific enthalpy is defined by [^3]
@@ -64,11 +62,11 @@ $$
 For later convenience, we also introduce the fluid
 momentum density measured by the Eulerian observer $p_\mu$ as
 
+<a id="eq-pmu"></a>
+
 $$
 p_\mu=(E+P)U_\mu. 
 $$ 
-
-<a id="eq:pmu"></a>
 
 Then, the fluid equations are written
 as [\[1\]](#ref-1) 
@@ -108,15 +106,13 @@ S_i&=&\sqrt{\gamma}p_i.
 
 Then, the equations can be rewritten as
 
-$$\begin{align}
-\partial_t\rho_*&+\partial_i\left[\rho_*V^i\right]=0,  \quad (3) 
-\\
-\partial_tS_0&+\partial_i\left[S_0V^i+P\sqrt{\gamma}(V^i+\beta^i)\right]
-+S^iD_i\alpha-\alpha \sqrt{\gamma}S_{ij}K^{ij}=0,  \nonumber \\
-\partial_tS_i&+\partial_j \left[S_iV^j+\alpha\sqrt{\gamma}\delta^j_iP\right]+S_0D_i\alpha-S_j\partial_i\beta^j+\frac{1}{2}\alpha \sqrt{\gamma}S_{jk}\partial_i\gamma^{jk}=0, \nonumber 
-\end{align}$$ 
+<a id="eq-continuity"></a>
 
-<a id="eq:continuity"></a>
+$$ \begin{align}
+\partial_t \rho_{\*}&+\partial_i\left[\rho_{\*}V^i\right]=0, \quad (3) \\
+\partial_t S_0&+\partial_i\left[S_0V^i+P\sqrt{\gamma}(V^i+\beta^i)\right] +S^iD_i\alpha-\alpha \sqrt{\gamma}S_{ij}K^{ij}=0,  \\
+\partial_tS_i&+\partial_j \left[S_iV^j+\alpha\sqrt{\gamma}\delta^j_iP\right]+S_0D_i\alpha-S_j\partial_i\beta^j+\frac{1}{2}\alpha \sqrt{\gamma}S_{jk}\partial_i\gamma^{jk}=0, 
+\end{align} $$ 
 
 where we have introduced $V^i$ as 
 
@@ -131,12 +127,12 @@ $$\begin{equation}
 \end{equation}$$ 
 
 Note that $V^i=u^i/u^0$. [^5] We solve the above
-equations for the dynamical variables $\rho_*$, $S_0$ and $S_i$. The
+equations for the dynamical variables $\rho_{\*}$, $S_0$ and $S_i$. The
 so-called primitive variables are $\rho$, $V^i$ and $\varepsilon$. The
 fluxes are given by 
 
 $$\begin{align}
-f_{\rho_*}^i&=\rho_*V^i, \\
+f_{\rho_{\*}}^i&=\rho_{\*}V^i, \\
 f_{S_0}^i&=S_0V^i+\sqrt{\gamma}P(V^i+\beta^i), \\
 f_{S_j}^i&=S_jV^i+\alpha\sqrt{\gamma}\delta^i_jP. 
 \end{align} $$ 
@@ -170,6 +166,8 @@ with fixed specific entropy $s$.
 The equations between the primitive variables and the conserved
 variables are given by 
 
+<a id="eq-ptod4"></a>
+
 $$\begin{align}
 P&=P(\rho,\varepsilon), \nonumber \\
 \rho_*&=\sqrt{\gamma}\Gamma\frac{\rho}{1+\varepsilon}, \nonumber \\
@@ -179,56 +177,54 @@ S_i&=\sqrt{\gamma}\left(E+P\right)U_i
 % \label{eq:ptod4}
 \end{align}$$ 
 
-<a id="eq:ptod4"></a>
-
 We need to invert these equations to obtain the
 primitive variables from the dynamical variables.
 
-From Eqs. [(1)](#eq:Gam) and [(3)](#eq:pmu), we obtain 
+From Eqs. [(1)](#eq-Gam) and [(3)](#eq-pmu), we obtain 
+
+<a id="eq-Gam2p2"></a> 
 
 $$\begin{equation}
 \Gamma^2p^2=(E+P)^2(\Gamma^2-1), \quad (5)
 % \label{eq:Gam2p2}
 \end{equation}$$
 
-<a id="eq:Gam2p2"></a> 
-
 where $p^2=p^\mu p_\mu$. From
-Eq. [(2)](#eq:EGam),
+Eq. [(2)](#eq-EGam),
 we find 
+
+<a id="eq-Gam2"></a>
 
 $$\begin{equation}
 \Gamma^2=\frac{E+P}{\rho+P}. \quad (6)
 % \label{eq:Gam2}
 \end{equation}$$ 
 
-<a id="eq:Gam2"></a>
-
 Substituting
-Eq. [(6)](#eq:Gam2),
-into Eq. [(5)](#eq:Gam2p2), we obtain 
+Eq. [(6)](#eq-Gam2),
+into Eq. [(5)](#eq-Gam2p2), we obtain 
+
+<a id="eq-Prho"></a>
 
 $$ \begin{equation}
 p^2-E^2-(P-\rho)E+\rho P=0.
 \quad (7) 
 \end{equation}$$
 
-<a id="eq:Prho"></a>
-
 
 ## Barotropic EoM 
 
 Let us assume $P=P(\rho)$. In this case, we need not solve the
 continuity equation
-[(3)](#eq:continuity) unless we are interested in the value of the
+[(3)](#eq-continuity) unless we are interested in the value of the
 internal energy. Since the values of $E$ and $p_i$ can be calculated
 from the dynamical variables $S_0$ and $S_i$,
-Eq. [(7)](#eq:Prho)
+Eq. [(7)](#eq-Prho)
 can be regarded as an equation to get the value of $\rho$ with a given
 equation of state $P=P(\rho)$. Once the value of $\rho$ is calculated,
 the value of $\Gamma$ is given by
-Eq. [(6)](#eq:Gam2).
-From Eq. [(4)](#eq:ptod4), the value of $V^i$ is given by 
+Eq. [(6)](#eq-Gam2).
+From Eq. [(4)](#eq-ptod4), the value of $V^i$ is given by 
 
 $$\begin{equation*}
 V^i=\alpha U^i-\beta^i=\alpha\frac{\gamma^{ij}S_j}{S_0+\sqrt{\gamma}P}-\beta^i. 
@@ -236,12 +232,12 @@ V^i=\alpha U^i-\beta^i=\alpha\frac{\gamma^{ij}S_j}{S_0+\sqrt{\gamma}P}-\beta^i.
 
 The value of $\varepsilon$ is given by
 
+<a id="eq-varep" ></a>
+
 $$ \begin{equation}
 \varepsilon=\frac{\rho-\rho_0}{\rho_0}=\frac{\sqrt{\gamma}\Gamma\rho-\rho_{\*}}{\rho_{\*}}. \quad (8)
 % \label{eq:varep}
 \end{equation} $$
-
-<a id="eq:varep" ></a>
 
 For the case $P=w\rho$, we obtain 
 
@@ -249,7 +245,7 @@ $$ \begin{equation*}
 \rho=\frac{1}{2w}\left[-(1-w)E+\sqrt{E^2(1-w)^2+4w(E^2-p^2)}\right]. 
 \end{equation*} $$ 
 
-From Eq. [(6)](#eq:Gam2), the value of $\Gamma$ is given by
+From Eq. [(6)](#eq-Gam2), the value of $\Gamma$ is given by
 
 $$\begin{equation*}
 \Gamma^2=\frac{E+w\rho}{(1+w)\rho}. 
@@ -272,19 +268,19 @@ $$\begin{equation}
 
 or, equivalently, 
 
+<a id="eq-vareps"></a>
+
 $$\begin{equation}
-\varepsilon=\varepsilon_\rho:=C'\rho^{w/(1+w)}-1, 
+\varepsilon=\varepsilon_\rho\:=C'\rho^{w/(1+w)}-1, 
 % \label{eq:vareps}
 \quad(9)
 \end{equation}$$ 
 
-<a id="eq:vareps"></a>
-
 where $C$ and $C'$ are integration constants fixed by
 the initial condition. If we solve
-Eq. [(3)](#eq:continuity), the value of $\varepsilon$ calculated by
-Eq. [(8)](#eq:varep) should be consistent with
-Eq. [(9)](#eq:vareps).
+Eq. [(3)](#eq-continuity), the value of $\varepsilon$ calculated by
+Eq. [(8)](#eq-varep) should be consistent with
+Eq. [(9)](#eq-vareps).
 
 # Flux calculation scheme
 
