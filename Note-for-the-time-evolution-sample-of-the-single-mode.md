@@ -9,10 +9,10 @@ $$
 \Phi(t,\vec x)=\mathcal A f(t)g(\vec x)=\mathcal A f(t) \sum_{i=1}^3 \cos(k x_i), \quad (1)
 $$
 
-<a id="eq:Phisol"></a>
+<a id="eq-Phisol"></a>
 
 where each component $x_i$ denotes the spatial coordinates $x$, $y$ and $z$, 
-and $f(t)$ gives the growing mode solution of the master equation [(B23)](#eq:forPhi). 
+and $f(t)$ gives the growing mode solution of the master equation [(B23)](#eq-forPhi). 
 In the following calculation, we set $w=1/3$, $k=\pi/L$, $H_{\rm i}=2/L$ and $\mathcal A=0.01$, 
 where $H_{\rm i}$ and $L$ are the initial Hubble parameter and the size of the numerical box. 
 The initial scale factor is set to be 1. 
@@ -20,13 +20,13 @@ The calculation is performed in the domain $-L\leq x\leq L$, $0\leq y\leq L$ and
 The coordinate length $L$ is covered by 36 grid points with grids on both ends.  
 The gauge is fixed by $\alpha=\beta^i=0$ for convenience in comparison with linear perturbation. 
 We note that the initial configurations of the fluid dynamical variables are 
-set so that the constraint equations [(A5)](#eq:hamcon) and [(A6)](#eq:momcon) are satisfied. 
+set so that the constraint equations [(A5)](#eq-hamcon) and [(A6)](#eq-momcon) are satisfied. 
 That is, we need not solve the constraint equations but calculate 
 the value of $S_0=\sqrt{\gamma}E$ and $S_i=\sqrt{\gamma}p_i$ from the geometrical variables through 
-constraint equations [(A5)](#eq:hamcon) and [(A6)](#eq:momcon). 
+constraint equations [(A5)](#eq-hamcon) and [(A6)](#eq-momcon). 
 
 Let us compare our result with that given by the linearized equations. 
-In [Figure 1](#fig:kap), we show the value of $\kappa$ defined by 
+In [Figure 1](#fig-kap), we show the value of $\kappa$ defined by 
 
 $$
 \kappa=-\frac{K+3H}{3H}. 
@@ -35,12 +35,11 @@ $$
 The deviation between the numerical solution and the linearized solution can be 
 regarded as the effect of the non-linearity. 
 
-<a id="fig:kap"></a>
+<a id="fig-kap"></a>
 
-<figure>
 <img width="520" height="327" alt="image" src="https://github.com/user-attachments/assets/3dc7cbfd-41f9-4c5a-9e13-754529f42abf" />
-  <figcaption>Figure 1: The value of $\kappa$ on $x$ axis is depicted as a function of $x$ for each time.</figcaption>
-</figure>
+
+Figure 1: The value of $\kappa$ on $x$ axis is depicted as a function of $x$ for each time.
 
 To obtain the results, 
 first one has to set the parameter in `par_ini.d` 
@@ -59,10 +58,10 @@ one can obtain the same plot as Figure 1, where $H(t)=1/(2t)$.
 ## Appendix
 
 ### A. Cosmological conformal 3+1 decomposition
-<a id="sec:ccdec"></a>
+<a id="sec-ccdec"></a>
 
-We refer to [@Harada:2015yda] for this section.
-Following Ref.[@Shibata:1999zs], we decompose the spatial metric and the extrinsic curvature $K_{ij}$ as follows:
+We refer to [1](#ref-Harada-2015yda) for this section.
+Following Ref. [2](#ref-Shibata-1999zs), we decompose the spatial metric and the extrinsic curvature $K_{ij}$ as follows:
 
 $$
 \begin{align}
@@ -71,7 +70,7 @@ $$
 \end{align}
 $$
 
-<a id="eq:decK"></a>
+<a id="eq-decK"></a>
 
 where $a(t)$ is the scale factor of the background homogeneous and isotropic universe, $K$ is the trace of the extrinsic curvature, and we choose $\tilde\gamma_{ij}$ such that ${\rm det}(\tilde \gamma_{ij})$ is time independent and equal to ${\rm det}(f_{ij})$ with $f_{ij}$ being flat metric components. 
 Hereafter, we raise and lower the indices of an object with tilde by using $\tilde \gamma_{ij}$ and its inverse $\tilde \gamma^{ij}$. 
@@ -87,7 +86,7 @@ $$
 \end{align}
 $$
 
-<a id="eq:psievo"></a><a id="eq:gammaevo"></a>
+<a id="eq-psievo"></a><a id="eq-gammaevo"></a>
 
 The Hamiltonian and momentum constraints are given by 
 
@@ -98,7 +97,7 @@ $$
 \end{align}
 $$
 
-<a id="eq:hamcon"></a><a id="eq:momcon"></a>
+<a id="eq-hamcon"></a><a id="eq-momcon"></a>
 
 where $\tilde R_{ij}$ is the Ricci curvature tensor with respect to the metric $\tilde \gamma_{ij}$. 
 The evolution equations are written as 
@@ -111,7 +110,7 @@ $$
 \end{align}
 $$
 
-<a id="eq:Aevo"></a><a id="eq:Kevo"></a>
+<a id="eq-Aevo"></a><a id="eq-Kevo"></a>
 
 where $R_{ij}$ is the Ricci curvature tensor with respect to the metric $\gamma_{ij}$, TL denotes the trace-less part of the object, and $\mathcal L_\beta$ is the Lie derivative along $\beta^i$. 
 
@@ -136,10 +135,10 @@ $$
 \end{align}
 $$
 
-<a id="eq:Hyd_ene"></a><a id="eq:Hyd_mom"></a>
+<a id="eq-Hyd_ene"></a><a id="eq-Hyd_mom"></a>
 
 ### B. Linear perturbation equations
-<a id="sec:linear"></a>
+<a id="sec-linear"></a>
 
 For simplicity, we focus on the case  $P=w\rho$ hereafter. 
 In this section, we consider the linear perturbation on 
@@ -207,7 +206,7 @@ V&:=\frac{v}{a}+\frac{1}{2}a\partial_t h, \quad \text{(B20)} \\
 \end{align}
 $$
 
-<a id="eq:Psixi"></a><a id="eq:Phichi"></a><a id="eq:Deldel"></a><a id="eq:Vv"></a><a id="eq:Kap"></a><a id="eq:XiA"></a>
+<a id="eq-Psixi"></a><a id="eq-Phichi"></a><a id="eq-Deldel"></a><a id="eq-Vv"></a><a id="eq-Kap"></a><a id="eq-XiA"></a>
 
 EoM can be reduced to the following equations:
 
@@ -222,12 +221,12 @@ V&=-\frac{2}{(1+w)a^2(3H^2-\Lambda)}\partial_t(a\Phi), \quad \text{(B27)} \\
 \end{align}
 $$
 
-<a id="eq:forPhi"></a><a id="eq:Psi"></a><a id="eq:Delta"></a><a id="eq:K"></a><a id="eq:V"></a>
+<a id="eq-forPhi"></a><a id="eq-Psi"></a><a id="eq-Delta"></a><a id="eq-K"></a><a id="eq-V"></a>
 
 Therefore, a linear solution is described by a solution of Eq. (B23). 
 
 ### C. Solution of the perturbation equations with the synchronous gauge
-<a id="sec:sols_synchronous"></a>
+<a id="sec-sols_synchronous"></a>
 
 In the synchronous gauge given by $\alpha=\beta^i=0$, for the single mode perturbation in the radiation-dominated universe, the master equation (B23) can be rewritten as 
 
@@ -267,7 +266,7 @@ $$
 
 
 ### D. Other useful gauge invariant variables
-<a id="sec:other_gauge_var"></a>
+<a id="sec-other_gauge_var"></a>
 
 Another useful set of gauge invariant variables is given by replacing $\mathcal K$ and $\Xi$ by 
 $\widetilde{\mathcal K}$ and $\widetilde\Xi$ defined as 
@@ -310,6 +309,6 @@ It can be shown that $\partial_t\widetilde \Psi=0$ for $w=0$.
 
 ### References
 
-<a id="ref-Harada:2015yda"></a>[1] Harada, T., Yoo, C. M., & Nakao, K. (2015). ...
+<a id="ref-Harada-2015yda"></a>[1] Harada, T., Yoo, C. M., & Nakao, K. (2015). ...
 
-<a id="ref-Shibata:1999zs"></a>[2] Shibata, M., & Nakamura, T. (1999). ...
+<a id="ref-Shibata-1999zs"></a>[2] Shibata, M., & Nakamura, T. (1999). ...
