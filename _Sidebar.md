@@ -8,5 +8,6 @@
   - [Evolution of a single mode perturbation](Evolution-of-a-single-mode-perturbation)
   - [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation)
   - [Spherically symmetric isocurvature](Spherically-symmetric-isocurvature)
+- [Method Details](Method_Details)
 - [API documentation](COSMOS-API-DOCUMENTATION)
 - [Support, contributions, contact](Support,-contributions,-contact)
