@@ -1,3 +1,4 @@
+
 We solve the hydro-dynamic equations by a central scheme briefly explained in [Time evolution (fluid)](Time-evolution-(fluid)).
 As a first check, let us compare our non-linear calculation with a linear perturbation solution. 
 The linear perturbation equations and useful gauge invariant variables are summarized in Appendix. 
