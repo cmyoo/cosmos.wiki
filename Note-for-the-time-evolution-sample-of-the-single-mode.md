@@ -1,5 +1,3 @@
-# Note for the time evolution sample for the single mode perturbation
-
 We solve the hydro-dynamic equations by a central scheme briefly explained in ...
 As a first check, let us compare our non-linear calculation with a linear perturbation solution. 
 The linear perturbation equations and useful gauge invariant variables are summarized in Appendix. 
