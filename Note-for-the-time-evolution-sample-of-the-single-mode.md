@@ -309,6 +309,9 @@ It can be shown that $\partial_t\widetilde \Psi=0$ for $w=0$.
 
 ### References
 
-<a id="ref-Harada-2015yda"></a>[1] Harada, T., Yoo, C. M., & Nakao, K. (2015). ...
+<a id="ref-Harada-2015yda"></a>[1]: 
+T. Harada, C.-M. Yoo, T. Nakama, and Y. Koga, Phys. Rev. **D91**, 084057 (2015), Cosmological long-wavelength solutions and primodial black hole formation.
 
-<a id="ref-Shibata-1999zs"></a>[2] Shibata, M., & Nakamura, T. (1999). ...
+<a id="ref-Shibata-1999zs"></a>[2]: 
+M. Shibata and M. Sasaki, Phys. Rev. **D60**, 084002 (1999), Black hole formation in the Friedmann universe: Formulation and computation in numerical relativity.
+
