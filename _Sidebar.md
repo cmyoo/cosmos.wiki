@@ -9,5 +9,6 @@
   - [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation)
   - [Spherically symmetric isocurvature](Spherically-symmetric-isocurvature)
 - [Method Details](Method-Details)
+  - [Time evolution (fluid)](Time-evolution-(fluid))
 - [API documentation](COSMOS-API-DOCUMENTATION)
 - [Support, contributions, contact](Support,-contributions,-contact)
