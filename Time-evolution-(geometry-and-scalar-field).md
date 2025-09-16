@@ -24,15 +24,11 @@ We do not explain all the details and the definitions of variables, but the basi
 
   $$\left(\partial_t-\beta^k\partial_k\right){\rm tr}K= \alpha\left(\tilde A_{ij}\tilde A^{ij}+\frac{2}{3}{\rm tr}K^2\right)-\triangle\alpha$$
 
-$$
-\left(\partial_t-\beta^k\partial_k\right)\tilde A_{ij}= {\rm functions ~of}~[\psi,\tilde \gamma, {\rm tr}K, \tilde A, \tilde \Gamma,\alpha,\beta,\partial\psi,\triangle\psi,\cdots]
-$$
+  $\left(\partial_t-\beta^k\partial_k\right)\tilde A_{ij}=$ functions of $[\psi,\tilde \gamma, {\rm tr}K, \tilde A, \tilde \Gamma,\alpha,\beta,\partial\psi,\triangle\psi,\cdots]$
 
 - Auxiliary variables for numerical stability $\tilde \Gamma:=- \mathcal D_j \tilde \gamma^{ij}$
 
-$$
-\left(\partial_t-\beta^k\partial_k\right)\tilde \Gamma^i = {\rm functions~of}~[\psi,\tilde \gamma, {\rm tr}K, \tilde A, \tilde \Gamma,\alpha,\beta,\partial\psi,\triangle\psi,\cdots]
-$$
+  $\left(\partial_t-\beta^k\partial_k\right)\tilde \Gamma^i =$ functions of $[\psi,\tilde \gamma, {\rm tr}K, \tilde A, \tilde \Gamma,\alpha,\beta,\partial\psi,\triangle\psi,\cdots]$
 
 - Equations for gauge fixing, e.g., 
 
@@ -46,6 +42,16 @@ $$
 
   $$\left(\partial_t-\beta^k\partial_k\right)B^i= \partial_t\tilde \Gamma^i-3H_bB^i$$
 
+- Totally 24 variables for geometry
+
+### Scalar field [\[4\]](#ref-4)
+
+  $(\partial_t-\beta^i\partial_i)\phi=-\alpha \Pi$
+
+  $(\partial_t-\beta^i\partial_i)\Pi=-\alpha \triangle \phi -\gamma^{\mu\nu}\partial_\mu\alpha \partial_\nu\phi+\alpha K \Pi+\alpha V'(\phi)$
+
+--------References
+
 <a id="ref-1"></a>[1]:
 M. Shibata and T. Nakamura, Phys. Rev. D 52, 5428 (1995), Evolution of three-dimensional
 gravitational waves: Harmonic slicing case.
@@ -56,4 +62,8 @@ On the numerical integration of Einstein’s field equations.
 
 <a id="ref-3"></a>[3]: 
 E. Gourgoulhon, (Springer, Berlin New York, 2012).
+
+<a id="ref-4"></a>[4]: 
+C.-M. Yoo, T. Ikeda, and H. Okawa, Class. Quant. Grav. 36, 075004 (2019), arXiv:1811.00762,
+Gravitational Collapse of a Massless Scalar Field in a Periodic Box.
 
