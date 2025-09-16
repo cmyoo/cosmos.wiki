@@ -12,6 +12,41 @@ We employ the standard scheme called the BSSN formalism [\[1,2\]](#ref-1) for so
 ### Geometry
 
 We basically follow the evolution equations shown in Ref. [\[3\]](#ref-3). 
+We do not explain all the details and the definitions of variables, but the basic equations are briefly summarized as follows:
+
+- Spatial metric
+
+$$
+\left(\partial_t-\beta^i\partial_i\right)\psi=\frac{1}{6}\psi\left(\partial_i\beta^i-\alpha K\right)
+$$
+
+$$
+\left(\partial_t-\beta^k\partial_k\right)\tilde \gamma_{ij}=-2\alpha\tilde A_{ij}+\tilde \gamma_{ik}\partial_j\beta^k+\tilde\gamma_{jk}\partial_i\beta^k-\frac{2}{3}\partial_k\beta^k\tilde \gamma_{ij}
+$$
+
+- Extrinsic curvature
+
+$$
+\left(\partial_t-\beta^k\partial_k\right){\rm tr}K= \alpha\left(\tilde A_{ij}\tilde A^{ij}+\frac{2}{3}{\rm tr}K^2\right)-\triangle\alpha 
+$$
+
+$$
+\left(\partial_t-\beta^k\partial_k\right)\tilde A_{ij}= {\rm functions~of}~[\psi,\tilde \gamma, {\rm tr}K, \tilde A, \tilde \Gamma,\alpha,\beta,\partial\psi,\triangle\psi,\cdots]
+$$
+
+- Auxiliary variables for numerical stability $\tilde \Gamma:=- \mathcal D_j \tilde \gamma^{ij}$
+
+$$
+\left(\partial_t-\beta^k\partial_k\right)\tilde \Gamma^i = {\rm functions~of}~[\psi,\tilde \gamma, {\rm tr}K, \tilde A, \tilde \Gamma,\alpha,\beta,\partial\psi,\triangle\psi,\cdots]
+$$
+
+- Equations for gauge fixing, e.g., 
+
+  - modified version of the ``1+log slice" specialized for cosmological settings with the background Hubble $H_b$
+
+$$
+\left(\partial_t-\beta^i\partial_i\right)\alpha=-2\alpha({\rm tr}K+3H_b)
+$$
 
 <a id="ref-1"></a>[1]:
 M. Shibata and T. Nakamura, Phys. Rev. D 52, 5428 (1995), Evolution of three-dimensional
