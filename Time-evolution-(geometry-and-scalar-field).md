@@ -1,4 +1,7 @@
-### Time evolution 
+
+We employ the standard scheme called the BSSN formalism [\[1,2\]](#ref-1) for solving the Einstein equations with scalar field equations. Some details are shown below. 
+
+### Time evolution scheme 
 
 4th-order Runge-Kutta method 
 
@@ -8,8 +11,9 @@
 
 ### Geometry
 
-We basically follow the evolution equations shown in Ref. [1](#ref-1)
+We basically follow the evolution equations shown in Ref. [\[3\]](#ref-3). 
 
 
-<a id="ref-1"></a>[1]: 
+<a id="ref-3"></a>[3]: 
 E. Gourgoulhon, (Springer, Berlin New York, 2012).
+
