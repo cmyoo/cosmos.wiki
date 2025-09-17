@@ -1,12 +1,13 @@
 ### Scale-up non-Cartesian coordinates
 
-In this sample code, we employ the non-Cartesian coordinate system $(x,y,z)$ firstly implemented in Ref. [1]. The non-Cartesian coordinates $x^i$ are related to the Cartesian coordinates $X^i$ as follows:
+In this code, we employ the non-Cartesian coordinate system $(x,y,z)$, firstly implemented in Ref. [1] (see also [Sample-Flat-Test](Sample-Flat-Test)). 
+The non-Cartesian coordinates $x^i$ are related to the Cartesian coordinates $X^i$ as follows:
 
 $$
 X^i=x^i-\frac{\eta}{1+\eta}\frac{L}{\pi}\sin\left(\frac{\pi}{L}x^i\right).
 $$
 
-This functional form is compatible with the boundary conditions adopted in this sample code (see Fig. 1 and Ref. [2]) and satisfies $x^i=0$ at $X^i=0$ and $x^i=L$ at $X^i=L$.
+This functional form is compatible with the boundary conditions adopted in sample codes (see Fig. 1 and Ref. [2]) and satisfies $x^i=0$ at $X^i=0$ and $x^i=L$ at $X^i=L$.
 
 At the origin, the infinitesimal interval in the Cartesian coordinate $\Delta X$ is covered by the non-Cartesian coordinate interval $\Delta x=(1+\eta)\Delta X$.
 Therefore the central part is enlarged in this non-Cartesian coordinate system.
