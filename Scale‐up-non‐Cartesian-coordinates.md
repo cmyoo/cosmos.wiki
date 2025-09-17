@@ -16,4 +16,3 @@ The value of $\eta$ is set to $10$ for the sample code [Adiabatic spherical](Adi
 ### References
 
 1. C.-M. Yoo, T. Ikeda, and H. Okawa, "Gravitational Collapse of a Massless Scalar Field in a Periodic Box," Class. Quant. Grav. **36**, 075004 (2019), [arXiv:1811.00762 [gr-qc]](https://arxiv.org/abs/1811.00762).
-2. C.-M. Yoo, "Primordial black hole formation from a nonspherical density profile with a misaligned deformation tensor," Phys. Rev. D **110**, 043526 (2024), [arXiv:2403.11147 [gr-qc]](https://arxiv.org/abs/2403.11147).
