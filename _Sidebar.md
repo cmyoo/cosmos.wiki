@@ -11,5 +11,8 @@
 - [Method Details](Method-Details)
   - [Time evolution (geometry and scalar field)](Time-evolution-(geometry-and-scalar-field))
   - [Time evolution (fluid)](Time-evolution-(fluid))
+  - [Scale-up non-Cartesian coordinates](Scale-up-non-Cartesian-coordinates)
+  - [Fixed mesh refinement](Fixed-mesh-refinement)
+  - [Apparent horizon finder](Apparent-horizon-finder)
 - [API documentation](COSMOS-API-DOCUMENTATION)
 - [Support, contributions, contact](Support,-contributions,-contact)
