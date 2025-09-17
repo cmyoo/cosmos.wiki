@@ -6,5 +6,5 @@
 
 ### [Fixed mesh refinement](Fixed-mesh-refinement)
 
-### [Apparent horizon finder](Apparent-horizon-finder)
+### [Apparent horizon finder and excision](Apparent-horizon-finder-and-excision)
 
