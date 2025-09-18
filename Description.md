@@ -52,7 +52,7 @@ Two additional layers will be introduced with the default setting. The parameter
 
 ### Apparent horizon finder and excision
 
-
+See [Apparent horizon finder and excision](Apparent-horizon-finder-and-excision) for details. In the default setting, 
 
 ### Output files expected to be generated
 * `out_AHfig.dat`: Shape of the apparent horizon
