@@ -14,8 +14,8 @@
 | bool | hform |  horizon formation flag |
 | bool | exc |  excision flag |
 | bool | mrf |  mesh refinement flag |
-| short int |*rotsign |  sign for y=0 boundary rotation |
-| short int |*refsign |  sign for reflection boundary |
+| short int |\*rotsign |  sign for y=0 boundary rotation |
+| short int |\*refsign |  sign for reflection boundary |
 | int |tab |  tab for refinement boundary |
 | int |jmax,jmin | maximum/minimum number of grid points for $x$ |
 | int |kmax,kmin | maximum/minimum number of grid points for $y$ |
@@ -74,7 +74,7 @@
 
 |type|name|description|
 |:-|:-|:-|
-| double |kap_MUSCL,b_minmod | parameters for MUSCL interpolation |
+| double |kap\_MUSCL,b\_minmod | parameters for MUSCL interpolation |
 | double |fluidw |  parameter for fluid EOS |
 
 ### scalar field parameters
@@ -118,11 +118,11 @@
 
 |type|name|description|
 |:-|:-|:-|
-| double |****bv |  variables (GAUGE,BSSN,fluid,[scalar]) |
-| double |****dbv |  variables (GAUGE,BSSN,fluid,[scalar]) |
-| double |****bv0 |  variables (previous step) |
-| double |****bv1 |  variables (two steps before) |
-| double |****bvr |  variables (sum for Rungekutta) |
+| double |\*\*\*\*bv | variables (GAUGE,BSSN,fluid,[scalar]) |
+| double |\*\*\*\*dbv | fluxes (GAUGE,BSSN,fluid,[scalar]) |
+| double |\*\*\*\*bv0 | variables (previous step) |
+| double |\*\*\*\*bv1 | variables (two steps before) |
+| double |\*\*\*\*bvr | variables (sum for Rungekutta) |
 
 
  - Gauge
@@ -166,10 +166,10 @@
 
 |type|name|description|
 |:-|:-|:-|
-| double |****flux_x |  deposit for x-flux at i-1/2 |
-| double |****flux_y |  deposit for y-flux at i-1/2 |
-| double |****flux_z |  deposit for z-flux at i-1/2 |
-| double |****primv |  primitive variables of fluid |
+| double |\*\*\*\*flux\_x |  deposit for x-flux at i-1/2 |
+| double |\*\*\*\*flux\_y |  deposit for y-flux at i-1/2 |
+| double |\*\*\*\*flux\_z |  deposit for z-flux at i-1/2 |
+| double |\*\*\*\*primv |  primitive variables of fluid |
 
 - primitive variables of fluid
 
@@ -181,29 +181,29 @@
 
 |type|name|description|
 |:-|:-|:-|
-| double |***psi |  for psi in initial data setting |
+| double |\*\*\*psi |  for psi in initial data setting |
 
 
 ### geometrical variables for inhomogeneous coordinate
 
 |type|name|description|
 |:-|:-|:-|
-| double |*flat_df2x |  flat metric variables |
-| double |*flat_df2y |  flat metric variables |
-| double |*flat_df2z |  flat metric variables |
-| double |*flat_Gamx |  bar Gamma_ux_xx |
-| double |*flat_Gamy |  bar Gamma_uy_yy |
-| double |*flat_Gamz |  bar Gamma_uz_zz |
-| double |*flat_dGamx |  bar delG_x_ux_xx |
-| double |*flat_dGamy |  bar delG_y_uy_yy |
-| double |*flat_dGamz |  bar delG_z_uz_zz |
+| double |\*flat\_df2x |  flat metric variables |
+| double |\*flat\_df2y |  flat metric variables |
+| double |\*flat\_df2z |  flat metric variables |
+| double |\*flat\_Gamx |  bar Gamma\_ux\_xx |
+| double |\*flat\_Gamy |  bar Gamma\_uy\_yy |
+| double |\*flat\_Gamz |  bar Gamma\_uz\_zz |
+| double |\*flat\_dGamx |  bar delG\_x\_ux\_xx |
+| double |\*flat\_dGamy |  bar delG\_y\_uy\_yy |
+| double |\*flat\_dGamz |  bar delG\_z\_uz\_zz |
 
 ### constraints and output
 
 |type|name|description|
 |:-|:-|:-|
-| double |****con |  constraints, etc... |
-| double |****outv |  constraints, etc... |
+| double |\*\*\*\*con | for constraints |
+| double |\*\*\*\*outv | for outputs |
 
 - constraints
 
@@ -230,130 +230,148 @@
 
 `Fmv0(int tabs,int jupper,int jlower,int kupper,int klower,int lupper,int llower, double xupper,double xlower,double yupper,double ylower,double zupper,double zlower,double am,bool fld, bool scl, bool cuev)`
 
+|input|setting variable in the class|description|
+|:-|:-|:-|
+| tabs | tab | tab for refinement boundary |
+| jupper | jui | maximum grid number to evolve for $x$ |
+| jlower | jli | minimum grid number to evolve for $x$ |
+| kupper | jui | maximum grid number to evolve for $y$ |
+| klower | jli | minimum grid number to evolve for $y$ |
+| lupper | jui | maximum grid number to evolve for $z$ |
+| llower | jli | minimum grid number to evolve for $z$ |
+| xupper | xu | maximum of coordinate length for $x$|
+| xlower | xl | minimum of coordinate length for $x$|
+| yupper | yu | maximum of coordinate length for $y$|
+| ylower | yl | minimum of coordinate length for $y$|
+| zupper | zu | maximum of coordinate length for $z$|
+| zlower | zl | minimum of coordinate length for $z$|
+| am | amp | amplitude of inhomogeneous grid |
+| fld | fluidevo | on/off switch for fluid evolution |
+| scl | scalarevo | on/off switch for scalar evolution |
+| cuev | curveval |  on/off switch for curvature evaluation |
+
 `~Fmv0()`
 
 
 ### GET functions
 
-- These functions simply return the value of protected variables in the class.
+- These functions simply return the value of corresponding protected variables in the class.
 
-|type|name|
-|:-|:-|
-| bool | get_fluidevo()  |
-| bool | get_scalarevo()  |
-| bool | get_hform()  |
-| bool | get_exc()  |
-| bool | get_mrf()  |
-| int |get_jmax()  |
-| int |get_jmin()  |
-| int |get_kmax()  |
-| int |get_kmin()  |
-| int |get_lmax()  |
-| int |get_lmin()  |
-| int |get_jui()  |
-| int |get_jli()  |
-| int |get_kui()  |
-| int |get_kli()  |
-| int |get_lui()  |
-| int |get_lli()  |
-| int |get_nx()  |
-| int |get_ny()  |
-| int |get_nz()  |
-| int |get_jhm()  |
-| int |get_khm()  |
-| int |get_lhm()  |
-| int |get_jmm()  |
-| int |get_kmm()  |
-| int |get_lmm()  |
-| int |get_jkm()  |
-| int |get_kkm()  |
-| int |get_lkm()  |
-| int |get_jwm()  |
-| int |get_kwm()  |
-| int |get_lwm()  |
-| int |get_exg()  |
-| int |get_layn()  |
-| int |get_jjmin()  |
-| int |get_kkmin()  |
-| int |get_llmin()  |
-| double |get_t()  |
-| double |get_dt()  |
-| double |get_dt0()  |
-| double |get_dtp()  |
-| double |get_dtpp()  |
-| double |get_tmax()  |
-| double |get_cfl()  |
-| double |get_dx()  |
-| double |get_dy()  |
-| double |get_dz()  |
-| double |get_dvol()  |
-| double |get_dxi()  |
-| double |get_dyi()  |
-| double |get_dzi()  |
-| double |get_dxi2()  |
-| double |get_dyi2()  |
-| double |get_dzi2()  |
-| double |get_dxi4()  |
-| double |get_dyi4()  |
-| double |get_dzi4()  |
-| double |get_xu()  |
-| double |get_xl()  |
-| double |get_yu()  |
-| double |get_yl()  |
-| double |get_zu()  |
-| double |get_zl()  |
-| double |get_ham()  |
-| double |get_hammax()  |
-| double |get_Kremax()  |
-| double |get_Weylmax()  |
-| double |get_mom()  |
-| double |get_mommax()  |
-| double |get_etaa()  |
-| double |get_etab()  |
-| double |get_etabb()  |
-| double |get_lambda()  |
-| double |get_tini()  |
-| double |get_KOep()  |
-| double |get_Mkap()  |
-| double |get_b()  |
-| double |get_Hb()  |
-| double |get_fluidw()  |
-| double |get_scalarm()  |
-| int |get_bflag(int l,int k,int j)  |
-| int |get_hflag(int l,int k,int j)  |
-| int |get_fmrflag(int l,int k,int j)  |
-| double |get_x(int j)  |
-| double |get_y(int k)  |
-| double |get_z(int l)  |
-| double |get_ext_x(int j)  |
-| double |get_ext_y(int k)  |
-| double |get_ext_z(int l)  |
-| double |get_bv(int l,int k,int j,int i)  |
-| double |get_dbv(int l,int k,int j,int i)  |
-| double |get_bv0(int l,int k,int j,int i)  |
-| double |get_bv1(int l,int k,int j,int i)  |
-| double |get_bvr(int l,int k,int j,int i)  |
-| double |get_con(int l,int k,int j,int i)  |
-| double |get_flat_df2x(int j)  |
-| double |get_flat_df2y(int k)  |
-| double |get_flat_df2z(int l)  |
-| double |get_flat_Gamx(int j)  |
-| double |get_flat_Gamy(int k)  |
-| double |get_flat_Gamz(int l)  |
-| double |get_flat_dGamx(int j)  |
-| double |get_flat_dGamy(int k)  |
-| double |get_flat_dGamz(int l)  |
-| double |get_outv(int l,int k,int j,int i)  |
-| double |get_psi(int l,int k,int j)  |
-| double |get_primv(int l,int k,int j,int i)  |
-| double |get_flux_x(int l,int k,int j,int i)  |
-| double |get_flux_y(int l,int k,int j,int i)  |
-| double |get_flux_z(int l,int k,int j,int i)  |
-| double*** get_bv(int i)  |
-| double*** get_dbv(int i)  |
-| double*** get_bv0(int i)  |
-| double*** get_bv1(int i)  |
-| double*** get_bvr(int i)  |
+|type|name|input|corresponding variable in the class|
+|:-|:-|:-|:-|
+| bool | get\_fluidevo()  |no|fluidevo|
+| bool | get\_scalarevo()  |no|scalarevo|
+| bool | get\_curveval()  |no|curveval|
+| bool | get\_hform()  |no|hform|
+| bool | get\_exc()  |no|exc|
+| bool | get\_mrf()  |no|mrf|
+| int |get\_jmax()  |no|jmax|
+| int |get\_jmin()  |no|jmin|
+| int |get\_kmax()  |no|kmax|
+| int |get\_kmin()  |no|kmin|
+| int |get\_lmax()  |no|lmax|
+| int |get\_lmin()  |no|lmin|
+| int |get\_jui()  |no|jui|
+| int |get\_jli()  |no|jli|
+| int |get\_kui()  |no|kui|
+| int |get\_kli()  |no|kli|
+| int |get\_lui()  |no|lui|
+| int |get\_lli()  |no|lli|
+| int |get\_nx()  |no|nx|
+| int |get\_ny()  |no|ny|
+| int |get\_nz()  |no|nz|
+| int |get\_jhm()  |no|jhm|
+| int |get\_khm()  |no|khm|
+| int |get\_lhm()  |no|lhm|
+| int |get\_jmm()  |no|jmm|
+| int |get\_kmm()  |no|kmm|
+| int |get\_lmm()  |no|lmm|
+| int |get\_jkm()  |no|jkm|
+| int |get\_kkm()  |no|kkm|
+| int |get\_lkm()  |no|lkm|
+| int |get\_jwm()  |no|jwm|
+| int |get\_kwm()  |no|kwm|
+| int |get\_lwm()  |no|lwm|
+| int |get\_exg()  |no|exg|
+| int |get\_layn()  |no|layn|
+| int |get\_jjmin()  |no|jjmin|
+| int |get\_kkmin()  |no|kkmin|
+| int |get\_llmin()  |no|llmin|
+| double |get\_t()  |no|t|
+| double |get\_dt()  |no|dt|
+| double |get\_dt0()  |no|dt0|
+| double |get\_dtp()  |no|dtp|
+| double |get\_dtpp()  |no|dtpp|
+| double |get\_tmax()  |no|tmax|
+| double |get\_cfl()  |no|cfl|
+| double |get\_dx()  |no|dx|
+| double |get\_dy()  |no|dy|
+| double |get\_dz()  |no|dz|
+| double |get\_dvol()  |no|dvol|
+| double |get\_dxi()  |no|dxi|
+| double |get\_dyi()  |no|dyi|
+| double |get\_dzi()  |no|dzi|
+| double |get\_dxi2()  |no|dxi2|
+| double |get\_dyi2()  |no|dyi2|
+| double |get\_dzi2()  |no|dzi2|
+| double |get\_dxi4()  |no|dxi4|
+| double |get\_dyi4()  |no|dyi4|
+| double |get\_dzi4()  |no|dzi4|
+| double |get\_xu()  |no|xu|
+| double |get\_xl()  |no|xl|
+| double |get\_yu()  |no|yu|
+| double |get\_yl()  |no|yl|
+| double |get\_zu()  |no|zu|
+| double |get\_zl()  |no|zl|
+| double |get\_ham()  |no|ham|
+| double |get\_hammax()  |no|hammax|
+| double |get\_Kremax()  |no|Kremax|
+| double |get\_Weylmax()  |no|Weylmax|
+| double |get\_mom()  |no|mom|
+| double |get\_mommax()  |no|mommax|
+| double |get\_etaa()  |no|etaa|
+| double |get\_etab()  |no|etab|
+| double |get\_etabb()  |no|etabb|
+| double |get\_lambda()  |no|lambda|
+| double |get\_tini()  |no|tini|
+| double |get\_KOep()  |no|K0ep|
+| double |get\_Mkap()  |no|kap\_MUSCL|
+| double |get\_b()  |no|b\_minmod|
+| double |get\_Hb()  |no|Hb|
+| double |get\_fluidw()  |no|fluidw|
+| double |get\_scalarm()  |no|scalarm|
+| int |get\_bflag(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|bflag at $j,k,l$|
+| int |get\_hflag(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|hflag at $j,k,l$|
+| int |get\_fmrflag(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|fmrflag at $j,k,l$|
+| double |get\_x(int j)  |j:grid number for $x$|x at $j$|
+| double |get\_y(int k)  |k:grid number for $y$|y at $k$|
+| double |get\_z(int l)  |l:grid number for $z$|z at $l$|
+| double |get\_bv(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bv[i] at $j,k,l$|
+| double |get\_dbv(int l,int k,int j,int i)  |i:number of dynamical fluxes, j,k,l:grid number for $x,y,z$|dbv[i] at $j,k,l$|
+| double |get\_bv0(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bv0[i] at $j,k,l$|
+| double |get\_bv1(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bv0[i] at $j,k,l$|
+| double |get\_bvr(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bvr[i] at $j,k,l$|
+| double |get\_con(int l,int k,int j,int i)  |i:number of constraints, j,k,l:grid number for $x,y,z$|con[i] at $j,k,l$|
+| double |get\_flat\_df2x(int j)  |j:grid number for $x$|flat\_df2x at $j$|
+| double |get\_flat\_df2y(int k)  |k:grid number for $y$|flat\_df2y at $k$|
+| double |get\_flat\_df2z(int l)  |l:grid number for $z$|flat\_df2z at $l$|
+| double |get\_flat\_Gamx(int j)  |j:grid number for $x$|flat\_Gamx at $j$|
+| double |get\_flat\_Gamy(int k)  |k:grid number for $y$|flat\_Gamy at $k$|
+| double |get\_flat\_Gamz(int l)  |l:grid number for $z$|flat\_Gamz at $l$|
+| double |get\_flat\_dGamx(int j)  |j:grid number for $x$|flat\_dGamx at $j$|
+| double |get\_flat\_dGamy(int k)  |k:grid number for $y$|flat\_dGamy at $k$|
+| double |get\_flat\_dGamz(int l)  |l:grid number for $z$|flat\_dGamz at $l$|
+| double |get\_outv(int l,int k,int j,int i)  |i:number of outputs, j,k,l:grid number for $x,y,z$|outv[i] at $j,k,l$|
+| double |get\_psi(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|psi at $j,k,l$|
+| double |get\_primv(int l,int k,int j,int i)  |i:number of primitive variables, j,k,l:grid number for $x,y,z$|primv[i] at $j,k,l$|
+| double |get\_flux\_x(int l,int k,int j,int i)  |i:number of fluxes in $x$, j,k,l:grid number for $x,y,z$|flux\_x[i] at $j,k,l$|
+| double |get\_flux\_y(int l,int k,int j,int i)  |i:number of fluxes in $y$, j,k,l:grid number for $x,y,z$|flux\_y[i] at $j,k,l$|
+| double |get\_flux\_z(int l,int k,int j,int i)  |i:number of fluxes in $z$, j,k,l:grid number for $x,y,z$|flux\_z[i] at $j,k,l$|
+| double\*\*\* get\_bv(int i)  | i:number of dynamical variables| pointer to bv[i] |
+| double\*\*\* get\_dbv(int i)  | i:number of dynamical variables| pointer to dbv[i] |
+| double\*\*\* get\_bv0(int i)  | i:number of dynamical variables| pointer to bv0[i] |
+| double\*\*\* get\_bv1(int i)  | i:number of dynamical variables| pointer to bv1[i] |
+| double\*\*\* get\_bvr(int i)  | i:number of dynamical variables| pointer to bvr[i] |
 
 - The following get functions return calculated values from protected variables in the class as derivative and interpolation.
 
