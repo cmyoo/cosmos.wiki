@@ -1,5 +1,5 @@
 ## What can be calculated with the default settings of COSMOS
-With the default setting, the time evolution of the spacetime from a specific initial curvature fluctuation can be calculated. 
+With the default setting, the time evolution of the spacetime from a specific initial curvature fluctuation in a radiation-dominated universe can be calculated. 
 
 ### Calculation domain and boundary condition
 
@@ -34,8 +34,7 @@ $k^2=\sum_{i=1,2,3}k_i^2=\hat\xi_1=\sum_{i=1,2,3}\kappa_i^2=\widetilde \xi_1=100
 
 The corresponding parameters are found in the file `par_ini.d`
 
-![image](https://github.com/user-attachments/assets/d6027f5a-0cde-498e-8988-8622e28526f8)
-
+<img width="655" height="256" alt="image" src="https://github.com/user-attachments/assets/fba3c66e-4b52-4aab-8acf-5aa6af2c939b" />
 
 ### Resolution
 
