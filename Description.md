@@ -53,6 +53,7 @@ Two additional layers will be introduced with the default setting. The parameter
 ### Apparent horizon finder and excision
 
 
+
 ### Output files expected to be generated
 * `out_AHfig.dat`: Shape of the apparent horizon
 * `out_AH.dat`: Time evolution of geometrical variables of the apparent horizon
