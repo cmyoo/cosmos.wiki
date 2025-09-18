@@ -8,46 +8,56 @@
 
 |type|name|description|
 |:-|:-|:-|
-| bool | fluidevo |  on/off for fluid evolution |
-| bool | scalarevo |  on/off for scalar evolution |
-| bool | curveval |  on/off for curvature evaluation |
-| bool | hform |  horizon formation |
-| bool | exc |  excision |
+| bool | fluidevo |  on/off switch for fluid evolution |
+| bool | scalarevo |  on/off switch for scalar evolution |
+| bool | curveval |  on/off switch for curvature evaluation |
+| bool | hform |  horizon formation flag |
+| bool | exc |  excision flag |
 | bool | mrf |  mesh refinement flag |
 | short int |*rotsign |  sign for y=0 boundary rotation |
 | short int |*refsign |  sign for reflection boundary |
 | int |tab |  tab for refinement boundary |
-| int |jmax,jmin,kmax,kmin,lmax,lmin |  maximum/minimum number of grid points |
-| int |jui,jli,kui,kli,lui,lli |  range to evolve |
-| int |nx,ny,nz,nn,nc,nv |  number of grid points, variables and outputs  |
-| int |nt |  number of energy momentum tensor |
-| int |npr |  number of primitive variables of fluids |
-| int |nsc,nscp |  number for scalar field and its momentum |
-| int |jhm,khm,lhm |  grid point of max constraint violation |
-| int |jmm,kmm,lmm |  grid point of max constraint violation |
-| int |jkm,kkm,lkm |  grid point of max Kre. inv. |
-| int |jwm,kwm,lwm |  grid point of max Weyl inv. |
-| int |ipolo |  order of interpolation |
-| int |exg |  excision grid number |
-| int |layn |  layer number |
-| int |jjmin |  minimum j for constraint check |
-| int |kkmin |  minimum k for constraint check |
-| int |llmin |  minimum l for constraint check |
-| int |jjmax |  maximum j for constraint check |
-| int |kkmax |  maximum k for constraint check |
-| int |llmax |  maximum l for constraint check |
-| double |xu,xl, yu,yl, zu,zl |  maximum/minimum of coordinate length |
-| double |dx,dy,dz,dvol |  grid intervals and volume element |
-| double |dxi,dyi,dzi | inverse of grid intervals |
-| double |dxi2,dyi2,dzi2 | dx/2 for convenience |
-| double |dxi4,dyi4,dzi4 |  dx/4 for convenience |
-| double |dxi12,dyi12,dzi12,dxi24,dyi24,dzi24 |  dx/12, dx/24 for convenience |
-| double |t,dt,dt0,dtp,dtpp |  time intervals dtp:previous dtpp:one before previous |
-| double |tmax,cfl,etaa,etab,etabb |  CFL condition and gauge parameters |
-| double |KOep |  Kreiss-Oliger dissipation dissipation term |
-| double |amp |  amplitude of inhomogeneous grid |
-| double |lambda |  cosmological constant |
-| double |pi2,pi4,pi8,pi16 |  4\*pi,8\*pi,16\*pi |
+| int |jmax,jmin | maximum/minimum number of grid points for $x$ |
+| int |kmax,kmin | maximum/minimum number of grid points for $y$ |
+| int |lmax,lmin | maximum/minimum number of grid points for $z$ |
+| int |jui,jli | maximum/minimum grid number to evolve for $x$ |
+| int |kui,kli | maximum/minimum grid number to evolve for $y$ |
+| int |lui,lli | maximum/minimum grid number to evolve for $z$  |
+| int |nx,ny,nz | number of grid points for $x,y,z$ |
+| int |nn,nc,nv | number of variables, constraints and outputs  |
+| int |nt | number of energy momentum tensor |
+| int |npr | number of primitive variables of fluids |
+| int |nsc,nscp | number for scalar field and its momentum |
+| int |jhm,khm,lhm | grid point of max Hamiltonian constraint violation |
+| int |jmm,kmm,lmm | grid point of max Momentum constraint violation |
+| int |jkm,kkm,lkm | grid point of max Kretchmann invariant |
+| int |jwm,kwm,lwm | grid point of max Weyl invariant |
+| int |ipolo | order of interpolation |
+| int |exg | excision grid number |
+| int |layn | layer number |
+| int |jjmin | minimum j for constraint check |
+| int |kkmin | minimum k for constraint check |
+| int |llmin | minimum l for constraint check |
+| int |jjmax | maximum j for constraint check |
+| int |kkmax | maximum k for constraint check |
+| int |llmax | maximum l for constraint check |
+| double |xu,xl | maximum/minimum of coordinate length for $x$|
+| double |yu,yl | maximum/minimum of coordinate length for $y$|
+| double |zu,zl | maximum/minimum of coordinate length for $z$|
+| double |dx,dy,dz,dvol |  grid intervals $(x,y,z)$ and volume element |
+| double |dxi,dyi,dzi | inverse of grid intervals for $(x,y,z)$ |
+| double |dxi2,dyi2,dzi2 | dx/2 for convenience $(x,y,z)$ |
+| double |dxi4,dyi4,dzi4 | dx/4 for convenience $(x,y,z)$ |
+| double |dxi12,dyi12,dzi12 | dx/12 for convenience $(x,y,z)$ |
+| double |dxi24,dyi24,dzi24 | dx/24 for convenience $(x,y,z)$ |
+| double |t,dt,dt0,dtp,dtpp | time and its intervals dtp:previous dtpp:one before previous |
+| double |tmax | maximum time |
+| double |cfl | CFL condition |
+| double |etaa,etab,etabb | gauge parameters |
+| double |KOep | Kreiss-Oliger dissipation coefficient |
+| double |amp | amplitude of inhomogeneous grid |
+| double |lambda | cosmological constant |
+| double |pi2,pi4,pi8,pi16 | $2\pi$, $4\pi$, $8\pi$, $16\pi$ |
 
 
 ### constraints and curvature invariants
@@ -55,51 +65,51 @@
 |type|name|description|
 |:-|:-|:-|
 | double |ham,hammax,mom,mommax |  values of constraint violation |
-| double |dGam |  deviation of Gamma: constraint |
-| double |dGammax |  deviation of Gamma: constraint |
-| double |Kremax |  value of max Kre. inv. |
-| double |Weylmax |  value of max Weyl inv. |
+| double |dGam | deviation of Gamma: constraint |
+| double |dGammax | deviation of Gamma: constraint |
+| double |Kremax | value of max Kretchmann invariant |
+| double |Weylmax | value of max Weyl invariant |
 
 ### fluid parameters
 
 |type|name|description|
 |:-|:-|:-|
-| double |kap_MUSCL,b_minmod |  parameters for MUSCL interpolation |
+| double |kap_MUSCL,b_minmod | parameters for MUSCL interpolation |
 | double |fluidw |  parameter for fluid EOS |
 
 ### scalar field parameters
 
 |type|name|description|
 |:-|:-|:-|
-| double |scalarm |  scalar field mass parameter |
+| double |scalarm | mass parameter for scalar field |
 
 
 ### parameters for initial data and settings
 
 |type|name|description|
 |:-|:-|:-|
-| double |Hb |  initial Hubble |
-| double |tini |  initial time |
-| double |tk2 |  initial trK^2 |
-| double |dtk |  dtrk/dt for maximal slice |
-| double |boxL |  boxsize |
+| double |Hb | initial Hubble |
+| double |tini | initial time |
+| double |tk2 | initial trK^2 |
+| double |dtk | dtrk/dt for maximal slice |
+| double |boxL | boxsize |
 
 ### coordinates and buffers
 
 |type|name|description|
 |:-|:-|:-|
-| int |\*ju,\*jl,\*ku,\*kl,\*lu,\*ll |  from innermost grid to outermost buffer grid |
-| double |*x |  coordinate x |
-| double |*y |  coordinate y |
-| double |*z |  coordinate z |
+| int |\*ju,\*jl,\*ku,\*kl,\*lu,\*ll | from innermost grid to outermost buffer grid |
+| double |\*x | coordinate $x$ |
+| double |\*y | coordinate $y$ |
+| double |\*z | coordinate $z$ |
 
 ### boundary flags
 
 |type|name|description|
 |:-|:-|:-|
-| int |***bflag |  flag used for excsion |
-| int |***hflag |  horizon flag |
-| int |***fmrflag |  flag for the existence of higher layer |
+| int |\*\*\*bflag | flag used for excsion |
+| int |\*\*\*hflag | horizon flag |
+| int |\*\*\*fmrflag | flag for the existence of higher layer |
 
 
 ### dynamical variables
