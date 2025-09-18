@@ -340,40 +340,40 @@
 | double |get\_Hb()  |no|Hb|
 | double |get\_fluidw()  |no|fluidw|
 | double |get\_scalarm()  |no|scalarm|
-| int |get\_bflag(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|bflag at $j,k,l$|
-| int |get\_hflag(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|hflag at $j,k,l$|
-| int |get\_fmrflag(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|fmrflag at $j,k,l$|
-| double |get\_x(int j)  |j:grid number for $x$|x at $j$|
-| double |get\_y(int k)  |k:grid number for $y$|y at $k$|
-| double |get\_z(int l)  |l:grid number for $z$|z at $l$|
-| double |get\_bv(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bv[i] at $j,k,l$|
-| double |get\_dbv(int l,int k,int j,int i)  |i:number of dynamical fluxes, j,k,l:grid number for $x,y,z$|dbv[i] at $j,k,l$|
-| double |get\_bv0(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bv0[i] at $j,k,l$|
-| double |get\_bv1(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bv0[i] at $j,k,l$|
-| double |get\_bvr(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bvr[i] at $j,k,l$|
-| double |get\_con(int l,int k,int j,int i)  |i:number of constraints, j,k,l:grid number for $x,y,z$|con[i] at $j,k,l$|
-| double |get\_flat\_df2x(int j)  |j:grid number for $x$|flat\_df2x at $j$|
-| double |get\_flat\_df2y(int k)  |k:grid number for $y$|flat\_df2y at $k$|
-| double |get\_flat\_df2z(int l)  |l:grid number for $z$|flat\_df2z at $l$|
-| double |get\_flat\_Gamx(int j)  |j:grid number for $x$|flat\_Gamx at $j$|
-| double |get\_flat\_Gamy(int k)  |k:grid number for $y$|flat\_Gamy at $k$|
-| double |get\_flat\_Gamz(int l)  |l:grid number for $z$|flat\_Gamz at $l$|
-| double |get\_flat\_dGamx(int j)  |j:grid number for $x$|flat\_dGamx at $j$|
-| double |get\_flat\_dGamy(int k)  |k:grid number for $y$|flat\_dGamy at $k$|
-| double |get\_flat\_dGamz(int l)  |l:grid number for $z$|flat\_dGamz at $l$|
-| double |get\_outv(int l,int k,int j,int i)  |i:number of outputs, j,k,l:grid number for $x,y,z$|outv[i] at $j,k,l$|
-| double |get\_psi(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|psi at $j,k,l$|
-| double |get\_primv(int l,int k,int j,int i)  |i:number of primitive variables, j,k,l:grid number for $x,y,z$|primv[i] at $j,k,l$|
-| double |get\_flux\_x(int l,int k,int j,int i)  |i:number of fluxes in $x$, j,k,l:grid number for $x,y,z$|flux\_x[i] at $j,k,l$|
-| double |get\_flux\_y(int l,int k,int j,int i)  |i:number of fluxes in $y$, j,k,l:grid number for $x,y,z$|flux\_y[i] at $j,k,l$|
-| double |get\_flux\_z(int l,int k,int j,int i)  |i:number of fluxes in $z$, j,k,l:grid number for $x,y,z$|flux\_z[i] at $j,k,l$|
-| double\*\*\* get\_bv(int i)  | i:number of dynamical variables| pointer to bv[i] |
-| double\*\*\* get\_dbv(int i)  | i:number of dynamical variables| pointer to dbv[i] |
-| double\*\*\* get\_bv0(int i)  | i:number of dynamical variables| pointer to bv0[i] |
-| double\*\*\* get\_bv1(int i)  | i:number of dynamical variables| pointer to bv1[i] |
-| double\*\*\* get\_bvr(int i)  | i:number of dynamical variables| pointer to bvr[i] |
+| int |get\_bflag(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|bflag at j,k,l|
+| int |get\_hflag(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|hflag at j,k,l|
+| int |get\_fmrflag(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|fmrflag at j,k,l|
+| double |get\_x(int j)  |j:grid number for $x$|x at j|
+| double |get\_y(int k)  |k:grid number for $y$|y at k|
+| double |get\_z(int l)  |l:grid number for $z$|z at l|
+| double |get\_bv(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bv[i] at j,k,l|
+| double |get\_dbv(int l,int k,int j,int i)  |i:number of dynamical fluxes, j,k,l:grid number for $x,y,z$|dbv[i] at j,k,l|
+| double |get\_bv0(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bv0[i] at j,k,l|
+| double |get\_bv1(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bv0[i] at j,k,l|
+| double |get\_bvr(int l,int k,int j,int i)  |i:number of dynamical variables, j,k,l:grid number for $x,y,z$|bvr[i] at j,k,l|
+| double |get\_con(int l,int k,int j,int i)  |i:number of constraints, j,k,l:grid number for $x,y,z$|con[i] at j,k,l|
+| double |get\_flat\_df2x(int j)  |j:grid number for $x$|flat\_df2x at j|
+| double |get\_flat\_df2y(int k)  |k:grid number for $y$|flat\_df2y at k|
+| double |get\_flat\_df2z(int l)  |l:grid number for $z$|flat\_df2z at l|
+| double |get\_flat\_Gamx(int j)  |j:grid number for $x$|flat\_Gamx at j|
+| double |get\_flat\_Gamy(int k)  |k:grid number for $y$|flat\_Gamy at k|
+| double |get\_flat\_Gamz(int l)  |l:grid number for $z$|flat\_Gamz at l|
+| double |get\_flat\_dGamx(int j)  |j:grid number for $x$|flat\_dGamx at j|
+| double |get\_flat\_dGamy(int k)  |k:grid number for $y$|flat\_dGamy at k|
+| double |get\_flat\_dGamz(int l)  |l:grid number for $z$|flat\_dGamz at l|
+| double |get\_outv(int l,int k,int j,int i)  |i:number of outputs, j,k,l:grid number for $x,y,z$|outv[i] at j,k,l|
+| double |get\_psi(int l,int k,int j)  |j,k,l:grid number for $x,y,z$|psi at j,k,l|
+| double |get\_primv(int l,int k,int j,int i)  |i:number of primitive variables, j,k,l:grid number for $x,y,z$|primv[i] at j,k,l|
+| double |get\_flux\_x(int l,int k,int j,int i)  |i:number of fluxes in $x$, j,k,l:grid number for $x,y,z$|flux\_x[i] at j,k,l|
+| double |get\_flux\_y(int l,int k,int j,int i)  |i:number of fluxes in $y$, j,k,l:grid number for $x,y,z$|flux\_y[i] at j,k,l|
+| double |get\_flux\_z(int l,int k,int j,int i)  |i:number of fluxes in $z$, j,k,l:grid number for $x,y,z$|flux\_z[i] at j,k,l|
+| double\*\*\* | get\_bv(int i)  | i:number of dynamical variables| pointer to bv[i] |
+| double\*\*\* | get\_dbv(int i)  | i:number of dynamical variables| pointer to dbv[i] |
+| double\*\*\* | get\_bv0(int i)  | i:number of dynamical variables| pointer to bv0[i] |
+| double\*\*\* | get\_bv1(int i)  | i:number of dynamical variables| pointer to bv1[i] |
+| double\*\*\* | get\_bvr(int i)  | i:number of dynamical variables| pointer to bvr[i] |
 
-- The following get functions return calculated values from protected variables in the class as derivative and interpolation.
+- The following get functions return calculated values from protected variables in the class as derivative or interpolation.
 
 |type|name|
 |:-|:-|
