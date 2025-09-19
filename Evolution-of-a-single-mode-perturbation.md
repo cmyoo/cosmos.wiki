@@ -1,7 +1,5 @@
 Here we will only describe how to perform test calculations and how to check them.
-<!-- We will not go into the details of the setup here, so please refer to the following PDF file in the source directory.: [sample_pert.pdf](https://github.com/user-attachments/files/19769565/sample_pert.pdf). \ -->
 We describe the setup [here](Note-for-the-time-evolution-sample-of-the-single-mode). 
-<!-- (Note-for-radiation-fluid-sample). -->
 The main differences from the original source files in this sample code are described in [Differences for sample_pert](Differences-for-sample_pert)
 
 
@@ -22,7 +20,7 @@ The main differences from the original source files in this sample code are desc
   (Most of the values are expected to be at a level of machine precision. \
   But values of constraint violations, such as "ham", "hamn", "nM_z", and "M_z", may be slightly larger due to cancellation errors). 
 
-* Plot the profile of $\kappa$ (see [sample_pert.pdf](https://github.com/user-attachments/files/19769565/sample_pert.pdf) for the definition) by using the 1st ($x$ coordinate values) and 22nd (the values of the trace of the extrinsic curvature) columns in "out_xkl.dat". The gnuplot command to get Fig. 1 in [sample_pert.pdf](https://github.com/user-attachments/files/19769565/sample_pert.pdf) is the following. \
+* Plot the profile of $\kappa$ (see [Note for the sample of the single mode](Note-for-the-time-evolution-sample-of-the-single-mode) for the definition) by using the 1st ($x$ coordinate values) and 22nd (the values of the trace of the extrinsic curvature) columns in "out_xkl.dat". The gnuplot command to get Fig. 1 in [sample_pert.pdf](https://github.com/user-attachments/files/19769565/sample_pert.pdf) is the following. \
 `set style line 1 linetype 1 linewidth 3.00 `\
 `set style line 2 linetype 1 dt (5,5) linewidth 3.00 `\
 `set style line 3 linetype 2 linewidth 3.00 `\
