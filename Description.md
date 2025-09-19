@@ -8,7 +8,12 @@ the $\pi$ rotation around $Z$ axis
 
 ![image](https://github.com/user-attachments/assets/e8150eef-bc66-43ff-8750-c79a5ddd0f8f)
 
-### Initial curvature perturbation profile (https://arxiv.org/abs/2403.11147)
+### Initial curvature perturbation profile [\[1\]](#ref-1)
+
+The initial data set is fully characterized by a curvature perturbation $\zeta$. 
+Once the functional form of the curvature perturbation is specified, the growing mode solution for the long-wavelength perturbation can be explicitly written down up through the next-leading terms in the long-wavelength approximation [\[3,4\]](#ref-3). 
+Please refer to Refs. [\[2-4\]](#ref-2) for how to set the initial condition from a given profile of the curvature perturbation. 
+In the default setting, the functional form is given as follows:
 
 $$\begin{align}
   \zeta=&-\mu\Bigl[1+\frac{1}{2}\left(k_1^2(X+Y)^2/2+k_2^2(X-Y)^2/2+k_3^2Z^2\right)+\frac{1}{4}\left(k_1^2(X+Y)^2/2+k_2^2(X-Y)^2/2+k_3^2Z^2\right)^2
@@ -74,3 +79,23 @@ The search is performed only in the highest layer that has already been introduc
 * `out_const.dat`: Time evolution of constraint violations
 * `out_all.dat`: Data file that can be used as an initial data file to continue the time evolution
 * (Only for examples) `out_diff.dat`: The differences from the expected values listed in `exp_jkz.dat`. 
+
+
+--------------References
+
+
+<a id="ref-1"></a>[1]:
+ C.-M. Yoo, Phys. Rev. D 110 (2024) 043526 arXiv:2403.11147, Primordial black hole formation from a nonspherical density profile with a
+misaligned deformation tensor
+
+<a id="ref-2"></a>[2]:
+ C.-M. Yoo, T. Harada, and H. Okawa, (2020), arXiv:2004.01042, Threshold of Primordial
+Black Hole Formation in Nonspherical Collapse.
+
+<a id="ref-3"></a>[3]:
+M. Shibata and M. Sasaki, Phys. Rev. D60, 084002
+(1999), arXiv:gr-qc/9905064, Black hole formation in the Friedmann universe: Formulation and computation in numerical relativity. 
+
+<a id="ref-4"></a>[4]:
+ T. Harada, C.-M. Yoo, T. Nakama, and Y. Koga, Phys.
+Rev. D91, 084057 (2015), arXiv:1503.03934, Cosmological long-wavelength solutions and primordial black hole formation. 
