@@ -21,7 +21,7 @@ The last step is to move to the `/sample_pert` directory as `cd sample_pert`, do
 This starts the numerical relativity simulation for a single-mode perturbation described [here](Evolution-of-a-single-mode-perturbation).
 
 
-## 3 non-trivial examples
+## Non-trivial examples
 * Evolution of a single mode perturbation: [sample_pert](Evolution-of-a-single-mode-perturbation)
 * Adiabatic spherically symmetric initial: fluctuation [adiabatic_spherical](Adiabatic-spherically-symmetric-initial-fluctuation)
 * Spherically symmetric isocurvature: [scalar_iso](Spherically-symmetric-isocurvature)
