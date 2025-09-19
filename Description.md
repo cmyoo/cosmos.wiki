@@ -1,14 +1,14 @@
-## What can be calculated with the default settings of COSMOS
-With the default setting, the time evolution of the spacetime from a specific initial curvature fluctuation in a radiation-dominated universe can be calculated. 
+# What can be calculated with the default settings of COSMOS
+With the default setting given in the `/source` directory, the time evolution of the spacetime from a specific initial curvature fluctuation in a radiation-dominated universe can be calculated. 
 
-### Calculation domain and boundary condition
+## Calculation domain and boundary condition
 
 $-L\leq X\leq L$, $0\leq Y\leq L$ and $0\leq Z\leq L$, where $X$, $Y$ and $Z$ are the reference Cartesian coordinates. The boundary surface $(0<X\leq L,Y=0,0\leq Z\leq L)$ is identified to the surface $(-L\leq X< 0,Y=0,0\leq Z\leq L)$ with 
 the $\pi$ rotation around $Z$ axis
 
 ![image](https://github.com/user-attachments/assets/e8150eef-bc66-43ff-8750-c79a5ddd0f8f)
 
-### Initial curvature perturbation profile [\[1\]](#ref-1)
+## Initial curvature perturbation profile [\[1\]](#ref-1)
 
 The initial data set is fully characterized by a curvature perturbation $\zeta$. 
 Once the functional form of the curvature perturbation is specified, the growing mode solution for the long-wavelength perturbation can be explicitly written down up through the next-leading terms in the long-wavelength approximation [\[3,4\]](#ref-3). 
@@ -41,7 +41,7 @@ The corresponding parameters are found in the file `par_ini.d`
 
 <img width="655" height="256" alt="image" src="https://github.com/user-attachments/assets/fba3c66e-4b52-4aab-8acf-5aa6af2c939b" />
 
-### Resolution
+## Resolution
 
 The initial resolution setting is 60 grid points for the length $L$. One can change the number of grids by changing the corresponding parameters in the file `par_ini.d`
 
@@ -55,7 +55,7 @@ Two additional layers will be introduced with the default setting. The parameter
 
 ![image](https://github.com/user-attachments/assets/67390dc9-d2fa-403e-9474-f08c5695d063)
 
-### Apparent horizon finder and excision
+## Apparent horizon finder and excision
 
 See [Apparent horizon finder and excision](Apparent-horizon-finder-and-excision) for details. In the default setting, the apparent horizon search is turned on when the calculation time reaches the time indicated by "AHFstart" or the highest mesh refinement layer is introduced. 
 The parameter "AHFstart" is controlled by the first parameter in `par_ahf.d`. The condition for starting the apparent horizon search is explicitly written as
@@ -65,10 +65,23 @@ The parameter "AHFstart" is controlled by the first parameter in `par_ahf.d`. Th
 in `cosmos.cpp`. 
 The search is performed only in the highest layer that has already been introduced. Once an apparent horizon is found, no more mesh-refinement layers will be introduced. 
 
-### How to start the calculation from intermediate output data
+## How to start the calculation from intermediate output data
+
+In the default setting, output files are generated every 0.5 time interval. The time interval is controlled by the parameters "parameters for output" in `par_ini.d` shown below:
+
+<img width="595" height="137" alt="image" src="https://github.com/user-attachments/assets/09aa034e-6e5e-4b13-85af-1ab50e8b7cfe" />
+
+The output file `out_all.dat` includes all the dynamical variables needed for restarting the simulation. 
+This file is overwritten every time. 
+To restart the simulation, one has to specify the initial data file for the restart and set the control parameter in `par_ini.d` to 1 from 0 as follows:
+
+<img width="467" height="118" alt="image" src="https://github.com/user-attachments/assets/2d27b3fc-deac-4905-8122-0a3aaf5d0dbe" />
+
+where `ini_all.dat` is the renamed file from `out_all.dat` in the previous calculation. 
 
 
-### Output files expected to be generated
+## Output files expected to be generated
+
 * `out_AHfig.dat`: Shape of the apparent horizon
 * `out_AH.dat`: Time evolution of geometrical variables of the apparent horizon
 * `out_jkz.dat`: Variables on $z$-axis as functions of $z$
@@ -81,7 +94,7 @@ The search is performed only in the highest layer that has already been introduc
 * (Only for examples) `out_diff.dat`: The differences from the expected values listed in `exp_jkz.dat`. 
 
 
---------------References
+## References
 
 
 <a id="ref-1"></a>[1]:
