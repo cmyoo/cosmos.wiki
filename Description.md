@@ -35,11 +35,13 @@ k_3^2=&\frac{1}{3}\left(\hat\xi_1-2\hat\xi_3\right),\\
 
 with
 
-$k^2=\sum_{i=1,2,3}k_i^2=\hat\xi_1=\sum_{i=1,2,3}\kappa_i^2=\widetilde \xi_1=100/L^2$, $\hat\xi_2=10/L^2$, $\widetilde \xi_2=15/L^2$, $\hat\xi_3=\widetilde \xi_3=0$. 
+$\mu=0.5$, $k^2=\sum_{i=1,2,3}k_i^2=\hat\xi_1=\sum_{i=1,2,3}\kappa_i^2=\widetilde \xi_1=100/L^2$, $\hat\xi_2=10/L^2$, $\widetilde \xi_2=15/L^2$, $\hat\xi_3=\widetilde \xi_3=0$. 
 
 The corresponding parameters are found in the file `par_ini.d`
 
 <img width="655" height="256" alt="image" src="https://github.com/user-attachments/assets/fba3c66e-4b52-4aab-8acf-5aa6af2c939b" />
+
+The value of the amplitude $\mu=0.5$ is below the threshold value for PBH formation. The threshold value is between 0.91 and 0.92 as is reported in Ref. [\[1\]](#ref-1). 
 
 ## Resolution
 
