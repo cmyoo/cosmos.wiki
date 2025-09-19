@@ -52,7 +52,16 @@ Two additional layers will be introduced with the default setting. The parameter
 
 ### Apparent horizon finder and excision
 
-See [Apparent horizon finder and excision](Apparent-horizon-finder-and-excision) for details. In the default setting, 
+See [Apparent horizon finder and excision](Apparent-horizon-finder-and-excision) for details. In the default setting, the apparent horizon search is turned on when the calculation time reaches the time indicated by "AHFstart" or the highest mesh refinement layer is introduced. 
+The parameter "AHFstart" is controlled by the first parameter in `par_ahf.d`. The condition for starting the apparent horizon search is explicitly written as
+
+<img width="541" height="125" alt="image" src="https://github.com/user-attachments/assets/b36444c2-e7cd-4890-b410-d7a0e972aca4" />
+
+in `cosmos.cpp`. 
+The search is performed only in the highest layer that has already been introduced. Once an apparent horizon is found, no more mesh-refinement layers will be introduced. 
+
+### How to start the calculation from intermediate output data
+
 
 ### Output files expected to be generated
 * `out_AHfig.dat`: Shape of the apparent horizon
