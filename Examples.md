@@ -22,6 +22,6 @@ This starts the numerical relativity simulation for a single-mode perturbation d
 
 
 ### 3 non-trivial examples
-* Evolution of a single mode perturbation [sample_pert](Evolution-of-a-single-mode-perturbation)
-* Adiabatic spherically symmetric initial fluctuation [adiabatic_spherical](Adiabatic-spherically-symmetric-initial-fluctuation)
-* Spherically symmetric isocurvature [scalar_iso](Spherically-symmetric-isocurvature)
+* Evolution of a single mode perturbation: [sample_pert](Evolution-of-a-single-mode-perturbation)
+* Adiabatic spherically symmetric initial: fluctuation [adiabatic_spherical](Adiabatic-spherically-symmetric-initial-fluctuation)
+* Spherically symmetric isocurvature: [scalar_iso](Spherically-symmetric-isocurvature)
