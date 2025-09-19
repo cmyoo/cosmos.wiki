@@ -1,5 +1,5 @@
 # What can be calculated with the default settings of COSMOS
-With the default setting given in the `/source` directory, the time evolution of the spacetime from a specific initial curvature fluctuation in a radiation-dominated universe can be calculated. 
+With the default setting given in the `/source` directory, the time evolution of the spacetime from a specific initial curvature fluctuation in a radiation-dominated universe can be calculated. The scalar field time evolution is not turned off, but initially set to trivially zero and remains zero through the time evolution. 
 
 ## Calculation domain and boundary condition
 
