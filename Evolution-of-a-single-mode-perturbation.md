@@ -8,7 +8,7 @@ The main differences from the original source files in this sample code are desc
 ### How to compile and run
 1. Check if your computer meets the [required system environments](Required-system-environments).
 2. Download the source code
-3. Type `./makecosmos.sh sample_pert`, then `/sample_pert` directory is created. 
+3. Type "./makecosmos.sh sample_pert", then `/sample_pert` directory is created. 
 3. Move to the `/sample_pert` directory and compile it with "make". 
 4. (If needed) Set the number of threads you use by "export OMP_NUM_THREADS=\#". 
 5. Run it by "./cosmos". 
