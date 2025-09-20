@@ -50,7 +50,7 @@ We do not explain all the details and the definitions of variables, but the basi
 
   $(\partial_t-\beta^i\partial_i)\Pi=-\alpha \triangle \phi -\gamma^{\mu\nu}\partial_\mu\alpha \partial_\nu\phi+\alpha K \Pi+\alpha V'(\phi)$
 
---------References
+### References
 
 <a id="ref-1"></a>[1]:
 M. Shibata and T. Nakamura, Phys. Rev. D 52, 5428 (1995), Evolution of three-dimensional
