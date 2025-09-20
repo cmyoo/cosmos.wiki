@@ -47,8 +47,9 @@ The value of the amplitude $\mu=0.5$ is below the threshold value for PBH format
 
 * Coordinates \
 The scale-up coordinates, which scale up the central region, are implemented (see [Scale-up non Cartesian coordinates](Scale%E2%80%90up-non%E2%80%90Cartesian-coordinates) for details). \
-The extent of the scale-up can be controlled by the parameter "amp" in `par_ini.d` (0 for Cartesian). This is set to 10 in the default setting as follows: \
-<img width="286" height="20" alt="image" src="https://github.com/user-attachments/assets/f4184095-9d33-41bd-9fdf-93e2081f06f5" />
+The extent of the scale-up can be controlled by the parameter "amp" in `par_ini.d` (0 for Cartesian). 
+This is set to 10 in the default setting as follows: \
+<img width="286" height="20" alt="image" src="https://github.com/user-attachments/assets/f4184095-9d33-41bd-9fdf-93e2081f06f5" /> 
 
 * Number of grids \
 The initial resolution setting is 60 grid points for the length $L$. One can change the number of grids by changing the corresponding parameters in the file `par_ini.d` \
