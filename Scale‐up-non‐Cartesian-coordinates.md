@@ -12,6 +12,10 @@ This functional form is compatible with the boundary conditions adopted in sampl
 At the origin, the infinitesimal interval in the Cartesian coordinate $\Delta X$ is covered by the non-Cartesian coordinate interval $\Delta x=(1+\eta)\Delta X$.
 Therefore, the central part is enlarged in this non-Cartesian coordinate system.
 The value of $\eta$ is set to $10$ for the sample code [Adiabatic spherical](Adiabatic-spherically-symmetric-initial-fluctuation). 
+The value of $\eta$ can be controlled by the parameter "amp" in `par_ini.d`. 
+
+<img width="286" height="20" alt="image" src="https://github.com/user-attachments/assets/f4184095-9d33-41bd-9fdf-93e2081f06f5" />
+
 
 ### References
 
