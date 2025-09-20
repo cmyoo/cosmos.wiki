@@ -1,5 +1,5 @@
 # What can be calculated with the default settings of COSMOS
-With the default setting given in the `/source` directory, the time evolution of the spacetime from a specific initial curvature fluctuation in a radiation-dominated universe can be calculated. The scalar field time evolution is not turned off, but initially set to trivially zero and remains zero through the time evolution. 
+With the default setting given in the `/source` directory, the time evolution of the spacetime from a specific initial curvature fluctuation in a radiation-dominated universe can be calculated. The scalar field time evolution is not turned off, but initially set to trivially zero and remains zero through the time evolution. Parameters controlling the calculation settings and initial data can be set by editing the parameter files `par_ini.d`, `par_fmr.d`, and `par_ahf.d`. 
 
 ## Calculation domain and boundary condition
 
@@ -45,40 +45,37 @@ The value of the amplitude $\mu=0.5$ is below the threshold value for PBH format
 
 ## Resolution
 
-The initial resolution setting is 60 grid points for the length $L$. One can change the number of grids by changing the corresponding parameters in the file `par_ini.d`
+* Coordinates \
+The scale-up coordinates, which scale up the central region, are implemented (see [Scale-up non Cartesian coordinates](Scale%E2%80%90up-non%E2%80%90Cartesian-coordinates) for details). \
+The extent of the scale-up can be controlled by the parameter "amp" in `par_ini.d` (0 for Cartesian). This is set to 10 in the default setting as follows: \
+<img width="286" height="20" alt="image" src="https://github.com/user-attachments/assets/f4184095-9d33-41bd-9fdf-93e2081f06f5" />
 
-![image](https://github.com/user-attachments/assets/064f3126-229a-404b-9ab1-58276a14c42d)
+* Number of grids \
+The initial resolution setting is 60 grid points for the length $L$. One can change the number of grids by changing the corresponding parameters in the file `par_ini.d` \
+![image](https://github.com/user-attachments/assets/064f3126-229a-404b-9ab1-58276a14c42d) 
 
-One may have to change the number of grids for the higher mesh refinement layers. The corresponding parameters are given in the file `par_fmr.d`. 
-
-![image](https://github.com/user-attachments/assets/8666f1d6-fc74-48b6-9ccf-ab6c44ba140d)
-
-Two additional layers will be introduced with the default setting. The parameter values indicate the number of grids in the lower layer before introducing the refined higher layer. The 2 additional layers for the mesh refinement are introduced when the value of the lapse function at the origin reduces to 0.3 and 0.15. These values of the lapse function can be controlled by the corresponding parameters in the file `par_fmr.d`. 
-
-![image](https://github.com/user-attachments/assets/67390dc9-d2fa-403e-9474-f08c5695d063)
+* Mesh refinement \
+One may have to change the number of grids for the higher mesh refinement layers (see [Fixed mesh refinement](Fixed-mesh-refinement) for details). The corresponding parameters are given in the file `par_fmr.d`. \
+![image](https://github.com/user-attachments/assets/8666f1d6-fc74-48b6-9ccf-ab6c44ba140d) \
+Two additional layers will be introduced with the default setting. The parameter values indicate the number of grids in the lower layer before introducing the refined higher layer. The 2 additional layers for the mesh refinement are introduced when the value of the lapse function at the origin reduces to 0.3 and 0.15. These values of the lapse function can be controlled by the corresponding parameters in the file `par_fmr.d`. \
+![image](https://github.com/user-attachments/assets/67390dc9-d2fa-403e-9474-f08c5695d063) 
 
 ## Apparent horizon finder and excision
 
 See [Apparent horizon finder and excision](Apparent-horizon-finder-and-excision) for details. In the default setting, the apparent horizon search is turned on when the calculation time reaches the time indicated by "AHFstart" or the highest mesh refinement layer is introduced. 
-The parameter "AHFstart" is controlled by the first parameter in `par_ahf.d`. The condition for starting the apparent horizon search is explicitly written as
-
-<img width="541" height="125" alt="image" src="https://github.com/user-attachments/assets/b36444c2-e7cd-4890-b410-d7a0e972aca4" />
-
+The parameter "AHFstart" is controlled by the first parameter in `par_ahf.d`. The condition for starting the apparent horizon search is explicitly written as \
+<img width="541" height="125" alt="image" src="https://github.com/user-attachments/assets/b36444c2-e7cd-4890-b410-d7a0e972aca4" /> \
 in `cosmos.cpp`. 
 The search is performed only in the highest layer that has already been introduced. Once an apparent horizon is found, no more mesh-refinement layers will be introduced. 
 
 ## How to start the calculation from intermediate output data
 
-In the default setting, output files are generated every 0.5 time interval. The time interval is controlled by the parameters "parameters for output" in `par_ini.d` shown below:
-
-<img width="595" height="137" alt="image" src="https://github.com/user-attachments/assets/09aa034e-6e5e-4b13-85af-1ab50e8b7cfe" />
-
+In the default setting, output files are generated every 0.5 time interval. The time interval is controlled by the parameters "parameters for output" in `par_ini.d` shown below: \
+<img width="595" height="137" alt="image" src="https://github.com/user-attachments/assets/09aa034e-6e5e-4b13-85af-1ab50e8b7cfe" /> \
 The output file `out_all.dat` includes all the dynamical variables needed for restarting the simulation. 
 This file is overwritten every time. 
-To restart the simulation, one has to specify the initial data file for the restart and set the control parameter in `par_ini.d` to 1 from 0 as follows:
-
-<img width="467" height="118" alt="image" src="https://github.com/user-attachments/assets/2d27b3fc-deac-4905-8122-0a3aaf5d0dbe" />
-
+To restart the simulation, one has to specify the initial data file for the restart and set the control parameter in `par_ini.d` to 1 from 0 as follows: \
+<img width="467" height="118" alt="image" src="https://github.com/user-attachments/assets/2d27b3fc-deac-4905-8122-0a3aaf5d0dbe" /> \
 where `ini_all.dat` is the renamed file from `out_all.dat` in the previous calculation. 
 
 
