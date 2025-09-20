@@ -1,4 +1,4 @@
-###Welcome to the cosmos wiki!
+### Welcome to the cosmos wiki!
 
 COSMOS is an open-source code for numerical relativity specialized for PBH formation based on the BSSN formalism [\[1,2\]](#ref-1). 
 It is originally translated from SACRA code [\[3\]](#ref-3) into C++.
