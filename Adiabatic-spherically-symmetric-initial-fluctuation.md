@@ -1,22 +1,18 @@
-Here we will only describe how to perform test calculations and how to check them. \
-We will not go into the details of the setup here, so please refer to the following PDF file in the source directory.: [adiabatic_spherical.pdf](https://github.com/user-attachments/files/19770022/adiabatic_spherical.pdf). \
-The main differences from the original source files in this sample code are described in 
-[diff_adiabatic_spherical.pdf](https://github.com/user-attachments/files/19770033/diff_adiabatic_spherical.pdf)
+Here we will only describe how to perform test calculations and how to check them.
+We describe the setup [here](Note-for-the-time-evolution-sample-of-an-adiabatic-spherical-case). 
+The main differences from the original source files in this sample code are described in [Differences for adiabatic_spherical](Differences-for-adiabatic_spherical)
 
-### Additional initial data file
-* "ini_all.dat": the data file describing the system soon after the horizon formation. \
-  In the default setting, the time evolution starts from the data given by the data file "ini_all.dat". 
 
 ### How to compile and run
 1. Check if your computer meets the [required system environments](Required-system-environments).
-2. Download the source code and move to the "cosmos/source/adiabatic_spherical" directory.
-3. (If needed) Appropriately rewrite the "makefile". 
-4. Compile it by "make". 
-5. (If needed) Set the number of threads you use by "export OMP_NUM_THREADS=\#". 
-6. Run it by "./cosmos". 
+2. Download the source code
+3. Type "./makecosmos.sh sample_pert", then `/sample_pert` directory is created. 
+3. Move to the `/sample_pert` directory and compile it with "make". 
+4. (If needed) Set the number of threads you use by "export OMP_NUM_THREADS=\#". 
+5. Run it by "./cosmos". 
 
 ### How to check the result
-* Check the [files expected to be generated](Compile-and-run-(COSMOS)#files-expected-to-be-generated).
+* Check the [files expected to be generated](Structures,-Compile-and-run-(COSMOS)#files-expected-to-be-generated).
 
 * Check the contents of the file "out_diff.dat". \
   The values show the differences from the expected values listed in "exp_xkl.dat". \
