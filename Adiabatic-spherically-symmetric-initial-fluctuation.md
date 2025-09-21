@@ -20,20 +20,13 @@ The main differences from the original source files in this sample code are desc
   But values of constraint violations, such as "ham", "hamn", "nM_z", and "M_z", may be slightly larger due to cancellation errors). 
 
 * Plot the apparent horizon profile by using "out_AHfig.dat". \
-The gnuplot command to get Fig. 3 in  [adiabatic_spherical.pdf](https://github.com/user-attachments/files/19770022/adiabatic_spherical.pdf) is the following. \
-`set hidden3d nooffset` \
-`splot "out_AHfig.dat" usi (($1)):(($2)):(($3)) ind 0 ti "" w l` 
+  You can run the gnuplot script inside `gnuplot` as `load "AH.gpl"` to get the following figure: \
+  <img width="375" height="211" alt="image" src="https://github.com/user-attachments/assets/d6f2d68f-a8a1-4c80-b537-1d59c357ea35" />
 
 * Plot the lapse function on the $x$-axis by using the 1st and 2nd columns in "out_xkl.dat". \
-The gnuplot command to get the left panel in Fig. 4 in  [adiabatic_spherical.pdf](https://github.com/user-attachments/files/19770022/adiabatic_spherical.pdf) is the following. \
-`plot \` \
-`"out_xkl.dat" ind 0 usi 1:2 ti "lowest layer" with lp,\` \
-`"out_xkl.dat" ind 1 usi 1:2 ti "1st FMR layer" with lp,\` \
-`"out_xkl.dat" ind 2 usi 1:2 ti "2nd FMR layer" with lp`
+  You can run the gnuplot script inside `gnuplot` as `load "alp.gpl"` to get the following figure: \
+  <img width="620" height="462" alt="image" src="https://github.com/user-attachments/assets/861faa92-405a-49be-8ff4-e3d73e25640b" />
 
 * Plot the lapse function on the $xy$-plane by using the 1st, 2nd and 3rd columns in "out_xyl.dat". \
-The gnuplot command to get the right panel in Fig. 4 in  [adiabatic_spherical.pdf](https://github.com/user-attachments/files/19770022/adiabatic_spherical.pdf) is the following. \
-`splot \` \
-`"out_xyl.dat" usi 1:2:3 ind 0 ti "lowest layer" w l,\` \
-`"out_xyl.dat" usi 1:2:3 ind 1 ti "1st FMR layer" w l,\` \
-`"out_xyl.dat" usi 1:2:3 ind 2 ti "2nd FMR layer" w l`
+  You can run the gnuplot script inside `gnuplot` as `load "alp_2d.gpl"` to get the following figure: \
+  <img width="552" height="387" alt="image" src="https://github.com/user-attachments/assets/7a1247dd-abe7-4f48-80e4-8bb878defd5c" />
