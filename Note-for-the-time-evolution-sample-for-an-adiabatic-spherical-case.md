@@ -6,7 +6,7 @@ the growing mode solution can be described up through the next-to-leading order 
 We use the analytic expressions for the geometrical variables with the constant-mean-curvature and zero-shift gauge
 up through the next-to-leading order as the initial data for the sample code.
 
-In this sample code, we consider the numerical domain given by $-L\leq X\leq L$, $0\leq Y\leq L$ and $0\leq Z\leq L$
+In this sample code, we consider the numerical domain given by $-L\leq X\leq L$, $0\leq Y\leq L$, and $0\leq Z\leq L$
 with $X$, $Y$ and $Z$ being the reference Cartesian coordinates.
 The specific profile of the initial curvature perturbation is the same as in Ref. [\[2\]](#ref-2):
 
@@ -35,15 +35,12 @@ Since this sample code is just for demonstration, we do not seriously consider t
 
 ### Non-Cartesian coordinate
 
-Therefore the central part is enlarged in this non-Cartesian coordinate system.
-In this sample code, the value of $\eta$ is set to $10$.
+We employ the non-Cartesian scale-up coordinates explained in [Scale-up non-Cartesian coordinates](Scale%E2%80%90up-non%E2%80%90Cartesian-coordinates) with the value of $\eta$ being $10$.
 
 ### Mesh refinement
 
-On top of the non-Cartesian coordinate system, we implement fixed mesh refinement.
-In the sample code, 2 additional layers for the mesh refinement are introduced when the
-value of the lapse function at the origin reduces to 0.3 and 0.15.
-The region covered by one higher layer is the region covered by 9 grids in the lower layer.
+On top of the non-Cartesian coordinate system, we implement fixed mesh refinement explained in [Fixed mesh refinement](Fixed-mesh-refinement).
+In the sample code, 2 additional layers for the mesh refinement are introduced when the value of the lapse function at the origin reduces to 0.3 and 0.15. The region covered by one higher layer is the region covered by 9 grids in the lower layer.
 These parameters for the mesh refinement can be controlled by the parameter file `par_fmr.d`.
 
 ### Results of the time evolution
@@ -52,19 +49,19 @@ In the default setting, the time evolution starts from the data given by the dat
 `ini_all.dat`, which describes the system soon after the horizon formation.
 When the numerical code is executed, first the data file `ini_all.dat`, in which 2 higher layers are already introduced,
 is loaded.
-Then the apparent horizon finder starts and a horizon will be found after some time (see Fig. 3).
+Then the apparent horizon finder starts, and a horizon will be found after some time: 
 
-!Figure of Apparent horizon generated from out_AHfig.dat.
-**Fig. 3:** Figure of Apparent horizon generated from `out_AHfig.dat`.
+<img width="685" height="350" alt="image" src="https://github.com/user-attachments/assets/e1a41f53-42b0-40c9-9201-9ed32e6aec1a" /> \
+Figure of Apparent horizon generated from `out_AHfig.dat`.
 
 The time evolution starts after the apparent horizon finder.
 After 3 steps of the evolution,
 all the data will be restored into `out_all.dat`, and the calculation stops.
-The value of the lapse function on the $x$-$y$ plane is depicted in Fig. 4.
+The value of the lapse function on the $x$-$y$ plane is shown below:
 
-!Lapse function on the x-axis generated from 1st and 2nd columns in out_xkl.dat(left) and x-y plane generated from 1st, 2nd and 3rd columns in out_xyl.dat(right).
-!Lapse function on the x-axis generated from 1st and 2nd columns in out_xkl.dat(left) and x-y plane generated from 1st, 2nd and 3rd columns in out_xyl.dat(right).
-**Fig. 4:** Lapse function on the $x$-axis generated from 1st and 2nd columns in `out_xkl.dat`(left) and $x-y$ plane generated from 1st, 2nd and 3rd columns in `out_xyl.dat`(right).
+<img width="977" height="336" alt="image" src="https://github.com/user-attachments/assets/e7d65f20-f202-45f6-824c-8b7da73addc1" /> \
+Lapse function on the x-axis generated from 1st and 2nd columns in out_xkl.dat(left) and x-y plane generated from 1st, 2nd, and 3rd columns in out_xyl.dat(right).
+
 
 To start the time evolution from the initial data described in the previous sections,
 One has to set the value of "*maximum step of the main loop*" in `par_ini.d` to a sufficiently large number
@@ -74,8 +71,7 @@ It takes a very long time.
 
 ### Excision
 
-When an apparent horizon is found, the excision prescription is introduced.
-We follow the procedure given in Ref. [[5]](#ref-5).
+When an apparent horizon is found, the excision prescription is introduced (see [Apparent horizon finder and excision](Apparent-horizon-finder-and-excision)). 
 The region excised is a cubic region whose size can be controlled by the parameter "*excision grid*" in `par_ini.d`.
 
 ### References
