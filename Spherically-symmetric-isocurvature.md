@@ -1,12 +1,12 @@
 Here we will only describe how to perform test calculations and how to check them.
-We describe the setup [here](Note-for-the-time-evolution-sample-of-an-adiabatic-spherical-case). 
-The main differences from the original source files in this sample code are described in [Differences for adiabatic_spherical](Differences-for-adiabatic_spherical)
+We describe the setup [here](Note-for-the-time-evolution-sample-of-a-massless-scalar-iso-curvature-system). 
+The main differences from the original source files in this sample code are described in [Differences for scalar_iso](Differences-for-scalar_iso)
 
 ### How to compile and run
 1. Check if your computer meets the [required system environments](Required-system-environments).
 2. Download the source code
-3. Type "./makecosmos.sh adiabatic_spherical", then the`/adiabatic_spherical` directory is created. 
-3. Move to the `/adiabatic_spherical` directory and compile it with "make". 
+3. Type "./makecosmos.sh scalar_iso", then the`/scalar_iso` directory is created. 
+3. Move to the `/scalar_iso` directory and compile it with "make". 
 4. (If needed) Set the number of threads you use by "export OMP_NUM_THREADS=\#". 
 5. Run it by "./cosmos". 
 
