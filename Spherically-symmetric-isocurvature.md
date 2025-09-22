@@ -25,31 +25,18 @@ The main differences from the original source files in this sample code are desc
 
 
 * Plot the lapse function on the $x$-axis by using the 1st and 2nd columns in "out_xkl.dat". \
-The gnuplot command to get the left panel in Fig. 4 in [scalar_iso.pdf](https://github.com/user-attachments/files/19770174/scalar_iso.pdf) is the following. \
-`plot \` \
-`"out_xkl.dat" ind 0 usi 1:2 ti "lowest layer" with lp,\` \
-`"out_xkl.dat" ind 1 usi 1:2 ti "1st FMR layer" with lp,\` \
-`"out_xkl.dat" ind 2 usi 1:2 ti "2nd FMR layer" with lp`
+  You can run the gnuplot script inside `gnuplot` as `load "alp.gpl"` to get the following figure: \
+  <img width="487" height="358" alt="image" src="https://github.com/user-attachments/assets/43b947ff-8a5d-43a2-891b-d96bbcd32f91" />
 
 * Plot the lapse function on the $xy$-plane by using the 1st, 2nd and 3rd columns in "out_xyl.dat". \
-The gnuplot command to get the right panel in Fig. 4 in [scalar_iso.pdf](https://github.com/user-attachments/files/19770174/scalar_iso.pdf) is the following. \
-`splot \` \
-`"out_xyl.dat" usi 1:2:3 ind 0 ti "lowest layer" w l,\` \
-`"out_xyl.dat" usi 1:2:3 ind 1 ti "1st FMR layer" w l,\` \
-`"out_xyl.dat" usi 1:2:3 ind 2 ti "2nd FMR layer" w l`
-
+  You can run the gnuplot script inside `gnuplot` as `load "alp_2d.gpl"` to get the following figure: \
+  <img width="556" height="401" alt="image" src="https://github.com/user-attachments/assets/fa00b9e8-f378-4f6b-8f6e-ee3b4b02fdb6" />
 
 * Plot the scalar field values on the $x$-axis by using the 1st and 48th columns in "out_xkl.dat". \
-The gnuplot command to get the left panel in Fig. 5 in [scalar_iso.pdf](https://github.com/user-attachments/files/19770174/scalar_iso.pdf) is the following. \
-`plot \` \
-`"out_xkl.dat" ind 0 usi 1:48 ti "lowest layer" with lp,\` \
-`"out_xkl.dat" ind 1 usi 1:48 ti "1st FMR layer" with lp,\` \
-`"out_xkl.dat" ind 2 usi 1:48 ti "2nd FMR layer" with lp`
+  You can run the gnuplot script inside `gnuplot` as `load "phi.gpl"` to get the following figure: \
+  <img width="626" height="467" alt="image" src="https://github.com/user-attachments/assets/368689d3-6a35-4927-8f48-484ca53e13e6" />
 
 * Plot the scalar field values on the $xy$-plane by using the 1st, 2nd and 49th columns in "out_xyl.dat". \
-The gnuplot command to get the right panel in Fig. 5 in [scalar_iso.pdf](https://github.com/user-attachments/files/19770174/scalar_iso.pdf) is the following. \
-`splot \` \
-`"out_xyl.dat" usi 1:2:49 ind 0 ti "lowest layer" w l,\` \
-`"out_xyl.dat" usi 1:2:49 ind 1 ti "1st FMR layer" w l,\` \
-`"out_xyl.dat" usi 1:2:49 ind 2 ti "2nd FMR layer" w l`
+  You can run the gnuplot script inside `gnuplot` as `load "phi_2d.gpl"` to get the following figure: \
+  <img width="546" height="406" alt="image" src="https://github.com/user-attachments/assets/22f13bec-a69c-4357-97c9-9c7367be181c" />
 
