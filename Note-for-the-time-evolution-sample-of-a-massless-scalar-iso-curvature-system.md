@@ -66,7 +66,7 @@ Lapse function on the x-axis generated from 1st and 2nd columns in `out_xkl.dat`
 
 The value of the scalar field $\phi$ on the $x$-$y$ plane is shown below:
 
-<img width="516" height="181" alt="image" src="https://github.com/user-attachments/assets/b86e62ab-bb5c-4e4c-844e-ab94d04f95b4" />
+<img width="516" height="181" alt="image" src="https://github.com/user-attachments/assets/b86e62ab-bb5c-4e4c-844e-ab94d04f95b4" /> \
 The scalar field $\phi$ on the x-axis generated from 1st and 48th columns in `out_xkl.dat` (left), and the scalar field $\phi$ on the x-y plane generated from 1st, 2nd, and 49th columns in `out_xyl.dat` (right). 
 
 We see that the scalar field configuration is sharply peaked at the origin, and the resolution is not sufficient
