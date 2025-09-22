@@ -1,4 +1,4 @@
-## Main differences from the original source files (left) to the corresponding files for sample_pert (right)
+## Main differences from the original source files (left) to the corresponding files (right) for sample_pert
 
 ### `par_ini.d`
 
