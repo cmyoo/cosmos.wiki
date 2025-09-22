@@ -3,6 +3,8 @@
 - [Getting Started](Getting-Started)
   - [Prerequisites](Prerequisites)
   - [Flat Test](Sample-Flat-Test)
+  - [(advance) How to change initial conditions](How-to-change-initial-conditions)
+  - [(advance) How to change boundary conditions](How-to-change-boundary-conditions)
 - [Structures, Compile and Run](Structures,-Compile-and-run-(COSMOS))
 - [Examples](Examples)
   - [Evolution of a single mode perturbation](Evolution-of-a-single-mode-perturbation)
