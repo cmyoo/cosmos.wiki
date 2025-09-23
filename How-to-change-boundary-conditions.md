@@ -21,7 +21,37 @@ To make it compatible with boundary conditions, we employ the reflection boundar
 
 ### Editting `/adiabatic_spheroid/cosmos_boundary.cpp`
 
-- To be written...
+- List of functions needed to be modified:
+  void boundary_quarter(); \
+  void boundary_d_quarter(); \
+  void boundary_quarter_even(int i); \
+  void boundary_prim_quarter(); \
+  void boundary_quarter_excflags(); \
+  void boundary_quarter_hflags(); \
+  void boundary_psi_initial_quarter(); \
+  void boundary_quarter_fluid(); \
+  void boundary_quarter_scalar(); \
+  void boundary_reflection(); \
+  void boundary_d_reflection(); \
+  void boundary_reflection_even(int i); \
+  void boundary_prim_reflection(); \
+  void boundary_reflection_hflags(); \
+  void boundary_psi_initial(); \
+  void boundary_reflection_fluid(); \
+  void boundary_reflection_scalar(); \
+
+- How to modify
+  Since the modification is needed only for the boundary condition across the plane of $y=0$, the lines including `kl[k]` have to be modified. Since the partner of the identification changes to have the opposite sign of the $x$-coordinate, the sign of the index specifying the grid number of the $x$-direction should be flipped. For vector and tensor variables, additional sign flips associated with the rotation around the $z$-axis should also be eliminated. For example, the following modifications have to be made for all lines including `kl[k]`: \
+<img width="606" height="57" alt="image" src="https://github.com/user-attachments/assets/989276c1-1509-435c-9b0b-3faa63689565" /> \
+<img width="693" height="53" alt="image" src="https://github.com/user-attachments/assets/86c49c28-4749-44cb-870c-dbf0894096a6" /> \
+<img width="795" height="52" alt="image" src="https://github.com/user-attachments/assets/fad28c4b-6123-4e6f-9327-96de0d1effb0" /> \
+<img width="878" height="53" alt="image" src="https://github.com/user-attachments/assets/b53cce6c-334b-4267-81af-43d8842af519" /> \
+<img width="961" height="55" alt="image" src="https://github.com/user-attachments/assets/f1e0ed23-3ebe-42ca-971e-f4eb39b75014" /> 
+
+### Editting `/source/ahf2d.h` $\longrightarrow$ `/adiabatic_spheroid/cosmos_boundary.cpp`
+
+
+
 
 ## How to run
 
