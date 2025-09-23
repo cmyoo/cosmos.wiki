@@ -98,18 +98,20 @@
 
 |type|name|description|
 |:-|:-|:-|
-| int |\*ju,\*jl,\*ku,\*kl,\*lu,\*ll | from innermost grid to outermost buffer grid |
-| double |\*x | coordinate $x$ |
-| double |\*y | coordinate $y$ |
-| double |\*z | coordinate $z$ |
+| int\* |ju,jl | from innermost grid to outermost buffer grid for $x$|
+| int\* |ku,kl | from innermost grid to outermost buffer grid for $y$ |
+| int\* |lu,ll | from innermost grid to outermost buffer grid for $z$ |
+| double\* |x | coordinate $x$ |
+| double\* |y | coordinate $y$ |
+| double\* |z | coordinate $z$ |
 
 ### boundary flags
 
 |type|name|description|
 |:-|:-|:-|
-| int |\*\*\*bflag | flag used for excsion |
-| int |\*\*\*hflag | horizon flag |
-| int |\*\*\*fmrflag | flag for the existence of higher layer |
+| int\*\*\* |bflag | flag used for excsion |
+| int\*\*\* |hflag | horizon flag |
+| int\*\*\* |fmrflag | flag for the existence of higher layer |
 
 
 ### dynamical variables
@@ -118,11 +120,11 @@
 
 |type|name|description|
 |:-|:-|:-|
-| double |\*\*\*\*bv | variables (GAUGE,BSSN,fluid,[scalar]) |
-| double |\*\*\*\*dbv | fluxes (GAUGE,BSSN,fluid,[scalar]) |
-| double |\*\*\*\*bv0 | variables (previous step) |
-| double |\*\*\*\*bv1 | variables (two steps before) |
-| double |\*\*\*\*bvr | variables (sum for Rungekutta) |
+| double\*\*\*\* |bv | variables (GAUGE,BSSN,fluid,[scalar]) |
+| double\*\*\*\* |dbv | fluxes (GAUGE,BSSN,fluid,[scalar]) |
+| double\*\*\*\* |bv0 | variables (previous step) |
+| double\*\*\*\* |bv1 | variables (two steps before) |
+| double\*\*\*\* |bvr | variables (sum for Rungekutta) |
 
 
  - Gauge
@@ -166,10 +168,10 @@
 
 |type|name|description|
 |:-|:-|:-|
-| double |\*\*\*\*flux\_x |  deposit for x-flux at i-1/2 |
-| double |\*\*\*\*flux\_y |  deposit for y-flux at i-1/2 |
-| double |\*\*\*\*flux\_z |  deposit for z-flux at i-1/2 |
-| double |\*\*\*\*primv |  primitive variables of fluid |
+| double\*\*\*\* |flux\_x |  deposit for x-flux at i-1/2 |
+| double\*\*\*\* |flux\_y |  deposit for y-flux at i-1/2 |
+| double\*\*\*\* |flux\_z |  deposit for z-flux at i-1/2 |
+| double\*\*\*\* |primv |  primitive variables of fluid |
 
 - primitive variables of fluid
 
@@ -181,29 +183,29 @@
 
 |type|name|description|
 |:-|:-|:-|
-| double |\*\*\*psi |  for psi in initial data setting |
+| double\*\*\* |psi | for initial data setup |
 
 
 ### geometrical variables for inhomogeneous coordinate
 
 |type|name|description|
 |:-|:-|:-|
-| double |\*flat\_df2x |  flat metric variables |
-| double |\*flat\_df2y |  flat metric variables |
-| double |\*flat\_df2z |  flat metric variables |
-| double |\*flat\_Gamx |  bar Gamma\_ux\_xx |
-| double |\*flat\_Gamy |  bar Gamma\_uy\_yy |
-| double |\*flat\_Gamz |  bar Gamma\_uz\_zz |
-| double |\*flat\_dGamx |  bar delG\_x\_ux\_xx |
-| double |\*flat\_dGamy |  bar delG\_y\_uy\_yy |
-| double |\*flat\_dGamz |  bar delG\_z\_uz\_zz |
+| double\* |flat\_df2x |  flat metric variables |
+| double\* |flat\_df2y |  flat metric variables |
+| double\* |flat\_df2z |  flat metric variables |
+| double\* |flat\_Gamx |  $\bar{\Gamma}_ux_xx$ |
+| double\* |flat\_Gamy |  bar Gamma\_uy\_yy |
+| double\* |flat\_Gamz |  bar Gamma\_uz\_zz |
+| double\* |flat\_dGamx |  bar delG\_x\_ux\_xx |
+| double\* |flat\_dGamy |  bar delG\_y\_uy\_yy |
+| double\* |flat\_dGamz |  bar delG\_z\_uz\_zz |
 
 ### constraints and output
 
 |type|name|description|
 |:-|:-|:-|
-| double |\*\*\*\*con | for constraints |
-| double |\*\*\*\*outv | for outputs |
+| double\*\*\*\* |con | for constraints |
+| double\*\*\*\* |outv | for outputs |
 
 - constraints
 
@@ -257,7 +259,7 @@
 
 - These functions simply return the value of corresponding protected variables in the class.
 
-|type|name|input|corresponding variable in the class|
+|type|name|input|return the corresponding variable in the class|
 |:-|:-|:-|:-|
 | bool | get\_fluidevo()  |no|fluidevo|
 | bool | get\_scalarevo()  |no|scalarevo|
