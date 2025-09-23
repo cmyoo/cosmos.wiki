@@ -40,7 +40,7 @@ To make it compatible with boundary conditions, we employ the reflection boundar
   void boundary_reflection_fluid(); \
   void boundary_reflection_scalar(); 
 
-- How to modify
+- How to modify \
   Since the modification is needed only for the boundary condition across the plane of $y=0$, the lines including `kl[k]` have to be modified. 
   Since the partner of the identification changes to have the opposite sign of the $x$-coordinate, the sign of the index specifying the grid number of the $x$-direction should be flipped. 
   For vector and tensor variables, additional sign flips associated with the rotation around the $z$-axis should also be eliminated. 
