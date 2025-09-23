@@ -13,7 +13,7 @@ $$
 $$
 
 We note that this configuration is *NOT* compatible with the default settings of the boundary conditions. \
-To make it compatible with boundary conditions, we employ the reflection boundary condition also for the $x$-direction: \
+To make it compatible with boundary conditions, we employ the reflection boundary condition also for the $x$-direction: 
 <img width="518" height="419" alt="image" src="https://github.com/user-attachments/assets/332f9802-8560-4bc5-80d8-a264b4bc749b" />
 
 
@@ -38,7 +38,7 @@ To make it compatible with boundary conditions, we employ the reflection boundar
   void boundary_reflection_hflags(); \
   void boundary_psi_initial(); \
   void boundary_reflection_fluid(); \
-  void boundary_reflection_scalar(); \
+  void boundary_reflection_scalar(); 
 
 - How to modify
   Since the modification is needed only for the boundary condition across the plane of $y=0$, the lines including `kl[k]` have to be modified. Since the partner of the identification changes to have the opposite sign of the $x$-coordinate, the sign of the index specifying the grid number of the $x$-direction should be flipped. For vector and tensor variables, additional sign flips associated with the rotation around the $z$-axis should also be eliminated. For example, the following modifications have to be made for all lines including `kl[k]`: \
@@ -48,10 +48,21 @@ To make it compatible with boundary conditions, we employ the reflection boundar
 <img width="878" height="53" alt="image" src="https://github.com/user-attachments/assets/b53cce6c-334b-4267-81af-43d8842af519" /> \
 <img width="961" height="55" alt="image" src="https://github.com/user-attachments/assets/f1e0ed23-3ebe-42ca-971e-f4eb39b75014" /> 
 
-### Editting `/source/ahf2d.h` $\longrightarrow$ `/adiabatic_spheroid/cosmos_boundary.cpp`
+### Editting `/source/ahf2d.h` $\longrightarrow$ `/adiabatic_spheroid/ahf2d.h`
 
+Boundary conditions for the apparent horizon finder should also be modified if one needs to find an apparent horizon. The necessary modifications are indicated below. 
 
+- Turn on the following code lines: \
+  <img width="1101" height="652" alt="image" src="https://github.com/user-attachments/assets/b1a8b0c1-ca65-41f6-8650-8c10714fa71e" />
 
+- Change the boundary condition in the beginning of the Poisson solver: \
+  <img width="1122" height="167" alt="image" src="https://github.com/user-attachments/assets/13bee754-bb29-4aa1-9f45-93e4d4262b7b" />
+
+- Turn off the following code lines: \
+  <img width="855" height="58" alt="image" src="https://github.com/user-attachments/assets/cc2259a3-6a50-4a92-83e6-2adf25815edb" />
+  <img width="887" height="81" alt="image" src="https://github.com/user-attachments/assets/fa62568b-f338-4e3f-85ec-712351b0fa60" />
+
+- Change the last boundary setting: \
 
 ## How to run
 
