@@ -21,7 +21,7 @@ To make it compatible with boundary conditions, we employ the reflection boundar
 
 ### Editting `/adiabatic_spheroid/cosmos_boundary.cpp`
 
-- List of functions needed to be modified:
+- List of functions needed to be modified: \
   void boundary_quarter(); \
   void boundary_d_quarter(); \
   void boundary_quarter_even(int i); \
