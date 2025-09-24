@@ -14,8 +14,8 @@
 | bool | hform |  horizon formation flag |
 | bool | exc |  excision flag |
 | bool | mrf |  mesh refinement flag |
-| short int |\*rotsign |  sign for y=0 boundary rotation |
-| short int |\*refsign |  sign for reflection boundary |
+| short int\* | rotsign |  sign for y=0 boundary rotation |
+| short int\* | refsign |  sign for reflection boundary |
 | int |tab |  tab for refinement boundary |
 | int |jmax,jmin | maximum/minimum number of grid points for $x$ |
 | int |kmax,kmin | maximum/minimum number of grid points for $y$ |
@@ -259,7 +259,7 @@
 
 - These functions simply return the value of corresponding protected variables in the class.
 
-|type|name|input|return the corresponding variable in the class|
+|type|name|input|output: the corresponding variable in the class|
 |:-|:-|:-|:-|
 | bool | get\_fluidevo()  |no|fluidevo|
 | bool | get\_scalarevo()  |no|scalarevo|
@@ -379,27 +379,27 @@
 
 |type|name|input|output|
 |:-|:-|:-|:-|
-| double |get\_f\_x |i:number of variables, j,k,l:grid number for $x,y,z$|derivative of bv[i] with respect to $x$ at j,k,l|
-| double |get\_f\_y |i:number of variables, j,k,l:grid number for $x,y,z$|derivative of bv[i] with respect to $y$ at j,k,l|
-| double |get\_f\_z |i:number of variables, j,k,l:grid number for $x,y,z$|derivative of bv[i] with respect to $z$ at j,k,l|
-| double |get\_f\_xx |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $x$ at j,k,l|
-| double |get\_f\_yy |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $y$ at j,k,l|
-| double |get\_f\_zz |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $z$ at j,k,l|
-| double |get\_f\_xy |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $x$ and $y$ at j,k,l|
-| double |get\_f\_xz |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $x$ and $z$ at j,k,l|
-| double |get\_f\_yz |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $y$ and $z$ at j,k,l|
-| double |get\_ipol\_x\_lower\_mid |i:number of variables, j,k,l:grid number for $x,y,z$|value of bv[i] interpolated in $x$|
-| double |get\_ipol\_y\_lower\_mid |i:number of variables, j,k,l:grid number for $x,y,z$|value of bv[i] interpolated in $y$|
-| double |get\_ipol\_z\_lower\_mid |i:number of variables, j,k,l:grid number for $x,y,z$|value of bv[i] interpolated in $z$|
-| double |get\_2ndf\_x |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order derivative of bv[i] with respect to $x$ at j,k,l|
-| double |get\_2ndf\_y |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order derivative of bv[i] with respect to $y$ at j,k,l|
-| double |get\_2ndf\_z |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order derivative of bv[i] with respect to $z$ at j,k,l|
-| double |get\_2ndf\_xx |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $x$ at j,k,l|
-| double |get\_2ndf\_yy |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $y$ at j,k,l|
-| double |get\_2ndf\_zz |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $z$ at j,k,l|
-| double |get\_2ndf\_xy |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $x$ and $y$ at j,k,l|
-| double |get\_2ndf\_xz |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $x$ and $z$ at j,k,l|
-| double |get\_2ndf\_yz |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $y$ and $z$ at j,k,l|
+| double |get\_f\_x(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|derivative of bv[i] with respect to $x$ at j,k,l|
+| double |get\_f\_y(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|derivative of bv[i] with respect to $y$ at j,k,l|
+| double |get\_f\_z(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|derivative of bv[i] with respect to $z$ at j,k,l|
+| double |get\_f\_xx(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $x$ at j,k,l|
+| double |get\_f\_yy(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $y$ at j,k,l|
+| double |get\_f\_zz(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $z$ at j,k,l|
+| double |get\_f\_xy(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $x$ and $y$ at j,k,l|
+| double |get\_f\_xz(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $x$ and $z$ at j,k,l|
+| double |get\_f\_yz(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|second derivative of bv[i] with respect to $y$ and $z$ at j,k,l|
+| double |get\_ipol\_x\_lower\_mid(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|value of bv[i] interpolated in $x$|
+| double |get\_ipol\_y\_lower\_mid(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|value of bv[i] interpolated in $y$|
+| double |get\_ipol\_z\_lower\_mid(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|value of bv[i] interpolated in $z$|
+| double |get\_2ndf\_x(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order derivative of bv[i] with respect to $x$ at j,k,l|
+| double |get\_2ndf\_y(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order derivative of bv[i] with respect to $y$ at j,k,l|
+| double |get\_2ndf\_z(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order derivative of bv[i] with respect to $z$ at j,k,l|
+| double |get\_2ndf\_xx(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $x$ at j,k,l|
+| double |get\_2ndf\_yy(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $y$ at j,k,l|
+| double |get\_2ndf\_zz(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $z$ at j,k,l|
+| double |get\_2ndf\_xy(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $x$ and $y$ at j,k,l|
+| double |get\_2ndf\_xz(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $x$ and $z$ at j,k,l|
+| double |get\_2ndf\_yz(int l,int k,int j,int i) |i:number of variables, j,k,l:grid number for $x,y,z$|lower-order second derivative of bv[i] with respect to $y$ and $z$ at j,k,l|
 
 
 ### SET functions
@@ -408,99 +408,99 @@
 
 |type|name|input|change the corresponding variable in the class|
 |:-|:-|:-|:-|
-| void |set\_fluidevo | bool f  | fluidevo |
-| void |set\_scalarevo | bool s  | scalarevo |
-| void |set\_t | double time | t |
-| void |set\_dt | double time | dt |
-| void |set\_dt0 | double time | dt0 |
-| void |set\_dtp | double time | dtp |
-| void |set\_dtpp | double time | dtpp |
-| void |set\_tmax | double time | tmax |
-| void |set\_cfl | double c | cfl |
-| void |set\_etaa | double e | etaa |
-| void |set\_etab | double e | etab |
-| void |set\_etabb | double e | etabb |
-| void |set\_lambda | double l | lambda |
-| void |set\_Hb | double hb | Hb |
-| void |set\_tini | double t | tini |
-| void |set\_KOep | double l | K0ep |
-| void |set\_exg | int eg | exg |
-| void |set\_amp | double a | amp |
-| void |set\_fluidw | double fw | fluidw |
-| void |set\_scalarm | double sm | scalarm |
-| void |set\_Mkap | double k | kap_MUSCL |
-| void |set\_b | double b | b\_minmid |
-| void |set\_exc | bool e | exc |
-| void |set\_mrf | bool s | mrf |
-| void |set\_jjmin | int jjj | jjmin |
-| void |set\_kkmin | int kkk | kkmin |
-| void |set\_llmin | int lll | llmin |
-| void |set\_fmrregion | int jmi,int jma: minimum and maximum grid points for $x$, int kmi,int kma: minimum and maximum grid points for $y$, int lmi,int lma: minimum and maximum grid points for $z$ | fmrflag in $lmi\le l \le lma, kmi\le k\le kma, jmi\le j\le jma$ to $1$ | 
+| void |set\_fluidevo(bool f) | f:fluid evolution switch  | fluidevo |
+| void |set\_scalarevo(bool s) | s:scalar evolution switch  | scalarevo |
+| void |set\_t(double time) | time:physical time | t |
+| void |set\_dt(double time) | time:time interval | dt |
+| void |set\_dt0(double time) | time:time interval at previous step | dt0 |
+| void |set\_dtp(double time) | time:time interval at two steps before | dtp |
+| void |set\_dtpp(double time) | time:time interval at three steps before | dtpp |
+| void |set\_tmax(double time) | time:maximum time | tmax |
+| void |set\_cfl(double c) | c:CFL condition number | cfl |
+| void |set\_etaa(double e) | e:parameter for gauge evolution | etaa |
+| void |set\_etab(double e) | e:parameter for gauge evolution | etab |
+| void |set\_etabb(double e) | e:parameter for gauge evolution | etabb |
+| void |set\_lambda(double l) | l:cosmological constant | lambda |
+| void |set\_Hb(double hb) | hb:initial Hubble | Hb |
+| void |set\_tini(double t) | t:initial physical time | tini |
+| void |set\_KOep(double l) | l:parameter for Kreiss-Oliger dissipation | K0ep |
+| void |set\_exg(int eg) | eg:number of excision grid | exg |
+| void |set\_amp(double a) | a:amplitude of inhomogeneous grid | amp |
+| void |set\_fluidw(double fw) | fw:fluid EOS parameter | fluidw |
+| void |set\_scalarm(double sm) | sm:scalar field mass parameter | scalarm |
+| void |set\_Mkap(double k) | k:MUSCL parameter | kap_MUSCL |
+| void |set\_b(double b) | b:MUSCL parameter | b\_minmid |
+| void |set\_exc(bool e) | e:excision switch | exc |
+| void |set\_mrf(bool s) | s:mesh refinement switch | mrf |
+| void |set\_jjmin(int jjj) | jjj:minimum j for constraint check | jjmin |
+| void |set\_kkmin(int kkk) | kkk:minimum k for constraint check | kkmin |
+| void |set\_llmin(int lll) | lll:minimum l for constraint check | llmin |
+| void |set\_fmrregion(int lmi,int lma,int kmi,int kma,int jmi,int jma) | jmi,jma: minimum and maximum grid points for $x$, kmi,kma: minimum and maximum grid points for $y$, lmi,lma: minimum and maximum grid points for $z$ | fmrflag in $lmi\le l \le lma, kmi\le k\le kma, jmi\le j\le jma$ to $1$ | 
 
 
 |type|name|input|return the corresponding variable in the class|
 |:-|:-|:-|:-|
-| int&| set\_bflag | j,k,l:grid number for $x,y,z$ | bflag at j,k,l |
-| int&| set\_hflag | j,k,l:grid number for $x,y,z$ | hflag at j,k,l |
-| int&| set\_fmrflag | j,k,l:grid number for $x,y,z$ | fmrflag at j,k,l |
-| double&| set\_bv | i:number of dynamical variables, j,k,l:grid number for $x,y,z$| bv[i] at j,k,l | bv[i] at j,k,l |
-| double&| set\_dbv | i:number of dynamical variables, j,k,l:grid number for $x,y,z$| bv[i] at j,k,l | bv[i] at j,k,l |
-| double&| set\_bv0 | i:number of dynamical variables, j,k,l:grid number for $x,y,z$| bv[i] at j,k,l | bv0[i] at j,k,l |
-| double&| set\_bv1 | i:number of dynamical variables, j,k,l:grid number for $x,y,z$| bv[i] at j,k,l | bv1[i] at j,k,l |
-| double&| set\_bvr | i:number of dynamical variables, j,k,l:grid number for $x,y,z$| bv[i] at j,k,l | bvr[i] at j,k,l |
-| double&| set\_con | i:number of diagnostics, j,k,l:grid number for $x,y,z$| con[i] at j,k,l |
-| double&| set\_flat\_df2x | j:grid number for $x$ | flat\_df2x |
-| double&| set\_flat\_df2y | k:grid number for $y$ | flat\_df2y |
-| double&| set\_flat\_df2z | l:grid number for $z$ | flat\_df2z |
-| double&| set\_flat\_Gamx | j:grid number for $x$ | flat\_Gamx |
-| double&| set\_flat\_Gamy | k:grid number for $y$ | flat\_Gamy |
-| double&| set\_flat\_Gamz | l:grid number for $z$ | flat\_Gamz |
-| double&| set\_flat\_dGamx | j:grid number for $x$ | flat\_dGamx |
-| double&| set\_flat\_dGamy | k:grid number for $y$ | flat\_dGamy |
-| double&| set\_flat\_dGamz | l:grid number for $z$ | flat\_dGamz |
-| double&| set\_outv | i:number of outputs, j,k,l:grid number for $x,y,z$| outv[i] at j,k,l |
-| double&| set\_primv | i:number of primitive variables, j,k,l:grid number for $x,y,z$| primv[i] at j,k,l |
-| double&| set\_flux\_x | i:number of fluxes, j,k,l:grid number for $x,y,z$ | flux\_x[i] at j,k,l |
-| double&| set\_flux\_y | i:number of fluxes, j,k,l:grid number for $x,y,z$ | flux\_y[i] at j,k,l |
-| double&| set\_flux\_z | i:number of fluxes, j,k,l:grid number for $x,y,z$ | flux\_z[i] at j,k,l |
-| double\*\*\*| set\_bv | i:number of dynamical variables | pointer to bv[i] |
-| double\*\*\*| set\_dbv | i:number of dynamical variables | pointer to dbv[i] |
-| double\*\*\*| set\_bv0 | i:number of dynamical variables | pointer to bv0[i] |
-| double\*\*\*| set\_bv1 | i:number of dynamical variables | pointer to bv1[i] |
-| double\*\*\*| set\_bvr | i:number of dynamical variables | pointer to bvr[i] |
-| double&| set\_psi | j,k,l:grid number for $x,y,z$ | psi at j,k,l |
+| int&| set\_bflag(int l,int k,int j) | j,k,l:grid number for $x,y,z$ | bflag at j,k,l |
+| int&| set\_hflag(int l,int k,int j) | j,k,l:grid number for $x,y,z$ | hflag at j,k,l |
+| int&| set\_fmrflag(int l,int k,int j) | j,k,l:grid number for $x,y,z$ | fmrflag at j,k,l |
+| double&| set\_bv(int l,int k,int j,int i) | i:number of dynamical variables, j,k,l:grid number for $x,y,z$| bv[i] at j,k,l | bv[i] at j,k,l |
+| double&| set\_dbv(int l,int k,int j,int i) | i:number of dynamical variables, j,k,l:grid number for $x,y,z$| bv[i] at j,k,l | bv[i] at j,k,l |
+| double&| set\_bv0(int l,int k,int j,int i) | i:number of dynamical variables, j,k,l:grid number for $x,y,z$| bv[i] at j,k,l | bv0[i] at j,k,l |
+| double&| set\_bv1(int l,int k,int j,int i) | i:number of dynamical variables, j,k,l:grid number for $x,y,z$| bv[i] at j,k,l | bv1[i] at j,k,l |
+| double&| set\_bvr(int l,int k,int j,int i) | i:number of dynamical variables, j,k,l:grid number for $x,y,z$| bv[i] at j,k,l | bvr[i] at j,k,l |
+| double&| set\_con(int l,int k,int j,int i) | i:number of diagnostics, j,k,l:grid number for $x,y,z$| con[i] at j,k,l |
+| double&| set\_flat\_df2x(int j) | j:grid number for $x$ | flat\_df2x |
+| double&| set\_flat\_df2y(int k) | k:grid number for $y$ | flat\_df2y |
+| double&| set\_flat\_df2z(int l) | l:grid number for $z$ | flat\_df2z |
+| double&| set\_flat\_Gamx(int j) | j:grid number for $x$ | flat\_Gamx |
+| double&| set\_flat\_Gamy(int k) | k:grid number for $y$ | flat\_Gamy |
+| double&| set\_flat\_Gamz(int l) | l:grid number for $z$ | flat\_Gamz |
+| double&| set\_flat\_dGamx(int j) | j:grid number for $x$ | flat\_dGamx |
+| double&| set\_flat\_dGamy(int k) | k:grid number for $y$ | flat\_dGamy |
+| double&| set\_flat\_dGamz(int l) | l:grid number for $z$ | flat\_dGamz |
+| double&| set\_outv(int l,int k,int j,int i) | i:number of outputs, j,k,l:grid number for $x,y,z$| outv[i] at j,k,l |
+| double&| set\_primv(int l,int k,int j,int i) | i:number of primitive variables, j,k,l:grid number for $x,y,z$| primv[i] at j,k,l |
+| double&| set\_flux\_x(int l,int k,int j,int i) | i:number of fluxes, j,k,l:grid number for $x,y,z$ | flux\_x[i] at j,k,l |
+| double&| set\_flux\_y(int l,int k,int j,int i) | i:number of fluxes, j,k,l:grid number for $x,y,z$ | flux\_y[i] at j,k,l |
+| double&| set\_flux\_z(int l,int k,int j,int i) | i:number of fluxes, j,k,l:grid number for $x,y,z$ | flux\_z[i] at j,k,l |
+| double\*\*\*| set\_bv(int i) | i:number of dynamical variables | pointer to bv[i] |
+| double\*\*\*| set\_dbv(int i) | i:number of dynamical variables | pointer to dbv[i] |
+| double\*\*\*| set\_bv0(int i) | i:number of dynamical variables | pointer to bv0[i] |
+| double\*\*\*| set\_bv1(int i) | i:number of dynamical variables | pointer to bv1[i] |
+| double\*\*\*| set\_bvr(int i) | i:number of dynamical variables | pointer to bvr[i] |
+| double&| set\_psi(int l,int k,int j) | j,k,l:grid number for $x,y,z$ | psi at j,k,l |
 
 
 - The following functions are used for initializing values as zero or unity.
 
-|type|name|
-|:-|:-|
-| void |set_zero_all() |
-| void |set_zero_all_exc() |
-| void |set_zero_primv() |
-| void |set_zero() |
-| void |set_zero_0() |
-| void |set_zero_1() |
-| void |set_zero_d() |
-| void |set_zero_r() |
-| void |set_bflag_zero()  |
-| void |set_hflag_zero() |
-| void |set_fmrflag_zero() |
+|type|name|variables to set zero|
+|:-|:-|:-|
+| void |set_zero_all() | bv, dbv, bv0, bv1, con, outv, flat\_df2x, flat\_df2y, flat\_df2z, flat\_Gamx, flat\_Gamy, flat\_Gamz, flat\_dGamx, flat\_dGamy, flat\_dGamz, psi, primv, flux\_x, flux\_y, flux\_z |
+| void |set_zero_all_exc() | dbv, con, outv inside excision region |
+| void |set_zero_primv() | primv |
+| void |set_zero() | bv |
+| void |set_zero_0() | bv0 |
+| void |set_zero_1() | bv1 |
+| void |set_zero_d() | dbv |
+| void |set_zero_r() | bvr |
+| void |set_bflag_zero() | bflag |
+| void |set_hflag_zero() | hflag |
+| void |set_fmrflag_zero() | fmrflag |
 
 
 ### UPDATE functions
 
 - These functions are used to evolve the variables in the three dimensional box.
 
-|type|name|
-|:-|:-|
-| void |setv0() |
-| void |set01() |
-| void |set0v()  |
-| void |runge_kutta(double dt) |
-| void |new_bv(double dt) |
-| void |new_bv4() |
-| void |set_psi() |
+|type|name|description|
+|:-|:-|:-|
+| void |setv0() | copying bv to bv0 |
+| void |set01() | copying bv0 to bv1 |
+| void |set0v()  | copying bv0 to bv |
+| void |runge_kutta(double dt) | adding dbv\*dt into bvr |
+| void |new_bv(double dt) | making bv by adding dbv\*dt to bv0 |
+| void |new_bv4() | making bv by adding bvr to bv0 |
+| void |set_psi() | setting values of bv[13] to psi |
 
 
 ### ERROR check functions
