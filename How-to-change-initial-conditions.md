@@ -61,9 +61,9 @@ How to introduce the initial condition is explained below. For simplicity, we be
 
 ## How to run
 
-- You may create `/adiabatic_spheroid` directory at the top of COSMOS directory by doing the command as \
+- You may create `/adiabatic_spheroid` directory at the top of the COSMOS directory by doing the command as \
   `./makecosmos.sh adiabatic_spheroid`. \
-  If the `/adiabatic_spheroid` directory is created successfully at the top of COSMOS directory, you are ready to compile and run.
+  If the `/adiabatic_spheroid` directory is created successfully at the top of the COSMOS directory, you are ready to compile and run.
 
 - The last step is to move to the `/adiabatic_spheroid` directory as `cd adiabatic_spheroid`, do `make` there, and run the executable output as `./cosmos`.
 
