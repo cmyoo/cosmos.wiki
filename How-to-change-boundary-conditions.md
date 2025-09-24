@@ -68,11 +68,13 @@ Boundary conditions for the apparent horizon finder should also be modified if o
 - Change the last boundary setting: \
   <img width="762" height="57" alt="image" src="https://github.com/user-attachments/assets/ef2f4b5e-357a-426f-b69e-f3de4432d499" />
 
+- One can check whether the apparent horizon finder works by setting the parameter value for continue to 1 in `par_ini.d`, which enables one to run the program from the initial data stored in `ini_all.dat`. Then the initial data is compatible with the new boundary conditions, and one can find an apparent horizon in the initial data through the apparent horizon finder if the modifications are appropriate. 
+
 ## How to run
 
-- You may create `/adiabatic_spheroid` directory at the top of COSMOS directory by doing the command as \
+- You may create `/adiabatic_spheroid` directory at the top of the COSMOS directory by doing the command as \
   `./makecosmos.sh adiabatic_spheroid`. \
-  If the `/adiabatic_spheroid` directory is created successfully at the top of COSMOS directory, you are ready to compile and run.
+  If the `/adiabatic_spheroid` directory is created successfully at the top of the COSMOS directory, you are ready to compile and run.
 
 - The last step is to move to the `/adiabatic_spheroid` directory as `cd adiabatic_spheroid`, do `make` there, and run the executable output as `./cosmos`.
 
