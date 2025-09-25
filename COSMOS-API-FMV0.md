@@ -505,14 +505,14 @@
 
 ### ERROR check functions
 
-- These are for physically checking the correctness of caluculation.
+- These are functions for physically checking the correctness of caluculation.
 
-|type|name|
-|:-|:-|
-| void |check_const() |
-| void |check_Kremax() |
-| void |check_Weylmax() |
-| void |set_excflags_square() |
+|type|name|description|
+|:-|:-|:-|
+| void |check_const() |Hamiltonian and Momentum constraints to output files |
+| void |check_Kremax() |maximum of Kretchmann invariant to output file |
+| void |check_Weylmax() |maximum of Weyl invariant to output file |
+| void |set_excflags_square() ||
 
 ###  Functions for fluid evolution
 
