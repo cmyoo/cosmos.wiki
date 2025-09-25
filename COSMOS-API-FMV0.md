@@ -541,31 +541,30 @@
 |type|name|input|output|
 |:-|:-|:-|:-|
 | double |ipol( double &rr,double *xx,double *yy,int order )  | rr:position, xx:position at grid points, yy:variables at grid points, order:order of interpolation|
-| double |bv0_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |
-| double |bv1_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |
-| double |bv0_ipol_diff_x(int jc,int kc,int lc,double xc,double yc,double zc,double facx,double qh,int order,int number)  |
-| double |bv0_ipol_diff_y(int jc,int kc,int lc,double xc,double yc,double zc,double facy,double qh,int order,int number)  |
-| double |bv0_ipol_diff_z(int jc,int kc,int lc,double xc,double yc,double zc,double facz,double qh,int order,int number)  |
-| double |bv_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number) |
-| double |bv_ipol_diff_x(int jc,int kc,int lc,double xc,double yc,double zc,double facx,double qh,int order,int number)  |
-| double |bv_ipol_diff_y(int jc,int kc,int lc,double xc,double yc,double zc,double facy,double qh,int order,int number)  |
-| double |bv_ipol_diff_z(int jc,int kc,int lc,double xc,double yc,double zc,double facz,double qh,int order,int number)  |
+| double |bv_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number) |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv[number] |
+| double |bv0_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv0[number] |
+| double |bv1_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv1[number] |
+| double |bv0_ipol_diff_x(int jc,int kc,int lc,double xc,double yc,double zc,double facx,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv0[number] with respect to $x$ at point |
+| double |bv0_ipol_diff_y(int jc,int kc,int lc,double xc,double yc,double zc,double facy,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv0[number] with respect to $y$ at point |
+| double |bv0_ipol_diff_z(int jc,int kc,int lc,double xc,double yc,double zc,double facz,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv0[number] with respect to $z$ at point |
+| double |bv_ipol_diff_x(int jc,int kc,int lc,double xc,double yc,double zc,double facx,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv[number] with respect to $x$ at point |
+| double |bv_ipol_diff_y(int jc,int kc,int lc,double xc,double yc,double zc,double facy,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv[number] with respect to $y$ at point |
+| double |bv_ipol_diff_z(int jc,int kc,int lc,double xc,double yc,double zc,double facz,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv[number] with respect to $z$ at point |
 
 
 ### BSSN functions
 
 - These functions are for evaluating the flux in the Einstein equation in the BSSN formulation.
 
-|type|name|
-|:-|:-|
-| void |BSSN_adv() |
-| void |BSSN(int itype) |
-| void |enforce_const() |
-| void |enforce_const_gp(int l,int k,int j) |
-| void |KOdiss() | 
-| void |excision() |
-| void |flux_fill() |
-
+|type|name|input|description|
+|:-|:-|:-|:-|
+| void |BSSN_adv() | no | setting advection term only to dbv associated with shift vector |
+| void |BSSN(int itype) | no | setting fluxes to dbv for dynamical evolution |
+| void |enforce_const() | no | setting the determinant of $\gamma_{ij}$ to be unity and the trace of $A_{ij}$ to be zero |
+| void |enforce_const_gp(int l,int k,int j) |j,k,l: grid number for $x,y,z$ | reset $\gamma_{ij}$ and $A_{ij}$ at j,k,l |
+| void |KOdiss() | no | setting Kreiss-Oliger dissipation term |
+| void |excision() | no | setting dbv at boundary grids in the excised region |
+| void |flux_fill() | no | setting fluxes (flux_x, flux_y, flux_z) for fluid |
 
 ###  BOUNDARY functions
 
