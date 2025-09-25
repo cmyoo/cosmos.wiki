@@ -501,6 +501,7 @@
 | void |new_bv(double dt) | making bv by adding dbv\*dt to bv0 |
 | void |new_bv4() | making bv by adding bvr to bv0 |
 | void |set_psi() | setting values of bv[13] to psi |
+| void |set_excflags_square() | setting bflag to detect the inside of black hole |
 
 
 ### ERROR check functions
@@ -512,30 +513,34 @@
 | void |check_const() |Hamiltonian and Momentum constraints to output files |
 | void |check_Kremax() |maximum of Kretchmann invariant to output file |
 | void |check_Weylmax() |maximum of Weyl invariant to output file |
-| void |set_excflags_square() ||
 
 ###  Functions for fluid evolution
 
 - These are used to calculate the fluid flux in the evolution.
 
-|type|name|
-|:-|:-|
-| double |pres(double rho)  |
-| double |dpres(double rho)  |
-| void |get_rhoGam(double Ene,double& S,double& rho,double& Gam)|
-| double |minmod(double a,double b) |
-| double |sign(double A) |
-| void |dyntoprim() |
+|type|name|input|output|
+|:-|:-|:-|:-|
+| double |pres(double rho)  | rho:density | pressure given by equation of state |
+| double |dpres(double rho)  | rho:density | derivative of pressure with respect to density |
 
+|type|name|input|output|
+|:-|:-|:-|:-|
+| double |minmod(double a,double b) | a,b:fluid flux | flux determined by minmod function |
+| double |sign(double A) | A:fluid flux | sign of A |
+
+|type|name|input|output|
+|:-|:-|:-|:-|
+| void |get_rhoGam(double Ene,double& S,double& rho,double& Gam)| Ene:energy, S:momemtum density squared, rho:density, Gam:Lorentz factor| calculation of rho and Gam from Ene and S |
+| void |dyntoprim() | no | setting primitive variables by dynamical variables |
 
 
 ###  Interpolation function
 
 - These calculate the interpolated value at some grid point using nearby values.
 
-|type|name|
-|:-|:-|
-| double |ipol( double &rr,double *xx,double *yy,int order )  |
+|type|name|input|output|
+|:-|:-|:-|:-|
+| double |ipol( double &rr,double *xx,double *yy,int order )  | rr:position, xx:position at grid points, yy:variables at grid points, order:order of interpolation|
 | double |bv0_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |
 | double |bv1_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |
 | double |bv0_ipol_diff_x(int jc,int kc,int lc,double xc,double yc,double zc,double facx,double qh,int order,int number)  |
