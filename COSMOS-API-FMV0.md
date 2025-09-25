@@ -570,18 +570,17 @@
 
 - These functions set the values at boundaries in the three dimensional box.
 
-|type|name|
-|:-|:-|
-| void |boundary_quarter() |
-| void |boundary_d_quarter() |
-| void |boundary_quarter_even(int i) |
-| void |boundary_prim_quarter() |
-| void |boundary_quarter_excflags() |
-| void |boundary_quarter_hflags() |
-| void |boundary_psi_initial_quarter() |
-| void |boundary_beta_quarter() |
-| void |boundary_quarter_fluid() |
-| void |boundary_quarter_scalar() |
+|type|name|input|description|
+|:-|:-|:-|:-|
+| void |boundary_quarter() | no | reflection boundary for bv, geometry and fluid (and scalar) |
+| void |boundary_d_quarter() | no | reflection boundary for dbv, geometry and fluid (and scalar) |
+| void |boundary_quarter_even(int i) | i:variable number | reflection boundary for bv[i] |
+| void |boundary_prim_quarter() | no | boundary for primitive variables |
+| void |boundary_quarter_excflags() | no | reflection boundary condition for the excised region |
+| void |boundary_quarter_hflags() | no | reflection boundary condition for the horizon flags |
+| void |boundary_psi_initial_quarter() | no | boundary condition for initial psi function |
+| void |boundary_quarter_fluid() | no | reflection boundary for fluid |
+| void |boundary_quarter_scalar() | no | reflection boundary for scalar field|
 
 
 ###  Initial functions
