@@ -22,16 +22,16 @@
 | double |dpi2 | 1/ dphi^2 |
 | double |var | acceleration parameter in PRD55 2002 |
 | double |fac | factor of iteration update |
-| double |*theta | theta coordinate |
-| double | *phi | phi coordinate |
+| double\* |theta | theta coordinate |
+| double\* |phi | phi coordinate |
 | double |hini | initial radius |
-| double |**ha | previous horizon radius |
-| double |**hb | updated horizon radius |
-| double |**src | source term |
-| double |**ds | area element |
-| double |**dce | for equator length |
-| double |**dcp1 | for meridian length-1 |
-| double |**dcp2 | for merician length-2 |
+| double\*\* |ha | previous horizon radius |
+| double\*\* |hb | updated horizon radius |
+| double\*\* |src | source term |
+| double\*\* |ds | area element |
+| double\*\* |dce | for equator length |
+| double\*\* |dcp1 | for meridian length-1 |
+| double\*\* |dcp2 | for merician length-2 |
 | double |area | area |
 | double |mass | mass |
 | double |spin | spin |
@@ -44,19 +44,19 @@
 
 |type|name|description|
 |:-|:-|:-|
-| double |**vtmp | temporary vector in Poisson solver |
-| double |**vp | p-vector in Poisson solver |
-| double |**vr | r-vector in Poisson solver |
-| double |**vr0 | r0-vector in Poisson solver |
-| double |**ve | e-vector in Poisson solver |
-| double |**vh | h-vector in Poisson solver |
-| double |**vcon | temporary used in precondition |
-| double |**cb | vector for matrix non-zero components |
-| double |**cc | vector for matrix non-zero components |
-| double |**pcd | vector for matrix non-zero components |
-| double |**cd | vector for the matrix D in IMLU decomposition |
-| double |**ce | vector for matrix non-zero components |
-| double |**cf | vector for matrix non-zero components |
+| double\*\* |vtmp | temporary vector in Poisson solver |
+| double\*\* |vp | p-vector in Poisson solver |
+| double\*\* |vr | r-vector in Poisson solver |
+| double\*\* |vr0 | r0-vector in Poisson solver |
+| double\*\* |ve | e-vector in Poisson solver |
+| double\*\* |vh | h-vector in Poisson solver |
+| double\*\* |vcon | temporary used in precondition |
+| double\*\* |cb | vector for matrix non-zero components |
+| double\*\* |cc | vector for matrix non-zero components |
+| double\*\* |pcd | vector for matrix non-zero components |
+| double\*\* |cd | vector for the matrix D in IMLU decomposition |
+| double\*\* |ce | vector for matrix non-zero components |
+| double\*\* |cf | vector for matrix non-zero components |
 
 
 ## Constructor and Destructor
@@ -82,14 +82,14 @@
 
 |type|name|description|
 |:-|:-|:-|
-| void |multiple(double **x,double **ax) |Matrix multiplier|
-| void |poisson(double **vf,double **src,double errmax) | Poisson solver |
-| void |precondition(double **vs) | Preconditioning |
-| void |boundaryset(double **vs) | reflection boundary condition |
-| void |boundary_half(double **vs) | reflection boundary condition (half) |
-| void |boundary_periodicphi_nosympoletheta(double **vs) | periodic boundary condition for phi |
-| void |boundary0(double **vs) | substituting 0 for boundary |
-| void |find_ah(Fmv0 *fmv,int loopmax,double err_p,double err_eps,ofstream& fout,short int& hsign) | Finding Apparent Horizon |
+| void |multiple(double \*\*x,double \*\*ax) |Matrix multiplier|
+| void |poisson(double \*\*vf,double \*\*src,double errmax) | Poisson solver |
+| void |precondition(double \*\*vs) | Preconditioning |
+| void |boundaryset(double \*\*vs) | reflection boundary condition |
+| void |boundary\_half(double \*\*vs) | reflection boundary condition (half) |
+| void |boundary\_periodicphi\_nosympoletheta(double \*\*vs) | periodic boundary condition for phi |
+| void |boundary0(double \*\*vs) | substituting 0 for boundary |
+| void |find\_ah(Fmv0 \*fmv,int loopmax,double err\_p,double err\_eps,ofstream& fout,short int& hsign) | Finding Apparent Horizon |
 | void |print_ah(Fmv0 *fmv,ofstream& fout,double time) | Printing information of Apparent Horizon |
 | double |hrad(int tc,int pc,double th,double ph,int order) |  |
 | double |ipol( double& rr,double *xx,double *yy,int order ) | Interpolation |
