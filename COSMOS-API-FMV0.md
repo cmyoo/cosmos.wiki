@@ -541,15 +541,15 @@
 |type|name|input|output|
 |:-|:-|:-|:-|
 | double |ipol( double &rr,double *xx,double *yy,int order )  | rr:position, xx:position at grid points, yy:variables at grid points, order:order of interpolation|
-| double |bv_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number) |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv[number] |
-| double |bv0_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv0[number] |
-| double |bv1_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv1[number] |
-| double |bv0_ipol_diff_x(int jc,int kc,int lc,double xc,double yc,double zc,double facx,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv0[number] with respect to $x$ at point |
-| double |bv0_ipol_diff_y(int jc,int kc,int lc,double xc,double yc,double zc,double facy,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv0[number] with respect to $y$ at point |
-| double |bv0_ipol_diff_z(int jc,int kc,int lc,double xc,double yc,double zc,double facz,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv0[number] with respect to $z$ at point |
-| double |bv_ipol_diff_x(int jc,int kc,int lc,double xc,double yc,double zc,double facx,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv[number] with respect to $x$ at point |
-| double |bv_ipol_diff_y(int jc,int kc,int lc,double xc,double yc,double zc,double facy,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv[number] with respect to $y$ at point |
-| double |bv_ipol_diff_z(int jc,int kc,int lc,double xc,double yc,double zc,double facz,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv[number] with respect to $z$ at point |
+| double |bv\_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number) |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv[number] |
+| double |bv0\_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv0[number] |
+| double |bv1\_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv1[number] |
+| double |bv0\_ipol\_diff\_x(int jc,int kc,int lc,double xc,double yc,double zc,double facx,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv0[number] with respect to $x$ at point |
+| double |bv0\_ipol\_diff\_y(int jc,int kc,int lc,double xc,double yc,double zc,double facy,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv0[number] with respect to $y$ at point |
+| double |bv0\_ipol\_diff\_z(int jc,int kc,int lc,double xc,double yc,double zc,double facz,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv0[number] with respect to $z$ at point |
+| double |bv\_ipol\_diff\_x(int jc,int kc,int lc,double xc,double yc,double zc,double facx,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv[number] with respect to $x$ at point |
+| double |bv\_ipol\_diff\_y(int jc,int kc,int lc,double xc,double yc,double zc,double facy,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv[number] with respect to $y$ at point |
+| double |bv\_ipol\_diff\_z(int jc,int kc,int lc,double xc,double yc,double zc,double facz,double qh,int order,int number)  | jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values at point, facx:deviation from nearest grid x, qh:variable at point, order:order of interpolation, number:variable number | derivative of bv[number] with respect to $z$ at point |
 
 
 ### BSSN functions
@@ -558,13 +558,13 @@
 
 |type|name|input|description|
 |:-|:-|:-|:-|
-| void |BSSN_adv() | no | setting advection term only to dbv associated with shift vector |
+| void |BSSN\_adv() | no | setting advection term only to dbv associated with shift vector |
 | void |BSSN(int itype) | no | setting fluxes to dbv for dynamical evolution |
-| void |enforce_const() | no | setting the determinant of $\gamma_{ij}$ to be unity and the trace of $A_{ij}$ to be zero |
-| void |enforce_const_gp(int l,int k,int j) |j,k,l: grid number for $x,y,z$ | reset $\gamma_{ij}$ and $A_{ij}$ at j,k,l |
+| void |enforce\_const() | no | setting the determinant of $\gamma_{ij}$ to be unity and the trace of $A_{ij}$ to be zero |
+| void |enforce\_const\_gp(int l,int k,int j) |j,k,l: grid number for $x,y,z$ | reset $\gamma_{ij}$ and $A_{ij}$ at j,k,l |
 | void |KOdiss() | no | setting Kreiss-Oliger dissipation term |
 | void |excision() | no | setting dbv at boundary grids in the excised region |
-| void |flux_fill() | no | setting fluxes (flux_x, flux_y, flux_z) for fluid |
+| void |flux\_fill() | no | setting fluxes (flux\_x, flux\_y, flux\_z) for fluid |
 
 ###  BOUNDARY functions
 
@@ -572,55 +572,59 @@
 
 |type|name|input|description|
 |:-|:-|:-|:-|
-| void |boundary_quarter() | no | reflection boundary for bv, geometry and fluid (and scalar) |
-| void |boundary_d_quarter() | no | reflection boundary for dbv, geometry and fluid (and scalar) |
-| void |boundary_quarter_even(int i) | i:variable number | reflection boundary for bv[i] |
-| void |boundary_prim_quarter() | no | boundary for primitive variables |
-| void |boundary_quarter_excflags() | no | reflection boundary condition for the excised region |
-| void |boundary_quarter_hflags() | no | reflection boundary condition for the horizon flags |
-| void |boundary_psi_initial_quarter() | no | boundary condition for initial psi function |
-| void |boundary_quarter_fluid() | no | reflection boundary for fluid |
-| void |boundary_quarter_scalar() | no | reflection boundary for scalar field|
+| void |boundary\_quarter() | no | reflection boundary for bv, geometry and fluid (and scalar) |
+| void |boundary\_d\_quarter() | no | reflection boundary for dbv, geometry and fluid (and scalar) |
+| void |boundary\_quarter\_even(int i) | i:variable number | reflection boundary for bv[i] |
+| void |boundary\_prim\_quarter() | no | boundary for primitive variables |
+| void |boundary\_quarter\_excflags() | no | reflection boundary condition for the excised region |
+| void |boundary\_quarter\_hflags() | no | reflection boundary condition for the horizon flags |
+| void |boundary\_psi\_initial\_quarter() | no | boundary condition for initial psi function |
+| void |boundary\_quarter\_fluid() | no | reflection boundary for fluid |
+| void |boundary\_quarter\_scalar() | no | reflection boundary for scalar field|
 
 
 ###  Initial functions
 
 - These functions are used for creating the initial data for numerical relativity simulations if necessary.
 
-|type|name|
-|:-|:-|
-| void |initial_continue(ifstream& fcontinue)  |
-| double |funcf(double X)  |
-| double |ifuncf(double X)  |
-| double |df(double X)  |
-| double |ddf(double X)  |
-| double |dddf(double X)  |
-| void |set_flat()  |
-| void |set_Gam()  |
-| void |set_enemomini()  |
+|type|name|input|output|
+|:-|:-|:-|:-|
+| double |funcf(double X)  | X:equilly-spaced coordinate | scale-up coordinate | 
+| double |ifuncf(double X)  | X:scale-up coordinate | equially-spaced coordinate |
+| double |df(double X)  | X:equilly-spaced coordinate | first derivative of scale-up coordinate |
+| double |ddf(double X)  | X:equilly-spaced coordinate | second derivative of scale-up coordinate |
+| double |dddf(double X)  | X:equilly-spaced coordinate | third derivative of scale-up coordinate |
 
 
-|type|name|
-|:-|:-|
-| void |initial_params(double cfli,double etaai,double etabi,double etabbi,double lambdai,double dt0i,double dtpi,double dtppi,double ti,double tinii,double Hbi,double KOepi,int exgi,double fluidwi,double scalarmi,double kap_MUSCLi,double b_minmodi)  |
+|type|name|input|description|
+|:-|:-|:-|:-|
+| void |initial\_continue(ifstream& fcontinue)  | fcontinue: savedata file | restarting the simulation with fcontinue data |
+| void |set\_flat() | no | setting flat spacetime for scale-up coordinate (flat\_df2\*, flat\_Gam\*, flat\_dGam\*) |
+| void |set\_Gam() | no | setting initial $\Gamma^i$ for evolution |
+| void |set\_enemomini() | setting fluid from geometrical variables by constraints |
+
+
+|type|name|input|description|
+|:-|:-|:-|:-|
+| void |initial\_params(double cfli,double etaai,double etabi,double etabbi,double lambdai,double dt0i,double dtpi,double dtppi,double ti,double tinii,double Hbi,double KOepi,int exgi,double fluidwi,double scalarmi,double kap\_MUSCLi,double b\_minmodi)  |cfli:CFL parameter, etaai,etabi,etabbi:gauge parameters, lambdai:cosmological constant, dt0i,dtpi,dtppi,ti,tinii:initial time, Hbi:initial Hubble parameter, KOepi:Kreiss-Oliger dissipation coefficient, exgi:excision grid number, fluidwi:fluid EOS parameter, scalarmi: scalar field mass parameter, kap\_MUSCLi,b\_minmodi:parameters for MUSCL interpolation | setting initial parameters |
 
 
 ###  OUTPUT functions
 
 - These functions are used for printing out field values.
 
-|type|name|
-|:-|:-|
-| void |print_x(ofstream& fn, int k,int l)  |
-| void |print_y(ofstream& fn, int j,int l)  |
-| void |print_z(ofstream& fn, int j,int k)  |
-| void |print_xy(ofstream& fn, int l)  |
-| void |print_xz(ofstream& fn, int k)  |
-| void |print_yz(ofstream& fn, int j)  |
-| void |print_Kremax(ofstream& fout)  |
-| void |print_const(ofstream& fout)  |
-| void |print_all(ofstream& fout)  |
-| void |print_3d(ofstream& fout)  |
+|type|name|input|description|
+|:-|:-|:-|:-|
+| void |print\_x(ofstream& fn, int k,int l) | fn:output file, k,l:grid numbers for $y$ and $z$ | print out variables in x to fn | 
+| void |print\_y(ofstream& fn, int j,int l) | fn:output file, j,l:grid numbers for $x$ and $z$ | print out variables in y to fn | 
+| void |print\_z(ofstream& fn, int j,int k) | fn:output file, j,k:grid numbers for $x$ and $y$ | print out variables in z to fn | 
+| void |print\_xy(ofstream& fn, int l) | fn:output file, l:grid number for $z$ | print out variables in xy-plane to fn | 
+| void |print\_xz(ofstream& fn, int k) | fn:output file, k:grid number for $y$ | print out variables in xz-plane to fn | 
+| void |print\_yz(ofstream& fn, int j) | fn:output file, j:grid number for $x$ | print out variables in yz-plane to fn | 
+| void |print\_Kremax(ofstream& fout) | fout:output file | printing curvature invariants |
+| void |print\_const(ofstream& fout) | fout:output file | printing constraints |
+| void |print\_all(ofstream& fout) | fout:output file | printing all variables |
+| void |print\_3d(ofstream& fout) |fout:output file | output for 3D animation |
 
 
 
@@ -628,8 +632,8 @@
 
 - These define the potential of the scalar field.
 
-|type|name|
-|:-|:-|
-| double |funcV(double p) |
-| double |funcdV(double p) |
+|type|name|input|output|
+|:-|:-|:-|:-|
+| double |funcV(double p) |p:value of scalar field| potential of massive scalar field |
+| double |funcdV(double p) |p:value of scalar field| derivative of potential |
 
