@@ -3,29 +3,38 @@
 COSMOS is an open-source code for numerical relativity specialized for PBH formation based on the BSSN formalism [\[1,2\]](#ref-1). 
 It is originally translated from SACRA code [\[3\]](#ref-3) into C++.
 
-<!-- Please visit [https://sites.google.com/view/cosmoscode/](https://sites.google.com/view/cosmoscode/) for a list of publications using COSMOS. -->
-
-### How to make your new project?
-- There are only three steps to start the simplest project written in [Getting Started](Getting-Started).
-- After checking out the simplest case, please see some actual [Examples](Examples).
-
-
-### COSMOS for 3+1 dim simulations 
+### What can we do using COSMOS? 
 * https://github.com/cmyoo/cosmos 
 * Perfect fluid with linear equation of states & massless scalar field
 * Non-Cartesian scale-up coordinates
 * Fixed mesh refinement
 * OpenMP parallelization 
+For example, what can be done by this code with the default setting is explained [here](Description) in detail.
+<!-- ### COSMOS-S for 1+1 spherical simulations -->
+<!-- * https://github.com/cmyoo/cosmos-s  -->
+<!-- * Derived from COSMOS with the CARTOON method (all items listed above are inherited) -->
 
-### COSMOS-S for 1+1 spherical simulations
-* https://github.com/cmyoo/cosmos-s 
-* Derived from COSMOS with the CARTOON method (all items listed above are inherited)
 
-### Samples for test runs in COSMOS (3+1-dimensional simulation)
+<!-- Please visit [https://sites.google.com/view/cosmoscode/](https://sites.google.com/view/cosmoscode/) for a list of publications using COSMOS. -->
 
-* [Evolution of a single-mode perturbation](Evolution-of-a-single-mode-perturbation)
-* [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation)
-* [Spherically symmetric iso-curvature](https://github.com/cmyoo/cosmos/wiki/Spherically-symmetric-isocurvature)
+### How do we make our new project?
+- There are only three steps to start the simplest project written in [Getting Started](Getting-Started).
+- After checking out the simplest case, please see some actual [Examples](Examples).
+
+
+### Where can we find the detail of source code?
+- Here we provide [API documentation](COSMOS-API-DOCUMENTATION).
+- Furthermore, we explain the methods used in COSMOS by [Method Details](Method-Details).
+
+### How can we get support or contribute to COSMOS project?
+- [Support, contributions, contact](Support,-contributions,-contact)
+
+
+<!-- ### Samples for test runs in COSMOS (3+1-dimensional simulation) -->
+
+<!-- * [Evolution of a single-mode perturbation](Evolution-of-a-single-mode-perturbation) -->
+<!-- * [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation) -->
+<!-- * [Spherically symmetric iso-curvature](https://github.com/cmyoo/cosmos/wiki/Spherically-symmetric-isocurvature) -->
 
 ### References
 

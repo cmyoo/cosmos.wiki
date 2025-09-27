@@ -5,7 +5,6 @@
   - [Flat Test](Sample-Flat-Test)
   - [(tutorial-1) How to change initial conditions](How-to-change-initial-conditions)
   - [(tutorial-2) How to change boundary conditions](How-to-change-boundary-conditions)
-- [Structures, Compile and Run](Structures,-Compile-and-run-(COSMOS))
 - [Examples](Examples)
   - [Evolution of a single mode perturbation](Evolution-of-a-single-mode-perturbation)
   - [Adiabatic spherically symmetric initial fluctuation](Adiabatic-spherically-symmetric-initial-fluctuation)
