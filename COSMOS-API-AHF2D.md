@@ -63,33 +63,51 @@
 
 `Ahf2d(int ntheta, int& nphi, double& va, double& fa, double& hc)`
 
+|input|setting variables in the class|description|
+|-:|-:|-:|
+|ntheta|mt|number of theta grid|
+|nphi|mp|number of phi grid|
+|va|var|acceleration parameter|
+|fa|fac|factor of iteration update| 
+|hc|hini|initial radius of apparent horizon|
+
 `~Ahf2d()`
 
 
 ## Functions
 
-### GET and SET functions
+### GET functions
 
-|type|name|
-|:-|:-|
-| bool |get_error() |
-| void |set_error(bool e) |
-| void |set_hini(double h) |
-| void |set_hflag(Fmv0 *fmv) |
+|type|name|input|output|
+|:-|:-|:-|:-|
+| bool |get\_error() |no|error|
+
+
+### SET functions
+
+|type|name|input|description|
+|:-|:-|:-|:-|
+| void |set\_error(bool e) |e: existence of apparent horizon| setting e when horizon is found or not found|
+| void |set\_hini(double h) |h:initial guess|setting initial guess of the radius of apparent horizon |
+| void |set\_hflag(Fmv0 *fmv) | fmv:layer to find horizon | setting hflag |
 
 
 ### Functions for finding Apparent Horizon
 
-|type|name|description|
-|:-|:-|:-|
-| void |multiple(double \*\*x,double \*\*ax) |Matrix multiplier|
-| void |poisson(double \*\*vf,double \*\*src,double errmax) | Poisson solver |
-| void |precondition(double \*\*vs) | Preconditioning |
-| void |boundaryset(double \*\*vs) | reflection boundary condition |
-| void |boundary\_half(double \*\*vs) | reflection boundary condition (half) |
-| void |boundary\_periodicphi\_nosympoletheta(double \*\*vs) | periodic boundary condition for phi |
-| void |boundary0(double \*\*vs) | substituting 0 for boundary |
-| void |find\_ah(Fmv0 \*fmv,int loopmax,double err\_p,double err\_eps,ofstream& fout,short int& hsign) | Finding Apparent Horizon |
-| void |print_ah(Fmv0 *fmv,ofstream& fout,double time) | Printing information of Apparent Horizon |
-| double |hrad(int tc,int pc,double th,double ph,int order) |  |
-| double |ipol( double& rr,double *xx,double *yy,int order ) | Interpolation |
+|type|name|input|description|
+|:-|:-|:-|:-|
+| void |multiple(double \*\*x,double \*\*ax) |x:source vector, ax:multiplied vector |calculating the product of finder's matrix and source vector|
+| void |poisson(double \*\*vf,double \*\*src,double errmax) | vf:solution vector, src:source vector, errmax:maximum error for Poisson solver | finding the solution vector by solving Poisson equation |
+| void |precondition(double \*\*vs) | vs:vector for preconditioning| Preconditioning by incomplete LU decomposition |
+| void |boundaryset(double \*\*vs) | vs:solution vector | reflection boundary condition for vs |
+| void |boundary\_half(double \*\*vs) | vs:solution vector | reflection boundary condition (hal -sphere) |
+| void |boundary\_periodicphi\_nosympoletheta(double \*\*vs) | vs:solution vector | periodic boundary condition for phi |
+| void |boundary0(double \*\*vs) | vs:solution vector | substituting 0 for boundary |
+| void |find\_ah(Fmv0 \*fmv,int loopmax,double err\_p,double err\_eps,ofstream& fout,short int& hsign) | fmv:pointer to the layer, loopmax:maximum iteration number, err\_p:maximum error for Poisson solver, err\_eps:difference of radius error between current and previous steps, fout:output file, hsign:direction of the normal null vector | Finding Apparent Horizon |
+| void |print_ah(Fmv0 *fmv,ofstream& fout,double time) | fmv:pointer to the layer, fout:output file, time:current time | Printing information of Apparent Horizon |
+
+
+|type|name|input|output|
+|:-|:-|:-|:-|
+| double |hrad(int tc,int pc,double th,double ph,int order) | tc:theta grid number, pc:phi grid number, th:theta at the point, ph:phi at the point, order:order of interpolation | horizon radius with interpolation
+| double |ipol( double& rr,double *xx,double *yy,int order ) | rr:position, xx:position at grid points, yy:variables at grid points, order:order of interpolation | interpolated value |

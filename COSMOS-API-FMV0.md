@@ -540,7 +540,7 @@
 
 |type|name|input|output|
 |:-|:-|:-|:-|
-| double |ipol( double &rr,double *xx,double *yy,int order )  | rr:position, xx:position at grid points, yy:variables at grid points, order:order of interpolation|
+| double |ipol( double &rr,double *xx,double *yy,int order )  | rr:position, xx:position at grid points, yy:variables at grid points, order:order of interpolation| interpolated value |
 | double |bv\_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number) |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv[number] |
 | double |bv0\_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv0[number] |
 | double |bv1\_ipol(int jc,int kc,int lc,double xc,double yc,double zc,int order,int number)  |jc,kc,lc:nearest grid number, xc,yc,zc:coordinate values, order:order of interpolation, number:variable number | interpolated value of bv1[number] |
