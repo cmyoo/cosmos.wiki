@@ -64,7 +64,7 @@
 `Ahf2d(int ntheta, int& nphi, double& va, double& fa, double& hc)`
 
 |input|setting variables in the class|description|
-|-:|-:|-:|
+|:-|:-|:-|
 |ntheta|mt|number of theta grid|
 |nphi|mp|number of phi grid|
 |va|var|acceleration parameter|
@@ -103,6 +103,11 @@
 | void |boundary\_half(double \*\*vs) | vs:solution vector | reflection boundary condition (hal -sphere) |
 | void |boundary\_periodicphi\_nosympoletheta(double \*\*vs) | vs:solution vector | periodic boundary condition for phi |
 | void |boundary0(double \*\*vs) | vs:solution vector | substituting 0 for boundary |
+
+
+
+|type|name|input|description|
+|:-|:-|:-|:-|
 | void |find\_ah(Fmv0 \*fmv,int loopmax,double err\_p,double err\_eps,ofstream& fout,short int& hsign) | fmv:pointer to the layer, loopmax:maximum iteration number, err\_p:maximum error for Poisson solver, err\_eps:difference of radius error between current and previous steps, fout:output file, hsign:direction of the normal null vector | Finding Apparent Horizon |
 | void |print_ah(Fmv0 *fmv,ofstream& fout,double time) | fmv:pointer to the layer, fout:output file, time:current time | Printing information of Apparent Horizon |
 

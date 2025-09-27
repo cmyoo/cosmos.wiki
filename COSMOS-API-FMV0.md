@@ -601,7 +601,7 @@
 | void |initial\_continue(ifstream& fcontinue)  | fcontinue: savedata file | restarting the simulation with fcontinue data |
 | void |set\_flat() | no | setting flat spacetime for scale-up coordinate (flat\_df2\*, flat\_Gam\*, flat\_dGam\*) |
 | void |set\_Gam() | no | setting initial $\Gamma^i$ for evolution |
-| void |set\_enemomini() | setting fluid from geometrical variables by constraints |
+| void |set\_enemomini() | no | setting fluid from geometrical variables by constraints |
 
 
 |type|name|input|description|

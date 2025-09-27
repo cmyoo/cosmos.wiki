@@ -75,6 +75,6 @@
 |type|name|input|description|
 |:-|:-|:-|:-|
 | void |evolve() |no | time evolution for this layer |
-| void |refine_llay() | refinement of the lower layer |
+| void |refine\_llay() | no | refinement of the lower layer |
 | void |onestep(int btype) | btype:type of boundary interpolation | Runge-Kutta time evolution |
 | void |tstep_ipol(int l,int k,int j,int ll,int kk,int jj,int i,double aa,double bb,double cc) |j,k,l:grid numbers for this layer, jj,kk,ll:grid numbers for lower layer, i:number of dynamical variables, aa,bb,cc:coefficients of interpolation | setting bv by bv,bv0,bv1 in the lower layer|
