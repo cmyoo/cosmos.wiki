@@ -9,7 +9,8 @@ It is originally translated from SACRA code [\[3\]](#ref-3) into C++.
 * Non-Cartesian scale-up coordinates
 * Fixed mesh refinement
 * OpenMP parallelization 
-For example, what can be done by this code with the default setting is explained [here](Description) in detail.
+* For example, what can be done by this code with the default setting is explained [here](Description) in detail.
+* Please check [COSMOS-S](https://github.com/cmyoo/cosmos-s), derived from COSMOS with the CARTOON method (all items listed above are inherited), if you are only interested in spherical cases. 
 <!-- ### COSMOS-S for 1+1 spherical simulations -->
 <!-- * https://github.com/cmyoo/cosmos-s  -->
 <!-- * Derived from COSMOS with the CARTOON method (all items listed above are inherited) -->
