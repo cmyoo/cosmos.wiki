@@ -26,11 +26,11 @@ The last step is to move to the `/flat_simplest` directory as `cd flat_simplest`
 - This starts the numerical relativity simulation with the simplest setup explained in [Flat Test](Sample-Flat-Test).
 
 
-### 4. Further Tutorials
+### 4. Tutorials and examples
 
 Here are tutorials for changing the setup in the simulation.
 
 - [Tutorial 1](How-to-change-initial-conditions): This explains how to change initial conditions.
 - [Tutorial 2](How-to-change-boundary-conditions): This explains how to change boundary conditions.
 
-
+- [Non-trivial examples](Examples) are provided to understand how to actually do physical simulations in cosmological setups.
