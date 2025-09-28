@@ -33,4 +33,4 @@ Here are tutorials for changing the setup in the simulation.
 - [Tutorial 1](How-to-change-initial-conditions): This explains how to change initial conditions.
 - [Tutorial 2](How-to-change-boundary-conditions): This explains how to change boundary conditions.
 
-- [Non-trivial examples](Examples) are provided to understand how to actually do physical simulations in cosmological setups.
+- [Non-trivial examples](Examples) are further provided to understand how to actually do physical simulations in cosmological setups.
