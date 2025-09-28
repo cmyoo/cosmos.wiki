@@ -28,9 +28,9 @@ The last step is to move to the `/flat_simplest` directory as `cd flat_simplest`
 
 ### 4. Further Tutorials
 
-Here are tutorials for changing setup in the simulation.
+Here are tutorials for changing the setup in the simulation.
 
-- [Tutorial 1](): This explains how to change the resolution.
-- [Tutorial 2](): This explains how to use fixed mesh refinements.
+- [Tutorial 1](How-to-change-initial-conditions): This explains how to change initial conditions.
+- [Tutorial 2](How-to-change-boundary-conditions): This explains how to change boundary conditions.
 
 
