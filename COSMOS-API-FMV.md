@@ -51,8 +51,6 @@
 | void |asymcond(int l,int k,int j,int i,double bgv) |j,k,l:grid numbers for $x,y,z$, i:number of dynamical variables, bgv:value of flat spacetime | asymptotically flat boundary condition by bv |
 | void |asymcond(int l,int k,int j,int i,double bgv1,double bgv,double dt,int itype) |j,k,l:grid numbers for $x,y,z$, i:number of dynamical variables, bgv1:value of flat spacetime, bgv:value of flat spacetime, dt:time intervsl, itype | asymptotically flat boundary condition by bv and bv0 |
 
-| void |boundary_reflection_hflags() | 
-
 ### Functions for specific initial conditions
 
 |type|name|input|description|
@@ -65,6 +63,3 @@
 | void |set_initial_fluid(double mu,double k,double xi2,double xi3) | mu,k,xi2,xi3: parameters for initial psi profile | setting fluid |
 | void |set_ini_from_Psi() | no | setting dynamical variables from initial profile of psi |
 
-
-| void |initial(double mu) |
-| void |initial(double mu,double k) |
