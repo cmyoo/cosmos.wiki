@@ -23,6 +23,14 @@ If the flat\_simplest directory is created successfully at the top of COSMOS dir
 
 The last step is to move to the `/flat_simplest` directory as `cd flat_simplest`, do `make` there, and run the executable output as `./cosmos`.
 
-- This starts the numerical relativity simulation with the simplest setup explained [here](Sample-Flat-Test).
+- This starts the numerical relativity simulation with the simplest setup explained in [Flat Test](Sample-Flat-Test).
 
 
+### 4. Tutorials and examples
+
+Here are tutorials for changing the setup in the simulation.
+
+- [Tutorial 1](How-to-change-initial-conditions): This explains how to change initial conditions.
+- [Tutorial 2](How-to-change-boundary-conditions): This explains how to change boundary conditions.
+
+- [Non-trivial examples](Examples) are further provided to understand how to actually do physical simulations in cosmological setups.
