@@ -13,8 +13,8 @@ The main differences from the original source files in this sample code are desc
 ### How to check the result
 * Check the [files expected to be generated](Structures,-Compile-and-run-(COSMOS)#files-expected-to-be-generated).
 
-* Check the contents of the file "out_diff.dat". \
-  The values show the differences from the expected values listed in "exp_xkl.dat". \
+* Make sure that "Tests passed." is output at the end of the standard output. \
+  One can also check consistency from the contents of the file "out_diff.dat". \
   The values are expected to be less than $\sim 10^{-10}$. \
   (Most of the values are expected to be at a level of machine precision. \
   But values of constraint violations, such as "ham", "hamn", "nM_z", and "M_z", may be slightly larger due to cancellation errors). 
